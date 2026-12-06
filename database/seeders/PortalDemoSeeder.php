@@ -75,7 +75,7 @@ class PortalDemoSeeder extends Seeder
         })->values();
 
         $types = $upsert('exam_types', [['ACC', 'ACC', 'Associate Certified Coach'], ['PCC', 'PCC', 'Professional Certified Coach']]);
-        $profiles = $upsert('profile_types', [['Competency', 'الكفاية'], ['Skill', 'المهارة'], ['Value', 'القيمة']]);
+        $upsert('profile_types', [['Competency', 'الكفاية'], ['Skill', 'المهارة'], ['Value', 'القيمة']]);
 
         // The exam structure (parts, minutes, 18 knowledge + 22 situational per part, points).
         $this->call(ExamStructureSeeder::class);
