@@ -17,7 +17,7 @@ return new class extends Migration
             $table->string('statement_ar');
             $table->foreignId('exam_type_id')->constrained('exam_types');
             $table->foreignId('question_area_id')->constrained('question_areas');
-            $table->foreignId('profile_type_id')->constrained('profile_types');
+            $table->foreignId('profile_type_id')->nullable()->constrained('profile_types');
             $table->string('status');
             $table->timestamps();
         });

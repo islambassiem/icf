@@ -254,7 +254,7 @@ new #[Layout('layouts::portal')] class extends Component {
     </section>
 
     {{-- ===== Breakdown + focus ===== --}}
-    <div class="mt-5 grid gap-5 lg:grid-cols-3">
+    {{-- <div class="mt-5 grid gap-5 lg:grid-cols-3">
         <section class="{{ $card }} lg:col-span-2" aria-labelledby="groups-title">
             <h2 id="groups-title" class="sr-only">{{ __('report.groups.by_profile') }}</h2>
             <div class="grid gap-8 sm:grid-cols-2">
@@ -320,7 +320,7 @@ new #[Layout('layouts::portal')] class extends Component {
                     {{ __('report.focus.all_good') }}</p>
             @endif
         </section>
-    </div>
+    </div> --}}
 
     {{-- ===== Question by question ===== --}}
     <section id="review" class="mt-10 scroll-mt-24" aria-labelledby="review-title">

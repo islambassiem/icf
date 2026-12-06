@@ -92,7 +92,7 @@ class PortalDemoSeeder extends Seeder
                 for ($i = 1; $i <= $count; $i++) {
                     $qid = DB::table('questions')->insertGetId([
                         'statement_en' => "Demo {$label} question {$i}", 'statement_ar' => "سؤال تجريبي {$i}",
-                        'exam_type_id' => $typeId, 'profile_type_id' => $profiles[$i % 3],
+                        'exam_type_id' => $typeId, 'profile_type_id' => null,
                         'question_type_id' => $qt->id, 'status' => config('portal.question_status') ?: 'active',
                         'rationale_en' => 'Demo reasoning: the best choice keeps the client in charge of the decision.',
                         'rationale_ar' => 'تعليل تجريبي: أفضل خيار يُبقي القرار بيد العميل.',
