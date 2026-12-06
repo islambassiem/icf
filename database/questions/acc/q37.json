@@ -1,0 +1,44 @@
+{
+    "statement_en": "A coach and a client have verbally agreed on six sessions. The client later discovers that the invoice includes an unexpected assessment fee and a cancellation rule neither had discussed. The coach knows the administrative team added these standard charges. The first session is scheduled tomorrow, and the client asks whether the terms are negotiable. What should the coach do?",
+    "statement_ar": "اتفق كوتش ومستفيد شفهيا على ست جلسات ثم اكتشف المستفيد أن الفاتورة تتضمن رسوما غير متوقعة لتقييم وشرطا للإلغاء لم يناقشاه ويعلم الكوتش أن الإدارة أضافت الرسوم المعتادة غدا موعد الجلسة الأولى ويسأل المستفيد إن كانت الشروط قابلة للتفاوض فما التصرف الأنسب",
+    "exam_type_id": "1",
+    "profile_type_id": null,
+    "question_type_id": "2",
+    "status": "active",
+    "rationale_en": "secures informed agreement on fees, cancellation and logistics before coaching starts. These are material conditions under 3.03; an undisclosed standard charge is not made acceptable because administration added it.",
+    "rationale_ar": "لأنه بيوضح الرسوم وشروط الإلغاء ويضمن اتفاق واعي قبل بدء العلاقة وفق 3.03 حتى لو الإدارة هي اللي أضافت البنود",
+    "options": [
+        {
+            "statement_en": "Start the session and explain afterward that standard charges are nonnegotiable.",
+            "statement_ar": "يبدأ الجلسة ثم يشرح لاحقا أن الرسوم المعتادة غير قابلة للتفاوض",
+            "comment_en": "can support clarification but C clearly requires transparent agreement first",
+            "comment_ar": "خطوات كويسة لكن C بيحسم مبدأ الموافقة المسبقة",
+            "is_best": false,
+            "is_worst": true
+        },
+        {
+            "statement_en": "Review the invoice collaboratively and resolve unclear logistics before the session.",
+            "statement_ar": "يراجع الفاتورة بالشراكة ويعالج التفاصيل غير الواضحة قبل الجلسة",
+            "comment_en": "can support clarification but C clearly requires transparent agreement first",
+            "comment_ar": "خطوات كويسة لكن C بيحسم مبدأ الموافقة المسبقة",
+            "is_best": false,
+            "is_worst": false
+        },
+        {
+            "statement_en": "Clarify all terms transparently and secure informed agreement before proceeding",
+            "statement_ar": "يوضح جميع الشروط بشفافية ويحصل على اتفاق مستنير قبل البدء",
+            "comment_en": "Clear prior agreement covers fees, logistics and cancellation; hidden terms undermine informed consent.",
+            "comment_ar": "يشمل الاتفاق الواضح الرسوم والإلغاء واللوجستيات والشروط المخفية تضعف الموافقة",
+            "is_best": true,
+            "is_worst": false
+        },
+        {
+            "statement_en": "Invite the client to state concerns and discuss available contractual options",
+            "statement_ar": "يدعو المستفيد لشرح مخاوفه ويناقش الخيارات التعاقدية المتاحة",
+            "comment_en": "",
+            "comment_ar": "",
+            "is_best": false,
+            "is_worst": false
+        }
+    ]
+}

@@ -1,0 +1,44 @@
+{
+    "statement_en": "A client has spent months focusing on missed targets. Today they unexpectedly describe handling a difficult team conversation with greater openness and less defensiveness. The client smiles, then quickly dismisses the improvement as luck. The coach hears useful evidence of change and the client’s habit of overlooking progress. What response most strongly evokes awareness?",
+    "statement_ar": "قضى مستفيد أشهرا يركز على الأهداف التي لم يحققها واليوم يصف على نحو مفاجئ أنه أدار حوارا صعبا مع الفريق بانفتاح أكبر ودفاعية أقل يبتسم المستفيد ثم يقلل من التحسن باعتباره مجرد حظ يسمع الكوتش دليلا على التغيير وعادة في تجاهل التقدم فما السؤال الأقوى لإثارة الوعي",
+    "exam_type_id": "1",
+    "profile_type_id": null,
+    "question_type_id": "2",
+    "status": "active",
+    "rationale_en": "invites the client to identify their own effective behavior in the improved conversation. Under 7.06 the coach notices what works and shifts “luck” into examination of client agency without giving a compliment they must accept.",
+    "rationale_ar": "لأنه بيساعد العميل يلاحظ إيه اللي عمله بشكل مختلف ونجح بدل ما ينسب النتيجة للحظ وده 7.06",
+    "options": [
+        {
+            "statement_en": "How might this experience inform what you try in future conversations?",
+            "statement_ar": "كيف يمكن أن تفيدك هذه التجربة في المحادثات المقبلة؟",
+            "comment_en": "builds forward application",
+            "comment_ar": "ينقل التعلم للمستقبل ",
+            "is_best": false,
+            "is_worst": false
+        },
+        {
+            "statement_en": "What strengths were available to you during that particular conversation?",
+            "statement_ar": "ما نقاط القوة التي كانت حاضرة لديك خلال تلك المحادثة؟",
+            "comment_en": "بيستكشف القوة",
+            "comment_ar": "",
+            "is_best": false,
+            "is_worst": false
+        },
+        {
+            "statement_en": "What did you do differently that helped this conversation go the way it did?",
+            "statement_ar": "ما الذي فعلته بصورة مختلفة وساعد المحادثة على السير بهذه الطريقة؟",
+            "comment_en": "draws awareness to what worked and client agency",
+            "comment_ar": "يلفت الوعي لما نجح ولدور المستفيد ",
+            "is_best": true,
+            "is_worst": false
+        },
+        {
+            "statement_en": "Why do you refuse to appreciate your successes even when evidence is clear?",
+            "statement_ar": "لماذا ترفض تقدير نجاحاتك حتى عندما يكون الدليل واضحا؟",
+            "comment_en": "challenges through blame",
+            "comment_ar": "يلومه",
+            "is_best": false,
+            "is_worst": true
+        }
+    ]
+}

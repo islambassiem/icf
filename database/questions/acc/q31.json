@@ -1,0 +1,44 @@
+{
+    "statement_en": "A client who communicates through long stories begins explaining an important family expectation that shapes a career decision. The coach prefers concise answers and repeatedly asks for a one-sentence summary. The client becomes quiet and says, “It is difficult to explain without the story.” The topic remains within the coaching agreement. What should the coach do?",
+    "statement_ar": "يستخدم مستفيد القصص المطولة في التواصل ويبدأ شرح توقع عائلي مهم يؤثر في قرار مهني يفضل الكوتش الإجابات المختصرة ويطلب مرارا تلخيصا في جملة واحدة يصبح المستفيد صامتا ويقول يصعب شرح الأمر دون القصة وما زال الموضوع ضمن اتفاق الجلسة فما التصرف الأفضل",
+    "exam_type_id": "1",
+    "profile_type_id": null,
+    "question_type_id": "2",
+    "status": "active",
+    "rationale_en": "adapts to the client’s way of making meaning through narrative and explores the family context as part of a career decision (4.01–4.02). The coach adjusts style, not the client’s identity.",
+    "rationale_ar": "لأنه بيحترم طريقة العميل في الحكي وبيفهم المعنى المرتبط بسياقه العائلي بدل ما يطلب منه يغير أسلوبه عشان يناسب الكوتش وده 4.01 و4.02",
+    "options": [
+        {
+            "statement_en": "Adapt to the client’s storytelling style and explore what the context means to them.",
+            "statement_ar": "يتكيف مع أسلوب السرد ويستكشف ما يعنيه السياق بالنسبة للمستفيد",
+            "comment_en": "adapts to the client’s identity and communication while maintaining useful exploration",
+            "comment_ar": "يحترم أسلوب المستفيد وسياقه دون فقدان الاستكشاف",
+            "is_best": true,
+            "is_worst": false
+        },
+        {
+            "statement_en": "Ask which part of the family story is most significant for today’s focus.",
+            "statement_ar": "يسأل أي جزء من القصة العائلية أكثر ارتباطا بتركيز اليوم",
+            "comment_en": "may help later to focus",
+            "comment_ar": "ممكن يفيد مع الحفاظ على طريقته",
+            "is_best": false,
+            "is_worst": false
+        },
+        {
+            "statement_en": "Require concise answers so the coach can maintain a consistent coaching method.",
+            "statement_ar": "يفرض إجابات مختصرة لضمان ثبات طريقة الكوتش",
+            "comment_en": "",
+            "comment_ar": "",
+            "is_best": false,
+            "is_worst": true
+        },
+        {
+            "statement_en": "Invite the client to continue in the form that communicates the experience best.",
+            "statement_ar": "يدعو المستفيد للاستمرار بالطريقة التي تنقل تجربته بأفضل صورة",
+            "comment_en": "allows storytelling",
+            "comment_ar": "ممكن يفيد مع الحفاظ على طريقته",
+            "is_best": false,
+            "is_worst": false
+        }
+    ]
+}

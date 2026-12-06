@@ -1,0 +1,44 @@
+{
+    "statement_en": "Which set names the four ICF Core Values?",
+    "statement_ar": "أي مجموعة تضم القيم الأساسية الأربع للاتحاد الدولي للكوتشينج؟",
+    "exam_type_id": "1",
+    "profile_type_id": null,
+    "question_type_id": "1",
+    "status": "active",
+    "rationale_en": "C reproduces the four defined ICF Core Values, rather than a collection of desirable coaching qualities. Professionalism, Collaboration, Humanity and Equity are the named values; 1.04 expects coaches to uphold them in practice",
+    "rationale_ar": "الإجابة C بتذكر القيم الأربع بأسمائها المعتمدة وهي الاحترافية والتعاون والإنسانية والإنصاف والجدارة 1.04 بتطلب من الكوتش الالتزام بالقيم دي في الممارسة مش مجرد حفظها",
+    "options": [
+        {
+            "statement_en": "Professionalism, Trust, Growth, Safety",
+            "statement_ar": "الاحترافية والثقة والنمو والأمان",
+            "comment_en": "contains appealing words such as trust, safety and inclusion, but being a useful behavior does not make a term one of the four official value names",
+            "comment_ar": "فيها صفات مهمة زي الثقة والأمان لكنها مش أسماء القيم الأربع المعتمدة",
+            "is_best": false,
+            "is_worst": false
+        },
+        {
+            "statement_en": "Collaboration, Empathy, Justice, Excellence",
+            "statement_ar": "التعاون والتعاطف والعدالة والتميز",
+            "comment_en": "These are admirable qualities, but not the official ICF Core Values",
+            "comment_ar": "هذه صفات مميزة لكنها ليست من القيم الأساسية الأربع المعتمدة",
+            "is_best": false,
+            "is_worst": false
+        },
+        {
+            "statement_en": "Professionalism, Collaboration, Humanity, Equity",
+            "statement_ar": "الاحترافية والتعاون والبشرية والعدالة",
+            "comment_en": "The official values are Professionalism, Collaboration, Humanity and Equity",
+            "comment_ar": "القيم المعتمدة هي الاحترافية والتعاون والإنسانية والإنصاف",
+            "is_best": true,
+            "is_worst": false
+        },
+        {
+            "statement_en": "Integrity, Autonomy, Presence, Inclusion",
+            "statement_ar": "النزاهة والاستقلالية والحضور والشمول",
+            "comment_en": "These are admirable qualities, but not the official ICF Core Values",
+            "comment_ar": "هذه صفات مميزة لكنها ليست من القيم الأساسية الأربع المعتمدة",
+            "is_best": false,
+            "is_worst": false
+        }
+    ]
+}

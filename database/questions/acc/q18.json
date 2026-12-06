@@ -1,0 +1,44 @@
+{
+    "statement_en": "What must a coach disclose when receiving a benefit for a client referral?",
+    "statement_ar": "ما الذي يجب أن يكشفه الكوتش عند حصوله على منفعة مقابل إحالة مستفيد؟",
+    "exam_type_id": "1",
+    "profile_type_id": null,
+    "question_type_id": "1",
+    "status": "active",
+    "rationale_en": "follows Ethics 3.8: a referral-related payment or benefit is disclosed transparently so the client can evaluate the recommendation and the coach’s incentives.",
+    "rationale_ar": "لأن أي عمولة أو منفعة من الإحالة لازم تتوضح للعميل عشان يقدر يقيّم تضارب المصالح المحتمل وده معيار الأخلاقيات 3.8",
+    "options": [
+        {
+            "statement_en": "The benefit only if the client specifically asks about it",
+            "statement_ar": "المنفعة فقط إذا سأل المستفيد عنها مباشرة",
+            "comment_en": "Disclosure is not conditional on a question, monetary threshold or the other party being a credentialed coach.",
+            "comment_ar": "الإفصاح مش مشروط بأن العميل يسأل ولا بقيمة العمولة أو صفة الجهة المحال إليها",
+            "is_best": false,
+            "is_worst": false
+        },
+        {
+            "statement_en": "Only benefits that exceed a substantial monetary threshold",
+            "statement_ar": "المنافع التي تتجاوز حدا ماليا كبيرا فقط",
+            "comment_en": "Disclosure is not conditional on a question, monetary threshold or the other party being a credentialed coach.",
+            "comment_ar": "الإفصاح مش مشروط بأن العميل يسأل ولا بقيمة العمولة أو صفة الجهة المحال إليها",
+            "is_best": false,
+            "is_worst": false
+        },
+        {
+            "statement_en": "Only compensation received from another credentialed coach",
+            "statement_ar": "المقابل الذي يأتي من كوتش معتمد فقط",
+            "comment_en": "Disclosure is not conditional on a question, monetary threshold or the other party being a credentialed coach.",
+            "comment_ar": "الإفصاح مش مشروط بأن العميل يسأل ولا بقيمة العمولة أو صفة الجهة المحال إليها",
+            "is_best": false,
+            "is_worst": false
+        },
+        {
+            "statement_en": "The referral compensation or benefit to the client",
+            "statement_ar": "المقابل أو المنفعة الناتجة عن الإحالة للمستفيد",
+            "comment_en": "2025 Ethics 3.8 requires disclosure of referral compensation and benefits.",
+            "comment_ar": "تلزم القاعدة الأخلاقية 3.8 بالإفصاح عن مقابل أو منفعة الإحالات",
+            "is_best": true,
+            "is_worst": false
+        }
+    ]
+}

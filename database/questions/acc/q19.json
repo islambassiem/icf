@@ -1,0 +1,44 @@
+{
+    "statement_en": "An executive coach works under a company-funded engagement. After three sessions, the HR sponsor asks for the client’s exact comments about their manager, explaining that the manager is being considered for promotion. The written agreement permits reporting attendance and broad progress indicators, but not session dialogue. The sponsor insists that sharing will benefit the client. What should the coach do?",
+    "statement_ar": "يعمل كوتش تنفيذي في برنامج تموله شركة وبعد ثلاث جلسات طلب مسؤول الموارد البشرية معرفة تعليقات المستفيد حرفيا عن مديره بحجة أن المدير مرشح للترقية ينص الاتفاق المكتوب على مشاركة الحضور ومؤشرات التقدم العامة فقط ولا يجيز مشاركة حوارات الجلسات ويؤكد الراعي أن الإفصاح سيخدم المستفيد فما التصرف الأنسب",
+    "exam_type_id": "1",
+    "profile_type_id": null,
+    "question_type_id": "2",
+    "status": "active",
+    "rationale_en": "BEST D honors the actual written boundary: attendance and general progress may be reported, but the manager’s quoted comments were not authorized. It maintains confidentiality without treating the sponsor as an adversary.",
+    "rationale_ar": "لأنه ملتزم بالمسموح في الاتفاق وهو الحضور ومؤشرات التقدم العامة من غير كشف كلام المستفيد عن مديره",
+    "options": [
+        {
+            "statement_en": "Send the favorable comments because the sponsor believes disclosure supports advancement.",
+            "statement_ar": "يرسل التعليقات الإيجابية لأن الراعي يعتقد أن الإفصاح يدعم الترقية",
+            "comment_en": "treats sponsor benefit as consent.",
+            "comment_ar": "يعتبر مصلحة الراعي بديلا عن الموافقة",
+            "is_best": false,
+            "is_worst": true
+        },
+        {
+            "statement_en": "Invite a joint discussion about reporting boundaries without revealing the requested comments",
+            "statement_ar": "يقترح حوارا مشتركا حول حدود التقارير دون كشف التعليقات التي طلبها الراعي",
+            "comment_en": "is a constructive future conversation",
+            "comment_ar": "ممكن يساعدوا في مناقشة حدود المشاركة مستقبلا",
+            "is_best": false,
+            "is_worst": false
+        },
+        {
+            "statement_en": "Refuse to share the comments and explain the limitations of the agreement",
+            "statement_ar": "يسأل المستفيد إن كان يوافق على مشاركة تعليقات محددة في تقرير لاحق",
+            "comment_en": "may seek new permission but cannot replace the present boundary",
+            "comment_ar": "ممكن يساعدوا في مناقشة حدود المشاركة مستقبلا",
+            "is_best": false,
+            "is_worst": false
+        },
+        {
+            "statement_en": "Maintain the agreed boundary and offer only reporting already authorized by the client",
+            "statement_ar": "يحافظ على حدود الاتفاق ويقدم فقط المعلومات التي سبق أن أذن المستفيد بمشاركتها",
+            "comment_en": "protects explicit confidentiality",
+            "comment_ar": "يحمي السرية المتفق عليها ",
+            "is_best": true,
+            "is_worst": false
+        }
+    ]
+}

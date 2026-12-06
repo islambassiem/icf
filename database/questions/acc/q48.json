@@ -1,0 +1,44 @@
+{
+    "statement_en": "Which description best captures being comfortable with not knowing?",
+    "statement_ar": "أي وصف يجسد الارتياح لمساحة عدم المعرفة؟",
+    "exam_type_id": "1",
+    "profile_type_id": null,
+    "question_type_id": "1",
+    "status": "active",
+    "rationale_en": "preserves the client’s ownership of meaning while coach and client tolerate uncertainty. Competency 5.06 is not passive disengagement; it is openness before conclusions are justified.",
+    "rationale_ar": "لأن الحضور وسط عدم المعرفة يعني نسمح للمعنى يظهر من العميل من غير ما نستعجل تفسير وده 5.06",
+    "options": [
+        {
+            "statement_en": "Withholding observations even when invited to share them",
+            "statement_ar": "حجب الملاحظات حتى عندما يدعو المستفيد لمشاركتها",
+            "comment_en": "make curiosity impossible",
+            "comment_ar": "ده مش معناه نمنع كل ملاحظة أو نبطل نسأل لكنه ضد الافتراضات الجاهزة",
+            "is_best": false,
+            "is_worst": false
+        },
+        {
+            "statement_en": "Refusing to ask questions until the answer is certain",
+            "statement_ar": "رفض طرح الأسئلة حتى تتأكد الإجابة",
+            "comment_en": "make curiosity impossible",
+            "comment_ar": "ده مش معناه نمنع كل ملاحظة أو نبطل نسأل لكنه ضد الافتراضات الجاهزة",
+            "is_best": false,
+            "is_worst": false
+        },
+        {
+            "statement_en": "Letting the client’s meaning emerge without forcing an explanation",
+            "statement_ar": "السماح لمعنى المستفيد بالظهور دون فرض تفسير",
+            "comment_en": "5.06 is openness to uncertainty, not disengagement or silence at all costs.",
+            "comment_ar": "تعني 5.06 تقبل عدم اليقين لا الانسحاب أو الصمت بأي ثمن",
+            "is_best": true,
+            "is_worst": false
+        },
+        {
+            "statement_en": "Preparing several assumptions before each client response",
+            "statement_ar": "تحضير عدة افتراضات قبل كل استجابة",
+            "comment_en": "replaces uncertainty with rehearsed assumptions.",
+            "comment_ar": "ده مش معناه نمنع كل ملاحظة أو نبطل نسأل لكنه ضد الافتراضات الجاهزة",
+            "is_best": false,
+            "is_worst": false
+        }
+    ]
+}

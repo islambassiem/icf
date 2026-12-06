@@ -1,0 +1,44 @@
+{
+    "statement_en": "A client is debating whether to accept a prestigious overseas role. They mention elder-care responsibilities, expectations from extended family and a strong sense of loyalty to their community. The coach personally values international mobility and initially thinks the choice is obvious. The client says, “Everyone sees the promotion; few see what leaving would mean.” What response best reflects active listening?",
+    "statement_ar": "يفكر مستفيد في قبول منصب مرموق خارج بلده ويذكر مسؤوليات رعاية أحد كبار السن وتوقعات الأسرة الممتدة والارتباط القوي بمجتمعه يفضل الكوتش شخصيا التنقل الدولي ويرى القرار واضحا في البداية يقول المستفيد الجميع يرى الترقية لكن قلة يفهمون معنى الرحيل بالنسبة لي فما الاستجابة الأكثر إصغاء",
+    "exam_type_id": "1",
+    "profile_type_id": null,
+    "question_type_id": "2",
+    "status": "active",
+    "rationale_en": "reflects the client’s intertwined meanings of professional advancement, elder care and belonging. Under 6.01 listening is situated within identity, relationships and values, not the coach’s personal preference for mobility.",
+    "rationale_ar": "لأنه بيعكس المعاني المتزاحمة عند العميل بين التقدم المهني ورعاية الأهل والانتماء من غير ما يفرض قيم الكوتش وده 6.01",
+    "options": [
+        {
+            "statement_en": "Ask which commitments are most significant in considering the opportunity.",
+            "statement_ar": "يسأل أي الالتزامات أكثر أهمية عند النظر في الفرصة",
+            "comment_en": "explore an important thread",
+            "comment_ar": "بيفتح أجزاء مهمة ",
+            "is_best": false,
+            "is_worst": false
+        },
+        {
+            "statement_en": "Emphasize the promotion’s status and encourage the client to accept quickly",
+            "statement_ar": "يركز على مكانة الترقية ويشجع المستفيد على قبولها بسرعة",
+            "comment_en": "advocates accepting the prestigious role and ignores the client’s broader system",
+            "comment_ar": "لأنه بيفضل هيبة الترقي على كل سياق العميل ",
+            "is_best": false,
+            "is_worst": true
+        },
+        {
+            "statement_en": "Invite the client to describe what leaving would mean for their relationships.",
+            "statement_ar": "يدعو المستفيد لوصف معنى الرحيل بالنسبة لعلاقاته",
+            "comment_en": "explore an important thread",
+            "comment_ar": "بيفتح أجزاء مهمة ",
+            "is_best": false,
+            "is_worst": false
+        },
+        {
+            "statement_en": "Reflect the competing meanings of advancement, care and belonging in the client’s context.",
+            "statement_ar": "يعكس المعاني المتداخلة للتقدم والرعاية والانتماء في سياق المستفيد",
+            "comment_en": "listens through client context rather than imposing mobility values",
+            "comment_ar": " يصغي في سياق المستفيد بدلا من فرض قيمة التنقل",
+            "is_best": true,
+            "is_worst": false
+        }
+    ]
+}

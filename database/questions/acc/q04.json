@@ -1,0 +1,44 @@
+{
+    "statement_en": "What is the primary purpose of reflecting or summarizing client language?",
+    "statement_ar": "ما الغرض الأساسي من انعكاس أو تلخيص كلام المستفيد؟",
+    "exam_type_id": "1",
+    "profile_type_id": null,
+    "question_type_id": "1",
+    "status": "active",
+    "rationale_en": "describes reflection as a check on the accuracy and clarity of what the coach has heard. Under 6.02, the client must remain free to confirm, revise or reject the reflection",
+    "rationale_ar": "لأن الانعكاس وسيلة نتأكد بيها إننا فاهمين المعنى اللي العميل قصده ونسيب له حق التصحيح وده 6.02",
+    "options": [
+        {
+            "statement_en": "Guide the client to the coach’s preferred interpretation",
+            "statement_ar": "توجيه المستفيد إلى التفسير المفضل لدى الكوتش",
+            "comment_en": "substitute the coach’s interpretation",
+            "comment_ar": "بتحول الانعكاس لتوجيه أو استعراض ذاكرة أو تغيير لغة العميل بمصطلحات الكوتش",
+            "is_best": false,
+            "is_worst": false
+        },
+        {
+            "statement_en": "Check clarity and shared understanding of what was communicated",
+            "statement_ar": "التحقق من الوضوح والفهم المشترك لما قيل",
+            "comment_en": "6.02 reflects or summarizes to ensure clarity and understanding",
+            "comment_ar": "تستخدم 6.02 الانعكاس والتلخيص لضمان الوضوح والفهم",
+            "is_best": true,
+            "is_worst": false
+        },
+        {
+            "statement_en": "Demonstrate that the coach remembers every minor detail",
+            "statement_ar": "إثبات تذكر الكوتش لكل تفصيل صغير",
+            "comment_en": "measures listening by recall volume instead of shared understanding",
+            "comment_ar": "بتحول الانعكاس لتوجيه أو استعراض ذاكرة أو تغيير لغة العميل بمصطلحات الكوتش",
+            "is_best": false,
+            "is_worst": false
+        },
+        {
+            "statement_en": "Replace the client’s description with more expert terminology",
+            "statement_ar": "استبدال وصف المستفيد بمصطلحات أكثر تخصصا",
+            "comment_en": "substitute the coach’s interpretation",
+            "comment_ar": "بتحول الانعكاس لتوجيه أو استعراض ذاكرة أو تغيير لغة العميل بمصطلحات الكوتش",
+            "is_best": false,
+            "is_worst": false
+        }
+    ]
+}

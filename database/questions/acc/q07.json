@@ -1,0 +1,44 @@
+{
+    "statement_en": "Which practice most directly demonstrates an ongoing reflective coaching mindset?",
+    "statement_ar": "أي ممارسة تعكس مباشرة العقلية التأملية المستمرة لدى الكوتش؟",
+    "exam_type_id": "1",
+    "profile_type_id": null,
+    "question_type_id": "1",
+    "status": "active",
+    "rationale_en": "is an intentional review of the coach’s own choices and assumptions to improve future practice. That is the ongoing reflective discipline described in 2.03, not a one-off quality metric",
+    "rationale_ar": "لأن الكوتش بيراجع تدخلاته وافتراضاته ويتعلم منها باستمرار وده السلوك التأملي المطلوب في 2.03",
+    "options": [
+        {
+            "statement_en": "Judging session quality only by immediate client satisfaction",
+            "statement_ar": "الحكم على الجودة من رضا المستفيد الفوري فقط",
+            "comment_en": "Client satisfaction, loyalty to one model and counting questions do not by themselves test the coach’s impact, learning or blind spots",
+            "comment_ar": "رضا العميل أو الالتزام بنموذج واحد أو عدد الأسئلة مش دليل كافي على تطور عقلية الكوتش",
+            "is_best": false,
+            "is_worst": false
+        },
+        {
+            "statement_en": "Following one preferred model regardless of client context",
+            "statement_ar": "اتباع نموذج مفضل بغض النظر عن سياق المستفيد",
+            "comment_en": "Client satisfaction, loyalty to one model and counting questions do not by themselves test the coach’s impact, learning or blind spots",
+            "comment_ar": "رضا العميل أو الالتزام بنموذج واحد أو عدد الأسئلة مش دليل كافي على تطور عقلية الكوتش",
+            "is_best": false,
+            "is_worst": false
+        },
+        {
+            "statement_en": "Counting questions asked to demonstrate consistent session activity",
+            "statement_ar": "عد الأسئلة لإثبات ثبات النشاط داخل الجلسة",
+            "comment_en": "Client satisfaction, loyalty to one model and counting questions do not by themselves test the coach’s impact, learning or blind spots",
+            "comment_ar": "رضا العميل أو الالتزام بنموذج واحد أو عدد الأسئلة مش دليل كافي على تطور عقلية الكوتش",
+            "is_best": false,
+            "is_worst": false
+        },
+        {
+            "statement_en": "Reviewing one’s interventions and assumptions after sessions for learning",
+            "statement_ar": "مراجعة التدخلات والافتراضات بعد الجلسات بهدف التعلم",
+            "comment_en": "Reflective practice critically examines the coach’s work and development.",
+            "comment_ar": "الممارسة التأملية تراجع عمل الكوتش وتدعمه في النمو المهني",
+            "is_best": true,
+            "is_worst": false
+        }
+    ]
+}

@@ -1,0 +1,44 @@
+{
+    "statement_en": "A client’s engagement goal is improving delegation. Halfway through today’s session, the client says a recent family event has changed what feels important and asks to explore whether leadership success still means the same thing. The coach worries that this would depart from the sponsor’s development plan. The client remains clear that the conversation matters. What is best?",
+    "statement_ar": "الهدف العام لبرنامج مستفيد هو تحسين التفويض وفي منتصف جلسة اليوم يقول إن حدثا عائليا غيّر أولوياته ويرغب في استكشاف ما إذا كان النجاح القيادي ما زال يعني له الشيء نفسه يقلق الكوتش من الابتعاد عن خطة التطوير التي يرعاها العمل ويؤكد المستفيد أهمية الموضوع فما الأفضل",
+    "exam_type_id": "1",
+    "profile_type_id": null,
+    "question_type_id": "2",
+    "status": "active",
+    "rationale_en": "revisits the agreement because the client has explicitly changed what matters today. Subcompetencies 3.10 and 3.12 protect the client’s desired direction while preserving a clear new focus.",
+    "rationale_ar": "لأنه بيحترم تغير أولويات العميل وبيعيد الاتفاق على اتجاه الجلسة بدل افتراض إن الهدف القديم ما زال مناسب وده 3.10 و3.12",
+    "options": [
+        {
+            "statement_en": "Ask how the new question connects with the client’s broader coaching intentions.",
+            "statement_ar": "يسأل كيف يرتبط السؤال الجديد بمقاصد المستفيد الأشمل من الكوتشينج",
+            "comment_en": "explore relevance and desired outcomes",
+            "comment_ar": "بيساعد الاستكشاف ",
+            "is_best": false,
+            "is_worst": false
+        },
+        {
+            "statement_en": "Insist on delegation because the sponsor’s original development plan takes priority.",
+            "statement_ar": "يصر على التفويض لأن خطة الراعي الأصلية هي الأولى دائما",
+            "comment_en": "replaces client direction with sponsor priority",
+            "comment_ar": "يقدم أجندة الراعي",
+            "is_best": false,
+            "is_worst": true
+        },
+        {
+            "statement_en": "Explore the emerging purpose and revisit the session agreement with the client.",
+            "statement_ar": "يستكشف الهدف الناشئ ويعيد الاتفاق على محور الجلسة مع المستفيد",
+            "comment_en": "collaboratively revisits agreement as client needs evolve",
+            "comment_ar": "يراجع الاتفاق مع تغير احتياجات المستفيد ",
+            "is_best": true,
+            "is_worst": false
+        },
+        {
+            "statement_en": "Acknowledge the change and check what the client wants from this discussion.",
+            "statement_ar": "يعترف بتغير الأولوية ويتحقق مما يريده المستفيد من النقاش",
+            "comment_en": "explore relevance and desired outcomes",
+            "comment_ar": "بيساعد الاستكشاف ",
+            "is_best": false,
+            "is_worst": false
+        }
+    ]
+}

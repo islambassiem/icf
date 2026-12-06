@@ -1,0 +1,44 @@
+{
+    "statement_en": "A client shares an experience of being publicly criticized at work and begins crying. The client says, “I am embarrassed that I am reacting this way.” The coach feels concerned that the emotions may derail the session, but the client has not asked to stop or change topics. What would best cultivate safety at this moment?",
+    "statement_ar": "يحكي مستفيد تجربة تعرض فيها لانتقاد علني في العمل ويبدأ في البكاء ثم يقول أشعر بالحرج لأنني أتفاعل بهذه الطريقة يقلق الكوتش من أن المشاعر قد تعطل الجلسة لكن المستفيد لم يطلب التوقف أو تغيير الموضوع فما الاستجابة الأكثر دعما للأمان في هذه اللحظة",
+    "exam_type_id": "1",
+    "profile_type_id": null,
+    "question_type_id": "2",
+    "status": "active",
+    "rationale_en": "responds compassionately to embarrassment and tears while allowing the client to set the pace. Under 4.04–4.05, support and permission to express feelings come before managing the coach’s discomfort.",
+    "rationale_ar": "لأنه بيتعامل بتعاطف مع دموع العميل وبيخليه هو اللي يختار السرعة المناسبة للاستكشاف وده 4.04 و4.05",
+    "options": [
+        {
+            "statement_en": "Offer a pause and ask whether the client wants to remain with the feeling.",
+            "statement_ar": "يتيح وقفة ويسأل المستفيد إن كان يريد البقاء مع الشعور",
+            "comment_en": "is a nearly equal safety-building invitation",
+            "comment_ar": "قريب جدا من الأفضل ",
+            "is_best": false,
+            "is_worst": false
+        },
+        {
+            "statement_en": "Reflect the embarrassment and invite the client to say more if useful.",
+            "statement_ar": "يعكس الإحراج ويدعو المستفيد لمزيد من الحديث إن رغب",
+            "comment_en": "reflects the feeling",
+            "comment_ar": "بيساعده يعبر لو حابب",
+            "is_best": false,
+            "is_worst": false
+        },
+        {
+            "statement_en": "Acknowledge the experience compassionately and let the client choose the pace",
+            "statement_ar": "يعترف بالتجربة بتعاطف ويترك للمستفيد اختيار وتيرة الاستكشاف",
+            "comment_en": "normalizes space and client choice without minimizing emotion",
+            "comment_ar": "يفسح المجال للمشاعر ويحترم الاختيار ",
+            "is_best": true,
+            "is_worst": false
+        },
+        {
+            "statement_en": "Assure the client that crying is unproductive and quickly return to goals",
+            "statement_ar": "يؤكد للمستفيد أن البكاء غير منتج ويعود بسرعة إلى الأهداف",
+            "comment_en": "invalidates it",
+            "comment_ar": "يقلل من شأن الانفعال",
+            "is_best": false,
+            "is_worst": true
+        }
+    ]
+}

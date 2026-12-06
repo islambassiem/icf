@@ -1,0 +1,44 @@
+{
+    "statement_en": "sponsor pays for coaching. Which principle governs disclosure of session content?",
+    "statement_ar": "عندما يدفع الراعي تكلفة الكوتشينج ما المبدأ الحاكم للإفصاح عن محتوى الجلسات؟",
+    "exam_type_id": "1",
+    "profile_type_id": null,
+    "question_type_id": "1",
+    "status": "active",
+    "rationale_en": "makes disclosure depend on defined information-sharing agreements, informed permission and applicable legal obligations. Under 1.05 and Ethics 2.1–2.3, the person paying is not automatically entitled to the session dialogue",
+    "rationale_ar": "لأنها بترجع للاتفاق الواضح والموافقة والالتزامات القانونية قبل مشاركة أي محتوى وده 1.05 ومعايير السرية",
+    "options": [
+        {
+            "statement_en": "Share positive progress because it benefits the client",
+            "statement_ar": "مشاركة التقدم الإيجابي لأنه يفيد المستفيد",
+            "comment_en": "treat a sponsor’s perceived benefit or request as authorization",
+            "comment_ar": "الراعي حتى لو بيدفع أو قصده خير ما يملكش تلقائيا حق سماع اللي اتقال داخل الجلسة",
+            "is_best": false,
+            "is_worst": false
+        },
+        {
+            "statement_en": "Disclose only within explicit agreements, consent and applicable law",
+            "statement_ar": "الإفصاح وفق الاتفاقات الواضحة والموافقة والقانون المعمول به",
+            "comment_en": "Payment does not override confidentiality and agreed information boundaries.",
+            "comment_ar": "دفع التكلفة لا يلغي السرية ولا حدود تبادل المعلومات المتفق عليها",
+            "is_best": true,
+            "is_worst": false
+        },
+        {
+            "statement_en": "Share anonymized details without discussing disclosure boundaries",
+            "statement_ar": "مشاركة تفاصيل مجهولة الهوية دون مناقشة حدود الإفصاح",
+            "comment_en": "assumes anonymization removes the need to negotiate boundaries",
+            "comment_ar": "الراعي حتى لو بيدفع أو قصده خير ما يملكش تلقائيا حق سماع اللي اتقال داخل الجلسة",
+            "is_best": false,
+            "is_worst": false
+        },
+        {
+            "statement_en": "Disclose developmental themes whenever the sponsor requests them",
+            "statement_ar": "إفصاح محاور التطور متى طلبها الراعي",
+            "comment_en": "treat a sponsor’s perceived benefit or request as authorization",
+            "comment_ar": "الراعي حتى لو بيدفع أو قصده خير ما يملكش تلقائيا حق سماع اللي اتقال داخل الجلسة",
+            "is_best": false,
+            "is_worst": false
+        }
+    ]
+}

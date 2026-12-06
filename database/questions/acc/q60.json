@@ -1,0 +1,44 @@
+{
+    "statement_en": "A client describes a difficult board meeting. While saying, “I was completely calm,” their voice rises and one hand tightens into a fist. They stop and remark, “Actually, perhaps I only stayed silent.” The coach hears the emerging distinction between silence and calm, while seeing a present physical response. What question would best serve the moment?",
+    "statement_ar": "يصف مستفيد اجتماعا صعبا لمجلس الإدارة وبينما يقول كنت هادئا تماما يرتفع صوته وتنقبض يده ثم يتوقف ويقول في الحقيقة ربما كنت صامتا فقط يسمع الكوتش الفرق الناشئ بين الصمت والهدوء ويرى استجابة جسدية حاضرة في اللحظة فما السؤال الأكثر خدمة لهذه اللحظة",
+    "exam_type_id": "1",
+    "profile_type_id": null,
+    "question_type_id": "2",
+    "status": "active",
+    "rationale_en": "attends to the live change in voice and clenched hand and invites the client’s own description of what is happening. The client has just revised “calm” into “silent”; 6.04 and 7.05 make the present experience valuable data.",
+    "rationale_ar": "لأنه بيلتقط تغير الصوت واليد ويسأل العميل عن تجربته دلوقتي خصوصا بعد ما فرّق بنفسه بين الهدوء والسكوت وده 6.04 و7.05",
+    "options": [
+        {
+            "statement_en": "Could your silence have been a way of containing difficult feelings?",
+            "statement_ar": "هل يمكن أن يكون الصمت طريقة لاحتواء مشاعر صعبة؟",
+            "comment_en": "is a possible hypothesis but risks steering toward suppression",
+            "comment_ar": "احتمال ممكن لكنه يميل لتفسير الكبت",
+            "is_best": false,
+            "is_worst": false
+        },
+        {
+            "statement_en": "I noticed your voice and hand changed; what is happening for you now?",
+            "statement_ar": "لاحظت تغير صوتك ويدك فما الذي يحدث داخلك الآن؟",
+            "comment_en": "attends to a live client experience",
+            "comment_ar": "يلتفت إلى الخبرة الحية ",
+            "is_best": true,
+            "is_worst": false
+        },
+        {
+            "statement_en": "What new behavior will you commit to using in the next board meeting?",
+            "statement_ar": "ما السلوك الجديد الذي ستلتزم بتطبيقه في اجتماع المجلس القادم؟",
+            "comment_en": "forces future action before the moment is explored.",
+            "comment_ar": "يقفز إلى إجراء لاحق",
+            "is_best": false,
+            "is_worst": true
+        },
+        {
+            "statement_en": "What are you discovering about the difference between silence and calm?",
+            "statement_ar": "ماذا تكتشف عن الفرق بين الصمت والهدوء بالنسبة لك؟",
+            "comment_en": "is a strong reflection of the verbal realization",
+            "comment_ar": "سؤال قوي ",
+            "is_best": false,
+            "is_worst": false
+        }
+    ]
+}

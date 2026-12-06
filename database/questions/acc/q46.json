@@ -1,0 +1,44 @@
+{
+    "statement_en": "Which exploration most directly addresses sustaining an agreed action?",
+    "statement_ar": "أي استكشاف يعالج مباشرة استدامة إجراء متفق عليه؟",
+    "exam_type_id": "1",
+    "profile_type_id": null,
+    "question_type_id": "1",
+    "status": "active",
+    "rationale_en": "examines the resources, support and barriers that will shape implementation; this is the practical forward-looking emphasis of 8.05 once an action is owned by the client.",
+    "rationale_ar": "لأنها بتساعد العميل يسبق تحديات التنفيذ ويفكر في الدعم والموارد والعوائق وفق 8.05",
+    "options": [
+        {
+            "statement_en": "How many questions did the coach ask this session?",
+            "statement_ar": "كم سؤالا طرح الكوتش في هذه الجلسة؟",
+            "comment_en": "The number of coach questions, history of a leadership theory and a single objectively correct interpretation of the past are not implementation conditions",
+            "comment_ar": "عد الأسئلة أو مقارنة النظريات أو إثبات تفسير واحد للماضي مش بيساعد في استدامة الخطوة",
+            "is_best": false,
+            "is_worst": false
+        },
+        {
+            "statement_en": "Which leadership theory has the longest publication history?",
+            "statement_ar": "أي نظرية قيادية لها أطول تاريخ نشر؟",
+            "comment_en": "The number of coach questions, history of a leadership theory and a single objectively correct interpretation of the past are not implementation conditions",
+            "comment_ar": "عد الأسئلة أو مقارنة النظريات أو إثبات تفسير واحد للماضي مش بيساعد في استدامة الخطوة",
+            "is_best": false,
+            "is_worst": false
+        },
+        {
+            "statement_en": "Which interpretation of the past event is objectively correct?",
+            "statement_ar": "أي تفسير للحدث الماضي صحيح موضوعيا؟",
+            "comment_en": "The number of coach questions, history of a leadership theory and a single objectively correct interpretation of the past are not implementation conditions",
+            "comment_ar": "عد الأسئلة أو مقارنة النظريات أو إثبات تفسير واحد للماضي مش بيساعد في استدامة الخطوة",
+            "is_best": false,
+            "is_worst": false
+        },
+        {
+            "statement_en": "What support or obstacles might influence your follow-through?",
+            "statement_ar": "ما الدعم أو العوائق التي قد تؤثر في تنفيذك؟",
+            "comment_en": "8.05 considers resources, support and potential barriers to moving forward.",
+            "comment_ar": "تتناول 8.05 الموارد والدعم والعوائق المحتملة للتقدم",
+            "is_best": true,
+            "is_worst": false
+        }
+    ]
+}

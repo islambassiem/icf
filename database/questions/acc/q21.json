@@ -1,0 +1,44 @@
+{
+    "statement_en": "At the start of a session, a leader says, “I need to talk about my manager.” After ten minutes of describing incidents, the leader has not stated what they want to leave with. The coach senses frustration but no specific outcome. The leader asks, “Where do we go from here?” What should the coach do next?",
+    "statement_ar": "في بداية جلسة يقول قائد أحتاج أن أتحدث عن مديري ثم يقضي عشر دقائق في وصف المواقف دون أن يوضح ما يريد الخروج به يشعر الكوتش بالإحباط في حديث القائد لكنه لا يرى نتيجة محددة يسأل القائد إلى أين نذهب من هنا فما السؤال أو التدخل الأكثر مناسبة",
+    "exam_type_id": "1",
+    "profile_type_id": null,
+    "question_type_id": "2",
+    "status": "active",
+    "rationale_en": "re-establishes the contract for this session by partnering on an outcome and observable success. The fact that ten minutes have passed does not authorize the coach to choose the topic or technique.",
+    "rationale_ar": "لأنه بيرجع للاتفاق على العميل عايز يحقق إيه وهيعرف منين إنه وصله قبل أي استكشاف إضافي وده 3.06 إلى 3.08",
+    "options": [
+        {
+            "statement_en": "Partner to clarify what the leader wants to accomplish and how success will look.",
+            "statement_ar": "يشارك القائد في توضيح النتيجة المطلوبة وكيف سيعرف تحققها",
+            "comment_en": "contracts for outcome and success",
+            "comment_ar": "يؤسس للنتيجة والنجاح ",
+            "is_best": true,
+            "is_worst": false
+        },
+        {
+            "statement_en": "Ask what would make the remaining conversation useful to the leader",
+            "statement_ar": "يسأل عما يجعل بقية المحادثة مفيدة لهذا القائد",
+            "comment_en": "is very close but does not explicitly address success measures",
+            "comment_ar": "فسؤالين كويسين لكن A أكثر اكتمالا في تأسيس اتفاق الجلسة",
+            "is_best": false,
+            "is_worst": false
+        },
+        {
+            "statement_en": "Reflect the recurring tension and ask what aspect matters most today",
+            "statement_ar": "يعكس التوتر المتكرر ويسأل أي جانب أكثر أهمية اليوم",
+            "comment_en": "usefully narrows the issue before contracting",
+            "comment_ar": "فسؤالين كويسين لكن A أكثر اكتمالا في تأسيس اتفاق الجلسة",
+            "is_best": false,
+            "is_worst": false
+        },
+        {
+            "statement_en": "Choose a conflict-resolution exercise and begin working through it immediately",
+            "statement_ar": "يختار تمرينا لحل الخلافات ويبدأ تطبيقه فورا",
+            "comment_en": "selects an intervention without agreement",
+            "comment_ar": "يختار تدخلا دون اتفاق",
+            "is_best": false,
+            "is_worst": true
+        }
+    ]
+}

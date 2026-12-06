@@ -1,0 +1,44 @@
+{
+    "statement_en": "Across four sessions, a client repeatedly describes saying yes to extra work while later feeling resentful. In today’s session they say, “It happened again, even though I promised myself I would stop.” The coach has heard similar language in each meeting and wonders whether a recurring pattern deserves exploration. The client has not explicitly connected these incidents.",
+    "statement_ar": "على مدار أربع جلسات يصف المستفيد قبوله مهاما إضافية ثم شعوره بالاستياء وفي جلسة اليوم يقول تكرر الأمر رغم وعدي لنفسي بالتوقف سمع الكوتش لغة متشابهة في كل لقاء ويتساءل إن كان نمط متكرر يستحق الاستكشاف ولم يربط المستفيد بنفسه بين هذه الحوادث فما الاستجابة الأقوى",
+    "exam_type_id": "1",
+    "profile_type_id": null,
+    "question_type_id": "2",
+    "status": "active",
+    "rationale_en": "notices a repeated cross-session cycle, shares it tentatively and asks for the client’s interpretation. It integrates 6.06 pattern recognition with 7.08 awareness without assigning a fixed identity.",
+    "rationale_ar": "لأنه بيشارك ملاحظة تكررت عبر جلسات مختلفة من غير تشبث بتفسير وبيسأل العميل شايفها إزاي وده 6.06 مع 7.08",
+    "options": [
+        {
+            "statement_en": "Offer the recurring observation tentatively and ask what the client makes of it.",
+            "statement_ar": "يعرض ملاحظته عن التكرار باحتمالية ويسأل كيف يراها المستفيد",
+            "comment_en": "notices cross-session pattern without labeling identity",
+            "comment_ar": "يلاحظ النمط دون تصنيف الشخصية ",
+            "is_best": true,
+            "is_worst": false
+        },
+        {
+            "statement_en": "Reflect the repeated contrast between agreeing and later feeling resentful.",
+            "statement_ar": "يعكس التناقض المتكرر بين الموافقة والشعور اللاحق بالاستياء",
+            "comment_en": "is safer observations/questions but A most clearly offers the cross-session pattern as a hypothesis",
+            "comment_ar": "مناسب بس أقل شمول في التقاط النمط",
+            "is_best": false,
+            "is_worst": false
+        },
+        {
+            "statement_en": "Ask whether the present event resembles earlier experiences the client has described",
+            "statement_ar": "يسأل إن كان الحدث الحالي يشبه تجارب سابقة وصفها المستفيد",
+            "comment_en": "is safer observations/questions but A most clearly offers the cross-session pattern as a hypothesis",
+            "comment_ar": "مناسب بس أقل شمول في التقاط النمط",
+            "is_best": false,
+            "is_worst": false
+        },
+        {
+            "statement_en": "Tell the client they have a people-pleasing personality that needs correction",
+            "statement_ar": "يخبر المستفيد أن شخصيته ترضي الآخرين وتحتاج إلى تصحيح",
+            "comment_en": "imposes a personality judgment.",
+            "comment_ar": "يفرض وصفا هوياتيا",
+            "is_best": false,
+            "is_worst": true
+        }
+    ]
+}

@@ -1,0 +1,44 @@
+{
+    "statement_en": "When a client expresses a concern about the coaching relationship, the coach should primarily...",
+    "statement_ar": "عندما يعبر المستفيد عن قلق بشأن علاقة الكوتشينج ينبغي للكوتش أساسا أن",
+    "exam_type_id": "1",
+    "profile_type_id": null,
+    "question_type_id": "1",
+    "status": "active",
+    "rationale_en": "directly receives a concern about the relationship. Under 4.05 the coach acknowledges and supports the client’s perceptions and suggestions, even when the feedback is uncomfortable.",
+    "rationale_ar": "لأنها بتعترف بقلق العميل وبتدعوه يشرحه وده احترام لمشاعره وملاحظاته حسب 4.05",
+    "options": [
+        {
+            "statement_en": "Defend the original method as professionally appropriate",
+            "statement_ar": "دافع عن الأسلوب الأصلي بوصفه مهنيا",
+            "comment_en": "Defending method, consulting the sponsor about the complaint or redirecting to performance prioritizes control over trustالدفاع عن الطريقة أو سؤال الراعي أو الهروب للهدف يضيعوا فرصة تقوية الثقة",
+            "comment_ar": "الدفاع عن الطريقة أو سؤال الراعي أو الهروب للهدف يضيعوا فرصة تقوية الثقة",
+            "is_best": false,
+            "is_worst": false
+        },
+        {
+            "statement_en": "Ask the sponsor whether the client’s concern is justified",
+            "statement_ar": "يسأل الراعي إن كان قلق المستفيد مبررا",
+            "comment_en": "Defending method, consulting the sponsor about the complaint or redirecting to performance prioritizes control over trustالدفاع عن الطريقة أو سؤال الراعي أو الهروب للهدف يضيعوا فرصة تقوية الثقة",
+            "comment_ar": "الدفاع عن الطريقة أو سؤال الراعي أو الهروب للهدف يضيعوا فرصة تقوية الثقة",
+            "is_best": false,
+            "is_worst": false
+        },
+        {
+            "statement_en": "Acknowledge the concern and invite the client to explore it",
+            "statement_ar": "يعترف بالقلق ويدعو المستفيد لاستكشافه",
+            "comment_en": "4.05 respects the client’s expression of feelings, concerns and suggestions.",
+            "comment_ar": "تحترم 4.05 مشاعر المستفيد ومخاوفه واقتراحاته",
+            "is_best": true,
+            "is_worst": false
+        },
+        {
+            "statement_en": "Redirect immediately to the agreed performance goal",
+            "statement_ar": "ينتقل فورا إلى هدف الأداء المتفق عليه",
+            "comment_en": "Defending method, consulting the sponsor about the complaint or redirecting to performance prioritizes control over trustالدفاع عن الطريقة أو سؤال الراعي أو الهروب للهدف يضيعوا فرصة تقوية الثقة",
+            "comment_ar": "الدفاع عن الطريقة أو سؤال الراعي أو الهروب للهدف يضيعوا فرصة تقوية الثقة",
+            "is_best": false,
+            "is_worst": false
+        }
+    ]
+}

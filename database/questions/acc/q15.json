@@ -1,0 +1,44 @@
+{
+    "statement_en": "What does awareness of bias require in the coaching mindset?",
+    "statement_ar": "ماذا يتطلب الوعي بالتحيز ضمن العقلية الكوتشينجية؟",
+    "exam_type_id": "1",
+    "profile_type_id": null,
+    "question_type_id": "1",
+    "status": "active",
+    "rationale_en": "recognizes that bias is not eliminated by credentials. Subcompetency 2.04 requires openness to how the coach’s assumptions, cultural context and personal lens influence interpretation.",
+    "rationale_ar": "لأنها بتعترف إن التحيزات والسياق والثقافة ممكن يأثروا على فهم الكوتش حتى لو مدرب كويس وده 2.04",
+    "options": [
+        {
+            "statement_en": "Staying open to how personal and cultural assumptions shape interpretations",
+            "statement_ar": "البقاء منفتحا لتأثير الافتراضات الشخصية والثقافية في التفسير",
+            "comment_en": "2025 competency 2.04 explicitly includes bias, context and culture.",
+            "comment_ar": "تتضمن الجدارة 2.04 التحيز والسياق والثقافة صراحة",
+            "is_best": true,
+            "is_worst": false
+        },
+        {
+            "statement_en": "Assuming neutrality follows automatically from formal training",
+            "statement_ar": "افتراض الحياد تلقائيا بعد التدريب الرسمي",
+            "comment_en": "assumes automatic neutrality",
+            "comment_ar": "الحياد مش شهادة والهرب من الاختلاف أو تجاهله مش بديل عن الوعي الذاتي",
+            "is_best": false,
+            "is_worst": false
+        },
+        {
+            "statement_en": "Avoiding clients whose values differ from the coach’s values",
+            "statement_ar": "تجنب المستفيدين المختلفين عن قيم الكوتش",
+            "comment_en": "avoids difference",
+            "comment_ar": "الحياد مش شهادة والهرب من الاختلاف أو تجاهله مش بديل عن الوعي الذاتي",
+            "is_best": false,
+            "is_worst": false
+        },
+        {
+            "statement_en": "Suppressing all thoughts about social or cultural differences",
+            "statement_ar": "كبت التفكير في جميع الفروق الاجتماعية والثقافية",
+            "comment_en": "suppresses awareness instead of reflecting on it",
+            "comment_ar": "الحياد مش شهادة والهرب من الاختلاف أو تجاهله مش بديل عن الوعي الذاتي",
+            "is_best": false,
+            "is_worst": false
+        }
+    ]
+}

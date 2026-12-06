@@ -1,0 +1,44 @@
+{
+    "statement_en": "Active listening under 6.05 requires integrating which information?",
+    "statement_ar": "يتطلب الإصغاء الفعال في 6.05 دمج أي معلومات؟",
+    "exam_type_id": "1",
+    "profile_type_id": null,
+    "question_type_id": "1",
+    "status": "active",
+    "rationale_en": "identifies the three streams named in 6.05—client words, voice tone and body language—and their integration into the meaning communicated.",
+    "rationale_ar": "لأنها بتجمع الكلمات ونبرة الصوت ولغة الجسد لفهم المعنى الكامل وده 6.05",
+    "options": [
+        {
+            "statement_en": "Sponsor priorities, personality type and performance metrics",
+            "statement_ar": "أولويات الراعي ونمط الشخصية ومؤشرات الأداء",
+            "comment_en": "imports sponsor and typology assumptions",
+            "comment_ar": "التفسير الجاي من الراعي أو الاعتماد على الكلمات وحدها أو حدس الكوتش من غير دليل مش إصغاء متكامل",
+            "is_best": false,
+            "is_worst": false
+        },
+        {
+            "statement_en": "Client words alone, without attention to other signals",
+            "statement_ar": "كلمات المستفيد وحدها دون إشارات أخرى",
+            "comment_en": "excludes nonverbal information",
+            "comment_ar": "التفسير الجاي من الراعي أو الاعتماد على الكلمات وحدها أو حدس الكوتش من غير دليل مش إصغاء متكامل",
+            "is_best": false,
+            "is_worst": false
+        },
+        {
+            "statement_en": "Client words, vocal tone and body language",
+            "statement_ar": "كلمات المستفيد ونبرة صوته ولغة جسده",
+            "comment_en": "6.05 integrates words, tone and body language to understand full meaning.",
+            "comment_ar": "تدمج 6.05 الكلمات والنبرة ولغة الجسد لفهم المعنى الكامل",
+            "is_best": true,
+            "is_worst": false
+        },
+        {
+            "statement_en": "Coach intuition, favorite theory and prewritten questions",
+            "statement_ar": "حدس الكوتش ونظريته المفضلة وأسئلته المعدة",
+            "comment_en": "privileges the coach’s theory instead of the client’s message",
+            "comment_ar": "التفسير الجاي من الراعي أو الاعتماد على الكلمات وحدها أو حدس الكوتش من غير دليل مش إصغاء متكامل",
+            "is_best": false,
+            "is_worst": false
+        }
+    ]
+}

@@ -1,0 +1,44 @@
+{
+    "statement_en": "Which question most directly explores who the client is rather than only what happened?",
+    "statement_ar": "أي سؤال يستكشف من يكون المستفيد أكثر من مجرد ما الذي حدث؟",
+    "exam_type_id": "1",
+    "profile_type_id": null,
+    "question_type_id": "1",
+    "status": "active",
+    "rationale_en": "B asks what belief about the self is becoming visible. It explores the client’s inner meaning-making and identity rather than gathering a chronology of the meeting; this is the Who dimension of 7.03",
+    "rationale_ar": "الإجابة B بتستكشف الاعتقاد اللي بدأ العميل يلاحظه عن نفسه وده شغل الجدارة 7.03 على الشخص ومعانيه مش مجرد تفاصيل الواقعة",
+    "options": [
+        {
+            "statement_en": "How many colleagues attended that meeting?",
+            "statement_ar": "كم زميلا حضر ذلك الاجتماع؟",
+            "comment_en": "collects contextual facts. Facts may be necessary, but none asks what the experience reveals about the client’s thinking or beliefs",
+            "comment_ar": "بتجمع معلومات عن عدد الأشخاص أو وقت الموقف أو التقرير ودي تفاصيل مفيدة أحيانا لكنها مش استكشاف للذات",
+            "is_best": false,
+            "is_worst": false
+        },
+        {
+            "statement_en": "What belief about yourself is becoming visible here?",
+            "statement_ar": "ما الاعتقاد عن نفسك الذي بدأ يظهر لك هنا؟",
+            "comment_en": "asks what belief about the self is becoming visible. It explores the client’s inner meaning-making and identity rather than gathering a chronology of the meeting; this is the Who dimension of 7.03.",
+            "comment_ar": "بتستكشف الاعتقاد اللي بدأ العميل يلاحظه عن نفسه وده شغل الجدارة 7.03 على الشخص ومعانيه مش مجرد تفاصيل الواقعة",
+            "is_best": true,
+            "is_worst": false
+        },
+        {
+            "statement_en": "When exactly did the last incident take place?",
+            "statement_ar": "متى وقع الموقف الأخير بالتحديد؟",
+            "comment_en": "collects contextual facts. Facts may be necessary, but none asks what the experience reveals about the client’s thinking or beliefs",
+            "comment_ar": "بتجمع معلومات عن وقت الموقف ودي تفاصيل مفيدة أحيانا لكنها مش استكشاف للذات",
+            "is_best": false,
+            "is_worst": false
+        },
+        {
+            "statement_en": "Which report recorded the decision afterward?",
+            "statement_ar": "أي تقرير وثق القرار بعد ذلك؟",
+            "comment_en": "collects contextual facts. Facts may be necessary, but none asks what the experience reveals about the client’s thinking or beliefs",
+            "comment_ar": "بتجمع معلومات عن تقرير القرار ودي تفاصيل مفيدة أحيانا لكنها مش استكشاف للذات",
+            "is_best": false,
+            "is_worst": false
+        }
+    ]
+}

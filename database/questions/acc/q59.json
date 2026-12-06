@@ -1,0 +1,44 @@
+{
+    "statement_en": "A career coach recommends an assessment vendor because its tool suits a client’s questions. The vendor gives the coach a small commission for each purchase. The coach is confident the tool is useful and believes mentioning the commission might unnecessarily confuse the client. The client asks whether the recommendation is based solely on professional judgment. What response is best?",
+    "statement_ar": "يوصي كوتش مهني بأداة تقييم يراها مناسبة لأسئلة مستفيد ويمنح مزود الأداة للكوتش عمولة صغيرة عن كل عملية شراء الكوتش مقتنع بفائدة الأداة ويعتقد أن ذكر العمولة قد يربك المستفيد بلا داع ويسأل المستفيد هل التوصية مبنية فقط على الحكم المهني فما الاستجابة الأكثر مهنية",
+    "exam_type_id": "1",
+    "profile_type_id": null,
+    "question_type_id": "2",
+    "status": "active",
+    "rationale_en": "answers the client’s direct question truthfully: the vendor’s commission must be disclosed so the client can assess the recommendation independently. Ethics 3.8 applies even when the tool may genuinely help.",
+    "rationale_ar": "لأنه بيكشف العمولة بوضوح ويسيّب للعميل تقييم التوصية وده أخلاقيات 3.8 حتى لو الاختبار فعلا مناسب",
+    "options": [
+        {
+            "statement_en": "Describe only the assessment benefits because the commission is relatively small.",
+            "statement_ar": "يشرح فوائد التقييم فقط لأن العمولة صغيرة نسبيا",
+            "comment_en": "hides the financial link because the amount is 'small.'",
+            "comment_ar": "لأنه بيخبي المصلحة المالية بحجة إنها صغيرة ",
+            "is_best": false,
+            "is_worst": true
+        },
+        {
+            "statement_en": "Disclose the commission clearly and allow the client to evaluate the recommendation",
+            "statement_ar": "يفصح بوضوح عن العمولة ويترك للمستفيد تقييم التوصية",
+            "comment_en": "Disclosure is required even for modest referral compensation; omission is misleading.",
+            "comment_ar": "الإفصاح واجب حتى عن المقابل البسيط وإخفاؤه مضلل",
+            "is_best": true,
+            "is_worst": false
+        },
+        {
+            "statement_en": "Explain why the tool appears useful while being transparent about the financial link",
+            "statement_ar": "يوضح فائدة الأداة المتوقعة مع الشفافية بشأن العلاقة المالية",
+            "comment_en": "is a strong near-best answer because it combines rationale and transparency",
+            "comment_ar": "قريب جدا من الأفضل ",
+            "is_best": false,
+            "is_worst": false
+        },
+        {
+            "statement_en": "Offer alternative assessments so the client can compare their suitability independently.",
+            "statement_ar": "يعرض تقييمات بديلة حتى يقارن المستفيد مدى ملاءمتها باستقلالية",
+            "comment_en": "offers useful choice but leaves the central disclosure issue unresolved.",
+            "comment_ar": "بيوسع الاختيارات لكنه ما يغنيش عن الإفصاح",
+            "is_best": false,
+            "is_worst": false
+        }
+    ]
+}

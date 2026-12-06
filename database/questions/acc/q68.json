@@ -1,0 +1,44 @@
+{
+    "statement_en": "A client repeatedly states, “I have no options,” yet earlier described declining two invitations and postponing a conversation with a potential mentor. The coach notices a possible discrepancy between “no options” and choices already made. The client appears thoughtful and has invited honest challenge. What would be the strongest intervention without becoming attached to the coach’s interpretation?",
+    "statement_ar": "يكرر مستفيد ليس لدي أي خيارات رغم أنه وصف سابقا رفض دعوتين وتأجيل محادثة مع مرشد محتمل يلاحظ الكوتش تناقضا محتملا بين غياب الخيارات وقرارات اتخذها بالفعل يبدو المستفيد متأملا وقد دعا الكوتش إلى تحد صادق فما التدخل الأقوى دون تعلق الكوتش بتفسيره",
+    "exam_type_id": "1",
+    "profile_type_id": null,
+    "question_type_id": "2",
+    "status": "active",
+    "rationale_en": "asks permission to offer a possible contradiction and to hear the client’s reaction. Under 7.02 and 7.11, respectful challenge is a hypothesis for the client to test, not the coach’s truth.",
+    "rationale_ar": "لأنه بيستأذن يشارك تناقض محتمل وبيسأل العميل عن وقعه عليه من غير تعلق بتفسيره وده 7.02 و7.11",
+    "options": [
+        {
+            "statement_en": "You clearly have options but are avoiding responsibility for taking them.",
+            "statement_ar": "من الواضح أن لديك خيارات لكنك تتهرب من مسؤولية اتخاذها",
+            "comment_en": "makes an accusing inference",
+            "comment_ar": "يتهم المستفيد",
+            "is_best": false,
+            "is_worst": true
+        },
+        {
+            "statement_en": "How do the invitations you declined fit with your sense of no options?",
+            "statement_ar": "كيف تتصل الدعوات التي رفضتها بشعورك بعدم وجود خيارات؟",
+            "comment_en": "already offer valid coaching questions",
+            "comment_ar": "أسئلة قوية لكن C أوضح في ملكية العميل للملاحظة",
+            "is_best": false,
+            "is_worst": false
+        },
+        {
+            "statement_en": "May I share a possible contrast I noticed and hear how it lands for you?",
+            "statement_ar": "هل تسمح لي بمشاركة تناقض محتمل لاحظته ثم أسمع كيف تراه؟",
+            "comment_en": "offers transparent nonattached challenge",
+            "comment_ar": "يقدم تحديا احتماليا غير متشبث ",
+            "is_best": true,
+            "is_worst": false
+        },
+        {
+            "statement_en": "What does “no options” mean to you when you consider those decisions?",
+            "statement_ar": "ما معنى لا خيارات لديك حين تنظر إلى تلك القرارات؟",
+            "comment_en": "already offer valid coaching questions",
+            "comment_ar": "أسئلة قوية لكن C أوضح في ملكية العميل للملاحظة",
+            "is_best": false,
+            "is_worst": false
+        }
+    ]
+}

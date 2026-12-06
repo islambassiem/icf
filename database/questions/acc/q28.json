@@ -1,0 +1,44 @@
+{
+    "statement_en": "A leader believes that asking a colleague for help proves they are not ready for promotion. After exploring several examples, the leader says, “I understand where the belief came from, but I cannot see the situation any other way.” The coach notices the client is stuck in a familiar interpretation and seems willing to experiment with perspectives. What response is most useful?",
+    "statement_ar": "يعتقد قائد أن طلب المساعدة من زميل دليل على عدم استعداده للترقية وبعد استكشاف عدة أمثلة يقول أفهم من أين جاء هذا الاعتقاد لكنني لا أستطيع رؤية الموقف بطريقة مختلفة يلاحظ الكوتش أن المستفيد عالق في تفسير مألوف ويبدو مستعدا لتجربة وجهات نظر أخرى فما السؤال الأكثر فائدة",
+    "exam_type_id": "1",
+    "profile_type_id": null,
+    "question_type_id": "2",
+    "status": "active",
+    "rationale_en": "changes the point of view without announcing the “correct” meaning: the client judges a respected leader rather than immediately defending their own belief. This is an appropriate 7.04/7.10 perspective shift after the client says the current frame is exhausted",
+    "rationale_ar": "لأنه بينقل زاوية النظر لقائد العميل بيحترمه من غير ما يقول له فكر إزاي وده يوسع المنظور وفق 7.04 و7.10",
+    "options": [
+        {
+            "statement_en": "What does being ready for promotion currently mean to you?",
+            "statement_ar": "ما الذي تعنيه لك الجاهزية للترقية في الوقت الحالي؟",
+            "comment_en": "explores the existing definition and can be reasonable but are less fitted to the client’s stated impasse",
+            "comment_ar": "بيستكشف التعريف القديم اللي العميل قال إنه واقف عنده",
+            "is_best": false,
+            "is_worst": false
+        },
+        {
+            "statement_en": "Why do you keep believing something that limits your career development?",
+            "statement_ar": "لماذا تواصل تصديق فكرة تحد من تطورك المهني؟",
+            "comment_en": "judges the belief",
+            "comment_ar": "يحكم على اعتقاده",
+            "is_best": false,
+            "is_worst": true
+        },
+        {
+            "statement_en": "What might become possible if asking for help did not signal unreadiness?",
+            "statement_ar": "ما الذي قد يصبح ممكنا لو لم يكن طلب المساعدة دليلا على عدم الجاهزية؟",
+            "comment_en": "opens a hypothetical reframe and can be reasonable but are less fitted to the client’s stated impasse",
+            "comment_ar": "بيفتح احتمال جديد ",
+            "is_best": false,
+            "is_worst": false
+        },
+        {
+            "statement_en": "How would you view a leader you respect who asked for help here?",
+            "statement_ar": "كيف سترى قائدا تحترمه لو طلب المساعدة في الموقف نفسه؟",
+            "comment_en": "enables a client-owned shift of vantage point",
+            "comment_ar": "يفتح منظورا يملكه المستفيد ",
+            "is_best": true,
+            "is_worst": false
+        }
+    ]
+}

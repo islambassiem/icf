@@ -1,0 +1,44 @@
+{
+    "statement_en": "After a session, a coach realizes they repeatedly asked questions beginning with “Why” and the client became defensive. The coach is disappointed because their intention was to help. A peer offers to review an anonymized excerpt and asks what the coach might learn about curiosity, timing and personal assumptions. What is the most constructive response?",
+    "statement_ar": "بعد جلسة يلاحظ كوتش أنه كرر أسئلة تبدأ بلماذا وأصبح المستفيد دفاعيا يشعر الكوتش بخيبة أمل رغم أن نيته كانت المساعدة ويعرض زميل مراجعة مقتطف لا يكشف الهوية ويسأل عما يمكن تعلمه من الفضول والتوقيت والافتراضات الشخصية فما الاستجابة الأكثر تطورا مهنيا",
+    "exam_type_id": "1",
+    "profile_type_id": null,
+    "question_type_id": "2",
+    "status": "active",
+    "rationale_en": "uses feedback about the client’s defensive reaction to examine the coach’s impact, not merely the coach’s intention. Reflective practice in 2.03 and curiosity in 2.09 turn discomfort into professional learning.",
+    "rationale_ar": "لأنه بيقيّم أثر الأسئلة على العميل ويستقبل التغذية الراجعة للتعلم بدل الدفاع عن حسن النية وده 2.03 و2.09",
+    "options": [
+        {
+            "statement_en": "Defend the questions because helpful intentions outweigh the client’s reaction.",
+            "statement_ar": "يدافع عن الأسئلة لأن النية الحسنة أهم من استجابة المستفيد",
+            "comment_en": "privileges intention over client impact",
+            "comment_ar": "يقدم النية على أثر السلوك",
+            "is_best": false,
+            "is_worst": true
+        },
+        {
+            "statement_en": "Examine the intervention’s impact and invite feedback to improve future practice.",
+            "statement_ar": "يفحص أثر تدخله ويرحب بالتغذية الراجعة لتحسين ممارسته اللاحقة",
+            "comment_en": "uses reflective learning and feedback",
+            "comment_ar": "يتعلم بالتأمل والمراجعة ",
+            "is_best": true,
+            "is_worst": false
+        },
+        {
+            "statement_en": "Test alternative invitations to curiosity with a mentor or supervisor.",
+            "statement_ar": "يجرب صياغات فضول بديلة مع مينتور أو مشرف مهني",
+            "comment_en": "explores alternatives with a mentor",
+            "comment_ar": "خطوات مفيدة لتحسين طريقة الكوتش",
+            "is_best": false,
+            "is_worst": false
+        },
+        {
+            "statement_en": "Reflect on what the client may have experienced when those questions appeared.",
+            "statement_ar": "يتأمل التجربة المحتملة للمستفيد عندما ظهرت تلك الأسئلة",
+            "comment_en": "empathically reviews the client’s experience",
+            "comment_ar": "خطوات مفيدة لتحسين طريقة الكوتش",
+            "is_best": false,
+            "is_worst": false
+        }
+    ]
+}

@@ -1,0 +1,44 @@
+{
+    "statement_en": "A client in a leadership coaching engagement says they may physically harm a colleague tomorrow and gives a specific plan. The original agreement explains limits of confidentiality when serious danger is likely. The coach is unsure which emergency obligations apply locally and wants to protect both safety and trust. What should the coach do first?",
+    "statement_ar": "يقول مستفيد في كوتشينج قيادي إنه قد يعتدي جسديا على زميل غدا ويصف خطة محددة يشرح الاتفاق الأصلي حدود السرية إذا كان خطر الأذى جديا ومحتملا لا يعرف الكوتش بدقة الالتزامات الطارئة المعمول بها محليا ويريد حماية السلامة والثقة معا فما التصرف الأولى بالرعاية",
+    "exam_type_id": "1",
+    "profile_type_id": null,
+    "question_type_id": "2",
+    "status": "active",
+    "rationale_en": "promptly prioritizes safety and follows the emergency and legal procedures that apply in the actual jurisdiction. The serious, specific threat is within the confidentiality exception anticipated by Ethics 2.3; immediate professional support may be needed.",
+    "rationale_ar": "لأنه بيعطي حماية الأشخاص الأولوية وبيتبع إجراءات الطوارئ والقانون المحلي بعد وجود تهديد محدد وقريب وده ضمن استثناءات السرية في أخلاقيات 2.3",
+    "options": [
+        {
+            "statement_en": "Promise secrecy to preserve trust and revisit the threat at the next session.",
+            "statement_ar": "يعد بالسرية للحفاظ على الثقة ويؤجل مراجعة التهديد للجلسة القادمة",
+            "comment_en": "promises secrecy and delays a credible risk of harm",
+            "comment_ar": "لأنه بيعد بسرية مطلقة ويؤجل خطر جدي ",
+            "is_best": false,
+            "is_worst": true
+        },
+        {
+            "statement_en": "Stay attentive to immediate risk while mobilizing appropriate emergency support",
+            "statement_ar": "يبقى منتبها للخطر المباشر أثناء تفعيل الدعم الطارئ المناسب",
+            "comment_en": "strong components of safe response; the precise reporting route cannot be prescribed from an exam vignette without local law.",
+            "comment_ar": "خطوات ممكن تدخل ضمن الاستجابة الصحيحة وفق النظام المحلي",
+            "is_best": false,
+            "is_worst": false
+        },
+        {
+            "statement_en": "Explain the confidentiality limits and seek urgent guidance from appropriate authorities",
+            "statement_ar": "يوضح حدود السرية ويطلب توجيها عاجلا من الجهات المختصة المناسبة",
+            "comment_en": "strong components of safe response; the precise reporting route cannot be prescribed from an exam vignette without local law.",
+            "comment_ar": "خطوات ممكن تدخل ضمن الاستجابة الصحيحة وفق النظام المحلي",
+            "is_best": false,
+            "is_worst": false
+        },
+        {
+            "statement_en": "Prioritize safety and follow the agreed, applicable emergency and legal procedures promptly.",
+            "statement_ar": "يعطي السلامة الأولوية ويتبع الإجراءات الطارئة والقانونية السارية والمتفق عليها فورا",
+            "comment_en": "Credible near-term danger activates safety and applicable disclosure obligations, not absolute secrecy",
+            "comment_ar": "الخطر الجدي القريب يستدعي حماية السلامة والالتزامات القانونية لا السرية المطلقة",
+            "is_best": true,
+            "is_worst": false
+        }
+    ]
+}

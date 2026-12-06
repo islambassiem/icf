@@ -1,0 +1,44 @@
+{
+    "statement_en": "In a reflective pause, which coach action most supports presence?",
+    "statement_ar": "أثناء وقفة تأملية أي تصرف يدعم الحضور أكثر؟",
+    "exam_type_id": "1",
+    "profile_type_id": null,
+    "question_type_id": "1",
+    "status": "active",
+    "rationale_en": "allows reflective space without abandoning attention. This is 5.07: silence is an intentional coaching resource when it suits the client’s emerging learning.",
+    "rationale_ar": "لأن الصمت الواعي بيدي مساحة للتفكير مع بقاء الكوتش حاضر ومتابع وده 5.07",
+    "options": [
+        {
+            "statement_en": "Allowing silence while staying attentive to the client",
+            "statement_ar": "إتاحة الصمت مع الحفاظ على الانتباه للمستفيد",
+            "comment_en": "5.07 allows space for silence, pause and reflection",
+            "comment_ar": "تتيح 5.07 مساحة للصمت والتوقف والتأمل",
+            "is_best": true,
+            "is_worst": false
+        },
+        {
+            "statement_en": "Announcing that silence is reducing session productivity",
+            "statement_ar": "إعلان أن الصمت يقلل إنتاجية الجلسة",
+            "comment_en": "treats silence as failure",
+            "comment_ar": "الصمت مش تضييع وقت ولا فرصة للكوتش يجهز واجب أو يملأ الفراغ بأسئلة",
+            "is_best": false,
+            "is_worst": false
+        },
+        {
+            "statement_en": "Filling the pause with alternative questions",
+            "statement_ar": "ملء الوقفة بأسئلة بديلة",
+            "comment_en": "fills it unnecessarily ",
+            "comment_ar": "الصمت مش تضييع وقت ولا فرصة للكوتش يجهز واجب أو يملأ الفراغ بأسئلة",
+            "is_best": false,
+            "is_worst": false
+        },
+        {
+            "statement_en": "Using the pause to draft the next action plan",
+            "statement_ar": "استغلال الوقفة لكتابة خطة العمل التالية",
+            "comment_en": "mentally leaves the client to plan the next intervention.",
+            "comment_ar": "الصمت مش تضييع وقت ولا فرصة للكوتش يجهز واجب أو يملأ الفراغ بأسئلة",
+            "is_best": false,
+            "is_worst": false
+        }
+    ]
+}

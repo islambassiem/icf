@@ -1,0 +1,44 @@
+{
+    "statement_en": "In a session, a manager says, “I took full responsibility for the failed launch, but the team keeps treating me like the problem.” Later they say, “I keep replaying the meeting.” The coach hears both accountability and a recurring need to be understood. The manager pauses and says, “You know what I mean?” What should the coach do?",
+    "statement_ar": "يقول مدير في جلسة تحملت المسؤولية كاملة عن الإطلاق الفاشل لكن الفريق ما زال يعاملني كأنني المشكلة ثم يقول لاحقا أظل أعيد الاجتماع في رأسي يسمع الكوتش مسؤولية واضحة وحاجة متكررة لأن يُفهم المدير ويتوقف المستفيد قائلا أنت فاهم قصدي فما التصرف الأكثر مناسبة",
+    "exam_type_id": "1",
+    "profile_type_id": null,
+    "question_type_id": "2",
+    "status": "active",
+    "rationale_en": "reflects two strands the client actually voiced—taking responsibility and continuing to replay the meeting—and checks accuracy. This is 6.02 listening with humility rather than a definitive interpretation.",
+    "rationale_ar": "لأنه بيعكس المسؤولية اللي تحملها العميل والأثر اللي لسه عايش معاه وبعدها يتحقق هل ده فهم صحيح وده 6.02",
+    "options": [
+        {
+            "statement_en": "Invite the manager to say more about how others now perceive them.",
+            "statement_ar": "يدعو المدير للتوسع في كيفية رؤية الآخرين له الآن",
+            "comment_en": "may open perspective",
+            "comment_ar": "أسئلة ممكنة لكن C أدق استجابة لطلب الفهم",
+            "is_best": false,
+            "is_worst": false
+        },
+        {
+            "statement_en": "Summarize the team as unfair and encourage the manager to confront them.",
+            "statement_ar": "يلخص أن الفريق ظالم ويشجع المدير على مواجهته",
+            "comment_en": "inserts judgment and advice",
+            "comment_ar": "يضيف حكما ونصيحة",
+            "is_best": false,
+            "is_worst": true
+        },
+        {
+            "statement_en": "Reflect the responsibility and lingering impact, then check whether that captures the experience.",
+            "statement_ar": "يعكس تحمل المسؤولية وأثر الموقف المستمر ويتحقق إن كان فهمه دقيقا",
+            "comment_en": "tests the coach’s understanding",
+            "comment_ar": "يتحقق من الفهم ",
+            "is_best": true,
+            "is_worst": false
+        },
+        {
+            "statement_en": "Ask what feels unfinished about that meeting for the manager",
+            "statement_ar": "يسأل عما لا يزال غير مكتمل بالنسبة للمدير في ذلك الاجتماع",
+            "comment_en": "may explore what remains unresolved ",
+            "comment_ar": "أسئلة ممكنة لكن C أدق استجابة لطلب الفهم",
+            "is_best": false,
+            "is_worst": false
+        }
+    ]
+}

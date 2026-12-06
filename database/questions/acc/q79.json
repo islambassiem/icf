@@ -1,0 +1,44 @@
+{
+    "statement_en": "Six sessions into an engagement, a client says the conversations have become repetitive and are no longer helping. The coach notices the client is less engaged, although the sponsor has praised the program. The client says, “I am not sure this format works for me anymore.” The contract allows review or termination by agreement. What best serves the client?",
+    "statement_ar": "بعد ست جلسات يقول المستفيد إن الحوارات أصبحت متكررة ولم تعد تساعده ويلاحظ الكوتش تراجع مشاركته رغم ثناء الراعي على البرنامج ويقول المستفيد لست متأكدا أن هذا الشكل مناسب لي بعد الآن ويسمح العقد بمراجعة الترتيبات أو إنهائها بالاتفاق فما الاستجابة الأكثر خدمة للمستفيد",
+    "exam_type_id": "1",
+    "profile_type_id": null,
+    "question_type_id": "2",
+    "status": "active",
+    "rationale_en": "C treats the client’s judgment that coaching no longer helps as essential evidence. The coach explores the loss of value and partners on adapting, referral or appropriate closure, consistent with Ethics 4.3 and engagement review.",
+    "rationale_ar": "لأنه بياخد كلام العميل عن فقدان الفائدة بجدية وبيشاركه قرار التعديل أو الإحالة أو الإغلاق وده أخلاقيات 4.3",
+    "options": [
+        {
+            "statement_en": "Revisit the original goals and ask whether they still reflect current priorities.",
+            "statement_ar": "يراجع الأهداف الأصلية ويسأل إن كانت ما زالت تعكس الأولويات",
+            "comment_en": "appropriately open review but C also makes space for a real decision about the relationship",
+            "comment_ar": "بيفتحوا الحوار لكن C بيكمله لاتفاق واضح",
+            "is_best": false,
+            "is_worst": false
+        },
+        {
+            "statement_en": "Continue the same format because sponsor satisfaction confirms coaching effectiveness",
+            "statement_ar": "يواصل الشكل نفسه لأن رضا الراعي يؤكد فعالية الكوتشينج",
+            "comment_en": "uses sponsor satisfaction to override the paying client’s experience",
+            "comment_ar": "لأنه بيعتبر رضا الراعي أهم من تجربة العميل ",
+            "is_best": false,
+            "is_worst": true
+        },
+        {
+            "statement_en": "Explore the changed value together and agree whether to adapt, refer or close.",
+            "statement_ar": "يستكشف تغير القيمة مع المستفيد ويتفقان على التعديل أو الإحالة أو الإغلاق",
+            "comment_en": "Changed value should be addressed with the client; sponsor praise is not a substitute.",
+            "comment_ar": "تغير القيمة يستلزم حوارا مع المستفيد ولا يكفي رضا الراعي",
+            "is_best": true,
+            "is_worst": false
+        },
+        {
+            "statement_en": "Invite feedback about what is missing and what would improve the engagement.",
+            "statement_ar": "يدعو المستفيد لتوضيح ما ينقص العلاقة وما قد يحسنها",
+            "comment_en": "appropriately open review but C also makes space for a real decision about the relationship",
+            "comment_ar": "بيفتحوا الحوار لكن C بيكمله لاتفاق واضح",
+            "is_best": false,
+            "is_worst": false
+        }
+    ]
+}

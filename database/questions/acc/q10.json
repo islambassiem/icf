@@ -1,0 +1,44 @@
+{
+    "statement_en": "What is the focus of competency 7.08?",
+    "statement_ar": "ما محور الجدارة الفرعية 7.08؟",
+    "exam_type_id": "1",
+    "profile_type_id": null,
+    "question_type_id": "1",
+    "status": "active",
+    "rationale_en": "identifies the stated subject of 7.08: influences that sustain or change patterns of thinking, behavior and emotion. It examines the system around a pattern rather than merely describing the event.",
+    "rationale_ar": "لأن 7.08 بتستكشف العوامل اللي بتأثر في أنماط التفكير والسلوك والمشاعر وممكن تخلّيها تتكرر أو تتغير",
+    "options": [
+        {
+            "statement_en": "Factors influencing patterns of behavior, thought or emotion",
+            "statement_ar": "العوامل المؤثرة في أنماط السلوك أو التفكير أو الانفعال",
+            "comment_en": "7.08 helps clients identify influences on current and future patterns.",
+            "comment_ar": "تساعد 7.08 المستفيد على تحديد مؤثرات الأنماط الحالية والمستقبلية",
+            "is_best": true,
+            "is_worst": false
+        },
+        {
+            "statement_en": "Formal accountability measures for an agreed action plan",
+            "statement_ar": "مؤشرات المساءلة الرسمية لخطة عمل متفق عليها",
+            "comment_en": "belongs to accountability planning",
+            "comment_ar": "المساءلة أو تقييم الراعي أو شرح الخدمة موضوعات مختلفة عن فهم النمط",
+            "is_best": false,
+            "is_worst": false
+        },
+        {
+            "statement_en": "The exact meaning of a sponsor’s performance assessment",
+            "statement_ar": "المعنى الحرفي لتقييم الأداء لدى الراعي",
+            "comment_en": "concern sponsor evaluation and contracting, not pattern formation.",
+            "comment_ar": "المساءلة أو تقييم الراعي أو شرح الخدمة موضوعات مختلفة عن فهم النمط",
+            "is_best": false,
+            "is_worst": false
+        },
+        {
+            "statement_en": "The initial explanation of coaching services and fees",
+            "statement_ar": "الشرح الأولي لخدمات الكوتشينج ورسومه",
+            "comment_en": "concern sponsor evaluation and contracting, not pattern formation.",
+            "comment_ar": "المساءلة أو تقييم الراعي أو شرح الخدمة موضوعات مختلفة عن فهم النمط",
+            "is_best": false,
+            "is_worst": false
+        }
+    ]
+}

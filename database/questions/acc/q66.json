@@ -1,0 +1,44 @@
+{
+    "statement_en": "A coach notices that the client has become unusually animated while discussing an overlooked hobby. The original topic was workload pressure. The client says, “I feel different even talking about this, but I am not sure why.” The coach had intended to explore more obstacles and has fifteen minutes left. What is the most present response?",
+    "statement_ar": "يلاحظ الكوتش أن المستفيد أصبح أكثر حيوية بشكل غير معتاد أثناء حديثه عن هواية مهملة وكان موضوع الجلسة الأصلي ضغط العمل يقول المستفيد أشعر بشيء مختلف وأنا أتحدث عن هذا ولا أعرف السبب تماما وكان الكوتش ينوي استكشاف مزيد من العوائق ويتبقى خمس عشرة دقيقة فما الاستجابة الأكثر حضورا",
+    "exam_type_id": "1",
+    "profile_type_id": null,
+    "question_type_id": "2",
+    "status": "active",
+    "rationale_en": "notices the client’s surprising energy around the hobby and makes the client’s meaning—not the original obstacle list—the next focus. It reflects responsiveness under 5.01 and emerging awareness under 5.03.",
+    "rationale_ar": "لأنه بيلاحظ تغير الطاقة عند العميل ويدعوه يفهم بنفسه معناه بدل الالتزام بقائمة العقبات وده 5.01 و5.03",
+    "options": [
+        {
+            "statement_en": "Check whether this topic is relevant to the client’s desired outcome.",
+            "statement_ar": "يتحقق إن كان الموضوع يرتبط بالنتيجة التي يريدها المستفيد",
+            "comment_en": "checks relevance",
+            "comment_ar": "ممكن يفحص الصلة ",
+            "is_best": false,
+            "is_worst": false
+        },
+        {
+            "statement_en": "Return to the obstacle list because the session was booked for workload pressure.",
+            "statement_ar": "يعود لقائمة العوائق لأن الجلسة حجزت لموضوع ضغط العمل",
+            "comment_en": "follows the predetermined list",
+            "comment_ar": "يتقيد بالقائمة",
+            "is_best": false,
+            "is_worst": true
+        },
+        {
+            "statement_en": "Notice the energy shift and invite exploration of what it means to the client.",
+            "statement_ar": "يلتفت إلى تحول الطاقة ويدعو المستفيد لاستكشاف معناه بالنسبة له",
+            "comment_en": "follows emerging energy while respecting client meaning",
+            "comment_ar": "يتبع ما ظهر في طاقة المستفيد ",
+            "is_best": true,
+            "is_worst": false
+        },
+        {
+            "statement_en": "Ask what changed internally when the client mentioned the hobby",
+            "statement_ar": "يسأل عما تغير داخليا حين ذكر المستفيد الهواية",
+            "comment_en": "asks about internal change",
+            "comment_ar": "يستكشف التجربة الداخلية",
+            "is_best": false,
+            "is_worst": false
+        }
+    ]
+}

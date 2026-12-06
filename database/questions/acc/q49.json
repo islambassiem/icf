@@ -1,0 +1,44 @@
+{
+    "statement_en": "Which response best reflects managing a potential conflict of interest?",
+    "statement_ar": "أي استجابة تمثل إدارة تعارض المصالح المحتمل بصورة أفضل؟",
+    "exam_type_id": "1",
+    "profile_type_id": null,
+    "question_type_id": "1",
+    "status": "active",
+    "rationale_en": "combines disclosure and active management of an actual or potential competing interest. Ethics 3.1–3.3 require more than private certainty about one’s impartiality.",
+    "rationale_ar": "لأن تضارب المصالح يحتاج إفصاح ونقاش واتفاقات تديره بوضوح مش مجرد إحساس الكوتش إنه محايد وفق 3.1 إلى 3.3",
+    "options": [
+        {
+            "statement_en": "End the engagement immediately whenever interests overlap",
+            "statement_ar": "إنهاء العلاقة فور تداخل أي مصالح",
+            "comment_en": "assumes every overlap demands termination",
+            "comment_ar": "مش كل تداخل يلزم إنهاء فوري لكن استمرار سري أو إبلاغ الراعي وحده مش حل",
+            "is_best": false,
+            "is_worst": false
+        },
+        {
+            "statement_en": "Tell only the sponsor because they fund the engagement",
+            "statement_ar": "إبلاغ الراعي فقط لأنه يمول العلاقة",
+            "comment_en": "excludes the client",
+            "comment_ar": "مش كل تداخل يلزم إنهاء فوري لكن استمرار سري أو إبلاغ الراعي وحده مش حل",
+            "is_best": false,
+            "is_worst": false
+        },
+        {
+            "statement_en": "Continue when the coach believes personal neutrality is sufficient",
+            "statement_ar": "الاستمرار إذا اعتقد الكوتش أن حياده الشخصي كاف",
+            "comment_en": "relies on self-certification instead of transparency.",
+            "comment_ar": "مش كل تداخل يلزم إنهاء فوري لكن استمرار سري أو إبلاغ الراعي وحده مش حل",
+            "is_best": false,
+            "is_worst": false
+        },
+        {
+            "statement_en": "Disclose relevant interests and manage them through dialogue and agreements",
+            "statement_ar": "كشف المصالح ذات الصلة وإدارتها بالحوار والاتفاقات",
+            "comment_en": "A potential conflict calls for disclosure, reflection, dialogue and appropriate resolution.",
+            "comment_ar": "تستلزم المصالح المتعارضة إفصاحا وتأملا وحوارا ومعالجة مناسبة",
+            "is_best": true,
+            "is_worst": false
+        }
+    ]
+}

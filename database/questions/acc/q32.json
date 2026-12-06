@@ -1,0 +1,44 @@
+{
+    "statement_en": "A client chooses to set a boundary with colleagues and asks the coach to hold them accountable. They dislike external reminders and say past check-ins made them feel controlled. The coach thinks weekly text messages would improve compliance, but the client wants a more self-directed approach. What best aligns with PCC-level facilitation of growth?",
+    "statement_ar": "يختار مستفيد وضع حدود مع زملائه ويطلب من الكوتش دعمه في المساءلة ويقول إنه لا يحب التذكيرات الخارجية وإن المتابعة السابقة جعلته يشعر بالتحكم يعتقد الكوتش أن الرسائل الأسبوعية ستحسن الالتزام لكن المستفيد يريد أسلوبا أكثر استقلالية فما الاستجابة الأقرب لمستوى PCC",
+    "exam_type_id": "1",
+    "profile_type_id": null,
+    "question_type_id": "2",
+    "status": "active",
+    "rationale_en": "explicitly invites a self-directed accountability design because the client has said external reminders feel controlling. This protects the autonomy at the heart of 8.03.",
+    "rationale_ar": "لأنه بيرجع اختيار طريقة المساءلة للعميل نفسه خصوصا إنه صرح إن الرسائل الخارجية بتخليه حاسس بالتحكم وده 8.03",
+    "options": [
+        {
+            "statement_en": "Ask which forms of follow-through have felt supportive rather than controlling",
+            "statement_ar": "يسأل عن طرق المتابعة التي شعر معها بالدعم لا التحكم",
+            "comment_en": "explores what has worked, useful inputs to the client’s eventual design",
+            "comment_ar": "بتساعد العميل يبني نظام يناسبه",
+            "is_best": false,
+            "is_worst": false
+        },
+        {
+            "statement_en": "Invite the client to design an accountability method that preserves their autonomy.",
+            "statement_ar": "يدعو المستفيد لتصميم أسلوب مساءلة يحفظ استقلاليته",
+            "comment_en": "respects client-designed accountability",
+            "comment_ar": "يحترم مساءلة يضعها المستفيد ",
+            "is_best": true,
+            "is_worst": false
+        },
+        {
+            "statement_en": "Send weekly reminders anyway because accountability requires external pressure.",
+            "statement_ar": "يرسل تذكيرات أسبوعية رغم ذلك لأن المساءلة تحتاج ضغطا خارجيا",
+            "comment_en": "overrides a stated boundary",
+            "comment_ar": "يتجاوز حدودا واضحة",
+            "is_best": false,
+            "is_worst": true
+        },
+        {
+            "statement_en": "Explore what signs would help the client recognize progress independently",
+            "statement_ar": "يستكشف المؤشرات التي تساعد المستفيد على إدراك تقدمه بنفسه",
+            "comment_en": "establishes self-monitoring indicators, useful inputs to the client’s eventual design",
+            "comment_ar": "بتساعد العميل يبني نظام يناسبه",
+            "is_best": false,
+            "is_worst": false
+        }
+    ]
+}

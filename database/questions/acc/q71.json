@@ -1,0 +1,44 @@
+{
+    "statement_en": "A newly promoted manager describes a successful approach they created to restore trust in their team. The coach realizes they had suggested a similar idea in an earlier session and feels tempted to remind the manager of that fact. The manager is proud of their own experimentation and wants to reflect on the result. What is the best response?",
+    "statement_ar": "يصف مدير تمت ترقيته حديثا أسلوبا ناجحا ابتكره لاستعادة ثقة فريقه يتذكر الكوتش أنه اقترح فكرة مشابهة في جلسة سابقة ويشعر برغبة في تذكير المدير بذلك يبدو المدير فخورا بتجاربه الشخصية ويريد التأمل في نتائجها فما الاستجابة الأفضل",
+    "exam_type_id": "1",
+    "profile_type_id": null,
+    "question_type_id": "2",
+    "status": "active",
+    "rationale_en": "recognizes the manager’s experimentation as theirs and invites awareness of what the success demonstrates. That is 4.03 acknowledgment joined with client ownership, not coach-centered credit.",
+    "rationale_ar": "لأنه بيقدّر تجربة المدير ونجاحه وبيسأله اكتشافه ده بيكشف عن إيه من غير ما الكوتش ينسب الفكرة لنفسه وده 4.03",
+    "options": [
+        {
+            "statement_en": "Point out that the coach suggested the idea first so credit is accurate",
+            "statement_ar": "يوضح أن الكوتش اقترح الفكرة أولا حتى تنسب الفكرة لصاحبها",
+            "comment_en": "shifts recognition to the coach",
+            "comment_ar": "ينقل الفضل للكوتش",
+            "is_best": false,
+            "is_worst": true
+        },
+        {
+            "statement_en": "Ask what strengths the manager notices in how they led the change",
+            "statement_ar": "يسأل عن نقاط القوة التي يلاحظها المدير في قيادته للتغيير",
+            "comment_en": "excellent probes into strengths and process; D also explicitly honors the successful experiment.",
+            "comment_ar": "أسئلة ممتازة لكن D أوضح في الاعتراف بالتقدم",
+            "is_best": false,
+            "is_worst": false
+        },
+        {
+            "statement_en": "Invite the manager to describe how they developed and tested the approach",
+            "statement_ar": "يدعو المدير لوصف كيفية تطوير الأسلوب وتجربته",
+            "comment_en": "excellent probes into strengths and process; D also explicitly honors the successful experiment.",
+            "comment_ar": "أسئلة ممتازة لكن D أوضح في الاعتراف بالتقدم",
+            "is_best": false,
+            "is_worst": false
+        },
+        {
+            "statement_en": "Recognize the manager’s experimentation and explore what their success reveals",
+            "statement_ar": "يقدر تجربة المدير ويستكشف ما يكشفه النجاح الذي حققه",
+            "comment_en": "honors client insights and agency",
+            "comment_ar": "يعترف بجهد المستفيد واستقلاليته ",
+            "is_best": true,
+            "is_worst": false
+        }
+    ]
+}

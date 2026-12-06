@@ -1,0 +1,44 @@
+{
+    "statement_en": "Which distinction most clearly separates coaching from consulting?",
+    "statement_ar": "ما الفارق الأدق بين الكوتشينج والاستشارات؟",
+    "exam_type_id": "1",
+    "profile_type_id": null,
+    "question_type_id": "1",
+    "status": "active",
+    "rationale_en": "locates the coaching distinction in partnership and client-generated awareness and decisions. Under 1.06 the coach knows when the interaction becomes advice, specialist consulting or therapy.",
+    "rationale_ar": "لأنها بتوضح إن الكوتشينج بيبني وعي العميل واختياراته بالشراكة معاه وده يميز دوره وفق 1.06",
+    "options": [
+        {
+            "statement_en": "Coaching always avoids professional knowledge in every interaction",
+            "statement_ar": "الكوتشينج يمنع أي معرفة مهنية في كل تفاعل",
+            "comment_en": "claim absolute boundaries that are not true",
+            "comment_ar": "استخدام الأسئلة مش كفاية لو الكوتش بيقدم حل جاهز والعكس إن التشابه في بعض الأدوات ما يلغيّش اختلاف الأدوار",
+            "is_best": false,
+            "is_worst": false
+        },
+        {
+            "statement_en": "Coaching partners with clients to develop their own insights and choices",
+            "statement_ar": "الكوتشينج يشارك المستفيد في توليد وعيه واختياراته",
+            "comment_en": "Coaching centers client-generated awareness and autonomy; methodologies may overlap.",
+            "comment_ar": "يركز الكوتشينج على وعي المستفيد واستقلاليته وقد تتداخل بعض الأدوات",
+            "is_best": true,
+            "is_worst": false
+        },
+        {
+            "statement_en": "Consulting never includes reflection, dialogue or collaboration",
+            "statement_ar": "الاستشارات لا تتضمن التأمل أو الحوار أو التعاون",
+            "comment_en": "claim absolute boundaries that are not true",
+            "comment_ar": "استخدام الأسئلة مش كفاية لو الكوتش بيقدم حل جاهز والعكس إن التشابه في بعض الأدوات ما يلغيّش اختلاف الأدوار",
+            "is_best": false,
+            "is_worst": false
+        },
+        {
+            "statement_en": "Consulting is defined primarily by using structured questions",
+            "statement_ar": "تُعرّف الاستشارات أساسا باستخدام الأسئلة المنظمة",
+            "comment_en": "defines consulting by question format, although the purpose of an intervention matters more than its grammar",
+            "comment_ar": "استخدام الأسئلة مش كفاية لو الكوتش بيقدم حل جاهز والعكس إن التشابه في بعض الأدوات ما يلغيّش اختلاف الأدوار",
+            "is_best": false,
+            "is_worst": false
+        }
+    ]
+}

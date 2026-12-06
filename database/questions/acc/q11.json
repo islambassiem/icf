@@ -1,0 +1,44 @@
+{
+    "statement_en": "Which question most directly supports defining measures of success?",
+    "statement_ar": "أي سؤال يدعم بصورة مباشرة تحديد مؤشرات نجاح الجلسة؟",
+    "exam_type_id": "1",
+    "profile_type_id": null,
+    "question_type_id": "1",
+    "status": "active",
+    "rationale_en": "asks the client to name evidence that the conversation achieved its purpose. This converts an abstract topic into client-defined success measures, the focus of 3.08.",
+    "rationale_ar": "لأنها بتسأل العميل عن العلامة اللي هتخليه يعرف إن الجلسة كانت مفيدة وده بيحوّل الهدف لمعيار نجاح يخصه وفق 3.08",
+    "options": [
+        {
+            "statement_en": "What would tell you that this conversation has been useful?",
+            "statement_ar": "ما الذي سيخبرك بأن هذه المحادثة كانت مفيدة لك؟",
+            "comment_en": "3.08 partners on client-defined measures rather than counting topics or selecting tools.",
+            "comment_ar": "تدعم 3.08 مؤشرات نجاح يحددها المستفيد لا مجرد حصر الموضوعات",
+            "is_best": true,
+            "is_worst": false
+        },
+        {
+            "statement_en": "Why has this issue continued despite earlier conversations?",
+            "statement_ar": "لماذا استمرت المشكلة رغم المحادثات السابقة؟",
+            "comment_en": "probes causes; do not defines how the client will recognize session success.",
+            "comment_ar": "بتستكشف أسباب أو أدوات أو أعداد لكنها مش بتحدد معيار النجاح",
+            "is_best": false,
+            "is_worst": false
+        },
+        {
+            "statement_en": "Which coaching framework would you like me to apply?",
+            "statement_ar": "أي نموذج كوتشينج تريد مني تطبيقه؟",
+            "comment_en": "selects a model; do not define how the client will recognize session success.",
+            "comment_ar": "بتستكشف أسباب أو أدوات أو أعداد لكنها مش بتحدد معيار النجاح",
+            "is_best": false,
+            "is_worst": false
+        },
+        {
+            "statement_en": "How many leadership challenges have you encountered recently?",
+            "statement_ar": "كم تحديا قياديا واجهته مؤخرا؟",
+            "comment_en": "counts experiences; do not define how the client will recognize session success.",
+            "comment_ar": "بتستكشف أسباب أو أدوات أو أعداد لكنها مش بتحدد معيار النجاح",
+            "is_best": false,
+            "is_worst": false
+        }
+    ]
+}

@@ -1,0 +1,44 @@
+{
+    "statement_en": "When sharing an observation, what makes the intervention coaching-consistent?",
+    "statement_ar": "عند مشاركة ملاحظة ما الذي يجعل التدخل منسجما مع الكوتشينج؟",
+    "exam_type_id": "1",
+    "profile_type_id": null,
+    "question_type_id": "1",
+    "status": "active",
+    "rationale_en": "makes an observation an invitation rather than a verdict. Subcompetency 7.11 allows sharing observations, knowledge and feelings without attachment, leaving the client the final interpreter.",
+    "rationale_ar": "لأنها بتطرح ملاحظة باحتمالية ومن غير تعلق بصحتها وبتسيب للعميل يختبرها وده 7.11",
+    "options": [
+        {
+            "statement_en": "Presenting it as the hidden truth behind client behavior",
+            "statement_ar": "تقديمها باعتبارها الحقيقة الخفية وراء السلوك",
+            "comment_en": "demand acceptance of the coach’s theory",
+            "comment_ar": "فرض الملاحظة كحقيقة أو مطالبة العميل يوافق عليها يغير دور الكوتش",
+            "is_best": false,
+            "is_worst": false
+        },
+        {
+            "statement_en": "Avoiding all observations regardless of client readiness",
+            "statement_ar": "تجنب كل الملاحظات أيا كانت جاهزية المستفيد",
+            "comment_en": "rejects useful observations even when they could invite awareness.",
+            "comment_ar": "فرض الملاحظة كحقيقة أو مطالبة العميل يوافق عليها يغير دور الكوتش",
+            "is_best": false,
+            "is_worst": false
+        },
+        {
+            "statement_en": "Requiring the client to validate the coach’s interpretation",
+            "statement_ar": "مطالبة المستفيد بتأكيد تفسير الكوتش",
+            "comment_en": "demand acceptance of the coach’s theory",
+            "comment_ar": "فرض الملاحظة كحقيقة أو مطالبة العميل يوافق عليها يغير دور الكوتش",
+            "is_best": false,
+            "is_worst": false
+        },
+        {
+            "statement_en": "Offering it tentatively without attachment to its accuracy",
+            "statement_ar": "طرحها بصورة احتمالية دون تعلق بصحتها",
+            "comment_en": "7.11 explicitly allows nonattached sharing of observations, knowledge and feelings.",
+            "comment_ar": "تسمح 7.11 بمشاركة الملاحظات والمعرفة والمشاعر دون تعلق",
+            "is_best": true,
+            "is_worst": false
+        }
+    ]
+}

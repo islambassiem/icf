@@ -1,0 +1,44 @@
+{
+    "statement_en": "What distinguishes reframing from imposing a new belief?",
+    "statement_ar": "ما الذي يميز إعادة التأطير عن فرض اعتقاد جديد؟",
+    "exam_type_id": "1",
+    "profile_type_id": null,
+    "question_type_id": "1",
+    "status": "active",
+    "rationale_en": "distinguishes client-owned reframing from persuasion. Under 7.10 the coach can widen perspectives, but the client remains free to test, revise or reject any interpretation",
+    "rationale_ar": "لأن إعادة التأطير الحقيقية بتسيب للعميل حرية اكتشاف المعنى الجديد وقبوله أو رفضه وده 7.10",
+    "options": [
+        {
+            "statement_en": "The client must accept a positive alternative before proceeding",
+            "statement_ar": "يجب أن يقبل المستفيد بديلا إيجابيا قبل الاستمرار",
+            "comment_en": "decide in advance that the client must accept a more positive belief, shifting authorship of meaning to the coach.",
+            "comment_ar": "بتجعل الكوتش صاحب التفسير الأكثر تفاؤلا وبتحول الاستكشاف لإقناع",
+            "is_best": false,
+            "is_worst": false
+        },
+        {
+            "statement_en": "The coach offers the most optimistic interpretation available",
+            "statement_ar": "يقدم الكوتش التفسير الأكثر تفاؤلا",
+            "comment_en": "decide in advance that the client must accept a more positive belief, shifting authorship of meaning to the coach.",
+            "comment_ar": "بتجعل الكوتش صاحب التفسير الأكثر تفاؤلا وبتحول الاستكشاف لإقناع",
+            "is_best": false,
+            "is_worst": false
+        },
+        {
+            "statement_en": "The client remains free to discover and choose a new meaning",
+            "statement_ar": "يبقى المستفيد حرا في اكتشاف معنى جديد واختياره",
+            "comment_en": "7.10 supports client-owned shifts in perspective rather than prescribed optimism.",
+            "comment_ar": "تدعم 7.10 تحولا يملكه المستفيد بدلا من فرض التفاؤل",
+            "is_best": true,
+            "is_worst": false
+        },
+        {
+            "statement_en": "The coach persuades the client to reject the old viewpoint",
+            "statement_ar": "يقنع الكوتش المستفيد برفض منظوره السابق",
+            "comment_en": "decide in advance that the client must accept a more positive belief, shifting authorship of meaning to the coach.",
+            "comment_ar": "بتجعل الكوتش صاحب التفسير الأكثر تفاؤلا وبتحول الاستكشاف لإقناع",
+            "is_best": false,
+            "is_worst": false
+        }
+    ]
+}

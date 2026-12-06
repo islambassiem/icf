@@ -1,0 +1,44 @@
+{
+    "statement_en": "A client says in a steady voice, “I am fine with the restructuring.” As they describe the announcement, their breathing becomes shallow and their shoulders stiffen. The coach notices the difference between words and nonverbal signals. The client has not acknowledged the physical change. Which response most effectively demonstrates active listening?",
+    "statement_ar": "يقول المستفيد بصوت ثابت أنا بخير مع إعادة الهيكلة وبينما يصف الإعلان يصبح تنفسه سطحيا ويشتد توتر كتفيه يلاحظ الكوتش اختلافا بين الكلمات والإشارات غير اللفظية ولم يعلق المستفيد على التغير الجسدي فأي استجابة تعكس الإصغاء الفعال بصورة أفضل",
+    "exam_type_id": "1",
+    "profile_type_id": null,
+    "question_type_id": "2",
+    "status": "active",
+    "rationale_en": "brings the discrepancy between spoken reassurance and physical tension into shared awareness as an observation, then asks the client rather than diagnosing. This integrates 6.04 and 6.05.",
+    "rationale_ar": "لأنه بيلاحظ التغير في النفس والكتف بلغة محايدة وبيرجع للعميل يسأله شايف إيه من غير ما يفسر بالنيابة عنه وده 6.04 و6.05",
+    "options": [
+        {
+            "statement_en": "Ask what “fine” means to this client in the current context.",
+            "statement_ar": "يسأل عما تعنيه كلمة بخير لهذا المستفيد في سياقه الحالي",
+            "comment_en": "explores the word 'fine', but do not engage the live nonverbal shift as directly",
+            "comment_ar": "ممكن لكنهم مش بنفس دقة التقاط الإشارة الحالية",
+            "is_best": false,
+            "is_worst": false
+        },
+        {
+            "statement_en": "Share the observed shift neutrally and ask what the client notices now.",
+            "statement_ar": "يشارك التغير الذي لاحظه بحياد ويسأل المستفيد عما يلاحظه الآن",
+            "comment_en": "integrates verbal and nonverbal cues without diagnosis",
+            "comment_ar": "يدمج الإشارات اللفظية وغير اللفظية ",
+            "is_best": true,
+            "is_worst": false
+        },
+        {
+            "statement_en": "Reflect the spoken acceptance and leave room for anything else to emerge.",
+            "statement_ar": "يعكس القبول المعلن ويترك مجالا لظهور شيء آخر",
+            "comment_en": "reflects content, but do not engage the live nonverbal shift as directly",
+            "comment_ar": "ممكن لكنهم مش بنفس دقة التقاط الإشارة الحالية",
+            "is_best": false,
+            "is_worst": false
+        },
+        {
+            "statement_en": "Conclude that the client is suppressing fear and ask them to admit it.",
+            "statement_ar": "يجزم أن المستفيد يكبت الخوف ويطلب منه الاعتراف بذلك",
+            "comment_en": "invents an emotion",
+            "comment_ar": "يفرض شعورا",
+            "is_best": false,
+            "is_worst": true
+        }
+    ]
+}

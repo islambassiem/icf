@@ -1,0 +1,44 @@
+{
+    "statement_en": "Which coaching move best integrates new awareness into growth?",
+    "statement_ar": "أي تدخل يدمج الوعي الجديد بصورة أفضل في النمو؟",
+    "exam_type_id": "1",
+    "profile_type_id": null,
+    "question_type_id": "1",
+    "status": "active",
+    "rationale_en": "bridges insight and future behavior by asking the client how learning may affect their choices. Under 8.01, growth is not merely recognizing something; it is integrating that understanding into ways of seeing and acting.",
+    "rationale_ar": "بتوصل بين الاستبصار الجديد وبين الطريقة اللي العميل ممكن يفكر ويتصرف بيها بعد الجلسة وده المقصود من 8.01",
+    "options": [
+        {
+            "statement_en": "Substituting the coach’s evaluation for the client’s learning",
+            "statement_ar": "استبدال تعلم المستفيد بتقييم الكوتش",
+            "comment_en": "puts the coach in charge of meaning",
+            "comment_ar": "التقييم المفروض أو التكليف غير المرتبط بالاكتشاف أو تكرار الكلام مش معناهم إن العميل دمج تعلمه",
+            "is_best": false,
+            "is_worst": false
+        },
+        {
+            "statement_en": "Assigning an action unrelated to the client’s discovery",
+            "statement_ar": " تكليف المستفيد بإجراء لا يرتبط باكتشافه",
+            "comment_en": "assigns an unrelated task",
+            "comment_ar": "التقييم المفروض أو التكليف غير المرتبط بالاكتشاف أو تكرار الكلام مش معناهم إن العميل دمج تعلمه",
+            "is_best": false,
+            "is_worst": false
+        },
+        {
+            "statement_en": "Repeating the same insight until the client memorizes it",
+            "statement_ar": "تكرار الاستبصار حتى يحفظه المستفيد",
+            "comment_en": "mistakes repetition for integration.",
+            "comment_ar": "التقييم المفروض أو التكليف غير المرتبط بالاكتشاف أو تكرار الكلام مش معناهم إن العميل دمج تعلمه",
+            "is_best": false,
+            "is_worst": false
+        },
+        {
+            "statement_en": "Exploring how new insight may shape the client’s future behavior",
+            "statement_ar": "استكشاف كيف يمكن أن يشكل الاستبصار الجديد سلوك المستفيد",
+            "comment_en": "8.01 connects awareness and learning with worldviews and behavior.",
+            "comment_ar": "تصل 8.01 الوعي والتعلم بالمنظور والسلوك",
+            "is_best": true,
+            "is_worst": false
+        }
+    ]
+}

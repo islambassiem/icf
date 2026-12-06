@@ -1,0 +1,44 @@
+{
+    "statement_en": "What is the clearest function of a session-level agreement?",
+    "statement_ar": "ما الوظيفة الأوضح لاتفاق الجلسة على مستواها الفردي؟",
+    "exam_type_id": "1",
+    "profile_type_id": null,
+    "question_type_id": "1",
+    "status": "active",
+    "rationale_en": "B makes the desired result of this particular conversation a shared decision. Subcompetency 3.06 addresses session outcomes, which may differ from the engagement’s wider purpose",
+    "rationale_ar": "الإجابة B بتعمل اتفاق واضح على النتيجة اللي العميل عايز يخرج بيها من الجلسة الحالية وده صميم 3.06 حتى لو فيه هدف عام للبرنامج",
+    "options": [
+        {
+            "statement_en": "Applying the sponsor’s objectives without reconfirming client intent",
+            "statement_ar": "تطبيق أهداف الراعي دون إعادة تأكيد رغبة المستفيد",
+            "comment_en": "lets the sponsor or old plan displace today’s client priorities",
+            "comment_ar": "بتقدم أجندة الراعي ",
+            "is_best": false,
+            "is_worst": false
+        },
+        {
+            "statement_en": "Partnering to identify the client’s desired outcome for this session",
+            "statement_ar": "الشراكة لتحديد النتيجة التي يريدها المستفيد من الجلسة",
+            "comment_en": "identifies or reconfirms what the client wants to accomplish in the session",
+            "comment_ar": "تحدد 3.06 ما يريد المستفيد تحقيقه في الجلسة أو تعيد تأكيده",
+            "is_best": true,
+            "is_worst": false
+        },
+        {
+            "statement_en": "Treating the original engagement goal as sufficient for every session",
+            "statement_ar": "اعتبار الهدف العام كافيا لجميع الجلسات",
+            "comment_en": "lets the sponsor or old plan displace today’s client priorities",
+            "comment_ar": "بتقدم أجندة الراعي ",
+            "is_best": false,
+            "is_worst": false
+        },
+        {
+            "statement_en": "Selecting the coaching tool before exploring client priorities",
+            "statement_ar": "اختيار الأداة قبل استكشاف أولويات المستفيد",
+            "comment_en": "chooses a technique before agreeing what the client wants",
+            "comment_ar": "بتكتفي بالاتفاق القديم أو بتبدأ بالأداة قبل ما نعرف الاتجاه",
+            "is_best": false,
+            "is_worst": false
+        }
+    ]
+}

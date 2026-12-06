@@ -1,0 +1,44 @@
+{
+    "statement_en": "During a wellbeing session, a client reports weeks of severe sleep disruption, persistent hopelessness and difficulty completing daily activities. The coach is not clinically trained. The client asks for a diagnosis and says coaching should be enough because they trust the coach. The client still wishes to discuss their values and support systems. What should the coach do?",
+    "statement_ar": "أثناء جلسة للرفاه النفسي تحدث المستفيد عن أسابيع من اضطراب النوم الشديد وفقدان الأمل المستمر وصعوبة أداء الأنشطة اليومية والكوتش غير مؤهل سريريا طلب المستفيد تشخيصا وأكد أن الكوتشينج كاف لأنه يثق بالكوتش ومع ذلك يرغب في مناقشة قيمه ومصادر الدعم المتاحة فما التصرف المهني الأفضل",
+    "exam_type_id": "1",
+    "profile_type_id": null,
+    "question_type_id": "2",
+    "status": "active",
+    "rationale_en": "recognizes that persistent hopelessness and serious impairment call for appropriate clinical assessment, not a coach-generated diagnosis. It maintains 1.06–1.07 boundaries while collaborating with the client on safe next steps.",
+    "rationale_ar": "لأنه بيحترم حدود الكوتشينج وبيشجع على تقييم مهني مناسب من غير ما يسلب العميل قراره وده 1.06 و1.07",
+    "options": [
+        {
+            "statement_en": "Provide a likely diagnosis to reassure the client before continuing with coaching.",
+            "statement_ar": "يقدم تشخيصا مرجحا لطمأنة المستفيد ثم يواصل الكوتشينج",
+            "comment_en": "diagnoses without training",
+            "comment_ar": "يشخص دون تأهيل",
+            "is_best": false,
+            "is_worst": true
+        },
+        {
+            "statement_en": "Clarify coaching limits and encourage appropriate clinical support while respecting client agency.",
+            "statement_ar": "يوضح حدود الكوتشينج ويشجع الدعم السريري المناسب مع احترام استقلالية المستفيد",
+            "comment_en": "respects competence boundaries and referral",
+            "comment_ar": "يلتزم بحدود الاختصاص والإحالة ",
+            "is_best": true,
+            "is_worst": false
+        },
+        {
+            "statement_en": "Discuss suitable referral possibilities and collaboratively clarify what coaching can still offer",
+            "statement_ar": "يناقش خيارات الإحالة المناسبة ويتفق مع المستفيد على ما قد يقدمه الكوتشينج",
+            "comment_en": "is also very strong and may be nearly equivalent",
+            "comment_ar": "قريب جدا من الأفضل ",
+            "is_best": false,
+            "is_worst": false
+        },
+        {
+            "statement_en": "Explore the client’s support systems while remaining alert to the need for referral.",
+            "statement_ar": "يستكشف مصادر الدعم مع بقاء الانتباه للحاجة إلى إحالة مهنية",
+            "comment_en": "may support the client but is incomplete if it delays addressing the evident need for specialist support",
+            "comment_ar": "ممكن يكون جزءا من الدعم لكنه مش كفاية وحده",
+            "is_best": false,
+            "is_worst": false
+        }
+    ]
+}

@@ -1,0 +1,44 @@
+{
+    "statement_en": "A coach wants to use an AI service to summarize client recordings. The service stores uploaded audio on external servers and may reuse it for product improvement. The coach’s current agreement mentions only private handwritten notes. The client has not been informed of the new technology. The coach thinks anonymizing the file name will be enough. What is most appropriate?",
+    "statement_ar": "يريد كوتش استخدام خدمة ذكاء اصطناعي لتلخيص تسجيلات المستفيدين وتحتفظ الخدمة بالصوت على خوادم خارجية وقد تعيد استخدامه لتحسين المنتج الاتفاق الحالي لا يتناول سوى الملاحظات الورقية الخاصة ولم يتم إبلاغ المستفيد باستخدام التقنية الجديدة ويرى الكوتش أن حذف الاسم من الملف سيكون كافيا فما التصرف الأنسب",
+    "exam_type_id": "1",
+    "profile_type_id": null,
+    "question_type_id": "2",
+    "status": "active",
+    "rationale_en": "addresses both requirements before any upload: understand the vendor’s retention and reuse practices, then obtain meaningful client agreement about the technology and risks. Ethics 2.4–2.5 keep responsibility with the coach.",
+    "rationale_ar": "لأنه بيراجع تخزين التسجيلات واستخدامها وبيحصل على موافقة واعية قبل الرفع وده مسؤولية الكوتش في الأخلاقيات 2.4 و2.5",
+    "options": [
+        {
+            "statement_en": "Explain the proposed tool and invite the client to consider the privacy implications",
+            "statement_ar": "يشرح الأداة المقترحة ويدعو المستفيد لمناقشة آثارها على الخصوصية",
+            "comment_en": "starts informed discussion",
+            "comment_ar": "خطوة مفيدة لكنها ما تغنيش عن التحقق والموافقة",
+            "is_best": false,
+            "is_worst": false
+        },
+        {
+            "statement_en": "Review data practices and obtain informed agreement before uploading any client recordings.",
+            "statement_ar": "يراجع ممارسات البيانات ويحصل على اتفاق مستنير قبل رفع أي تسجيلات للمستفيد",
+            "comment_en": "Technology does not transfer the coach’s duties",
+            "comment_ar": "لا تنقل التقنية مسؤولية الكوتش ",
+            "is_best": true,
+            "is_worst": false
+        },
+        {
+            "statement_en": "Upload anonymized filenames now because the platform handles the remaining privacy risks",
+            "statement_ar": "يرفع الملفات بعد تغيير أسمائها لأن المنصة مسؤولة عن باقي مخاطر الخصوصية",
+            "comment_en": "uninformed uploading is unacceptable",
+            "comment_ar": "والرفع دون اتفاق مستنير غير مقبول",
+            "is_best": false,
+            "is_worst": true
+        },
+        {
+            "statement_en": "Offer a compliant alternative that avoids transferring identifiable client recordings externally.",
+            "statement_ar": "يقدم بديلا ممتثلا لا ينقل تسجيلات المستفيد التي قد تحدد هويته",
+            "comment_en": "may be a protective alternative but does not replace due diligence on the proposed tool.",
+            "comment_ar": "خطوة مفيدة لكنها ما تغنيش عن التحقق والموافقة",
+            "is_best": false,
+            "is_worst": false
+        }
+    ]
+}

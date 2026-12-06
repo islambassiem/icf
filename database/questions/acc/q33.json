@@ -1,0 +1,44 @@
+{
+    "statement_en": "A coach finishes a difficult personal phone call minutes before an executive session and notices irritation and reduced attention. The client arrives and wants to discuss an emotionally significant decision. The coach recognizes that personal stress may compromise presence today. The client has flexible scheduling and there is no emergency. Which response demonstrates the strongest professional mindset?",
+    "statement_ar": "ينهي كوتش مكالمة شخصية صعبة قبل دقائق من جلسة تنفيذية ويلاحظ توترا وتشتتا في انتباهه يصل المستفيد ويرغب في مناقشة قرار شديد الأهمية العاطفية ويدرك الكوتش أن ضغطه الشخصي قد يضعف حضوره اليوم لدى المستفيد مرونة في المواعيد ولا توجد حالة طارئة فما الاستجابة الأكثر مهنية",
+    "exam_type_id": "1",
+    "profile_type_id": null,
+    "question_type_id": "2",
+    "status": "active",
+    "rationale_en": "treats the coach’s impaired readiness as a professional responsibility: assess capacity honestly and agree a suitable adjustment with the client if presence is compromised. Mindset 2.06–2.08 includes regulation, well-being and seeking support.",
+    "rationale_ar": "لأنه بيفحص قدرة الكوتش على الحضور بصدق ولو متأثرة يشترك مع العميل في تعديل مناسب وده من 2.06 إلى 2.08",
+    "options": [
+        {
+            "statement_en": "Seek consultation later to understand how personal stress affected practice.",
+            "statement_ar": "يطلب مشورة لاحقة لفهم أثر الضغوط الشخصية على الممارسة",
+            "comment_en": "is valuable reflection afterward but does not solve today’s capacity question",
+            "comment_ar": "مفيد للتعلم بعد الجلسة",
+            "is_best": false,
+            "is_worst": false
+        },
+        {
+            "statement_en": "Assess readiness honestly and collaborate on a suitable adjustment if presence is impaired.",
+            "statement_ar": "يقيّم جاهزيته بصدق ويتعاون على تعديل مناسب إن كان حضوره متأثرا",
+            "comment_en": "Mindset includes self-regulation, well-being and acknowledging limitations; concealment does not restore presence",
+            "comment_ar": "تشمل العقلية التنظيم الذاتي والرفاه وحدود الأداء وإخفاء التوتر لا يعيد الحضور",
+            "is_best": true,
+            "is_worst": false
+        },
+        {
+            "statement_en": "Proceed unchanged and hide the irritation so the client notices nothing",
+            "statement_ar": "يستمر دون تعديل ويخفي انزعاجه كي لا يلاحظ المستفيد شيئا",
+            "comment_en": "conceals stress while assuming attention can be faked",
+            "comment_ar": "لأنه بيخفي الانفعال كأن الإخفاء يعني حضور ",
+            "is_best": false,
+            "is_worst": true
+        },
+        {
+            "statement_en": "Use self-regulation briefly and check whether attention can genuinely be restored",
+            "statement_ar": "يمارس تنظيما ذاتيا قصيرا ويتحقق إن كان الانتباه قد عاد فعلا",
+            "comment_en": "may restore readiness if genuinely effective",
+            "comment_ar": "ممكن يساعد على التنظيم ",
+            "is_best": false,
+            "is_worst": false
+        }
+    ]
+}

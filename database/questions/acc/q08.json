@@ -1,0 +1,44 @@
+{
+    "statement_en": "Which behavior best demonstrates awareness of what is emerging now?",
+    "statement_ar": "أي سلوك يعكس الوعي بما يتشكل الآن في الجلسة؟",
+    "exam_type_id": "1",
+    "profile_type_id": null,
+    "question_type_id": "1",
+    "status": "active",
+    "rationale_en": "stays with a present shift while allowing its meaning to emerge from the client. Subcompetency 5.03 concerns awareness of what is unfolding now, not just monitoring the planned agenda",
+    "rationale_ar": "لأنها بتخلي الكوتش حاضر مع التغير اللي حصل دلوقتي وفضولي لمعناه بدل ما يسبق العميل بالتفسير وده 5.03",
+    "options": [
+        {
+            "statement_en": "Comparing the client’s response with an average benchmark",
+            "statement_ar": "مقارنة استجابة المستفيد بمتوسط معياري",
+            "comment_en": "compares the client to an external norm",
+            "comment_ar": "المقارنات أو تفسير الصمت تلقائيا أو التمسك بالخطة كلها بتبعد الكوتش عن اللحظة الحية",
+            "is_best": false,
+            "is_worst": false
+        },
+        {
+            "statement_en": "Concluding that a long pause always indicates resistance",
+            "statement_ar": "الجزم بأن الصمت الطويل دليل مقاومة دائما",
+            "comment_en": "interprets silence as resistance; ",
+            "comment_ar": "المقارنات أو تفسير الصمت تلقائيا أو التمسك بالخطة كلها بتبعد الكوتش عن اللحظة الحية",
+            "is_best": false,
+            "is_worst": false
+        },
+        {
+            "statement_en": "Following a prepared sequence despite an unexpected client insight",
+            "statement_ar": "اتباع تسلسل معد مسبقا رغم ظهور استبصار مفاجئ",
+            "comment_en": "ignores a live discovery.",
+            "comment_ar": "المقارنات أو تفسير الصمت تلقائيا أو التمسك بالخطة كلها بتبعد الكوتش عن اللحظة الحية",
+            "is_best": false,
+            "is_worst": false
+        },
+        {
+            "statement_en": "Noticing a current shift and staying curious about its meaning",
+            "statement_ar": "ملاحظة تحول يحدث الآن والبقاء فضوليا لمعناه",
+            "comment_en": "5.03 is attention to what emerges for client and coach in the present moment.",
+            "comment_ar": "تعني 5.03 ملاحظة ما يظهر للكوتش والمستفيد في اللحظة الراهنة",
+            "is_best": true,
+            "is_worst": false
+        }
+    ]
+}

@@ -1,0 +1,44 @@
+{
+    "statement_en": "Near the final session of a six-month engagement, a leader notes they have become more confident in difficult conversations. They also worry about reverting once coaching ends. The sponsor has observed meaningful improvement, but the leader wants to define their own way to continue learning. What would most effectively sustain growth?",
+    "statement_ar": "قرب الجلسة الأخيرة من برنامج استمر ستة أشهر يلاحظ قائد أنه أصبح أكثر ثقة في الحوارات الصعبة لكنه يقلق من العودة إلى عاداته القديمة بعد انتهاء الكوتشينج وقد لاحظ الراعي تحسنا ملموسا لكن القائد يريد تحديد طريقته الشخصية للاستمرار في التعلم فما الاستجابة الأكثر دعما لاستدامة النمو",
+    "exam_type_id": "1",
+    "profile_type_id": null,
+    "question_type_id": "2",
+    "status": "active",
+    "rationale_en": "both acknowledges real progress and partners on the client’s independent continuation plan. It links 8.07 sustaining growth with 8.08 recognizing success and avoids making the client dependent on the coach.",
+    "rationale_ar": "لأنه بيحتفي بالتقدم وبيصمم مع العميل طريقة يحافظ بيها على تعلمه باستقلال بعد انتهاء البرنامج وده 8.07 و8.08",
+    "options": [
+        {
+            "statement_en": "Acknowledge the client’s growth and co-design how they will sustain learning independently.",
+            "statement_ar": "يقدر نمو المستفيد ويشاركه تصميم طريقة مستقلة لاستدامة التعلم",
+            "comment_en": "recognizes progress while creating client-owned continuity",
+            "comment_ar": "يعترف بالتقدم ويبني الاستدامة باستقلالية ",
+            "is_best": true,
+            "is_worst": false
+        },
+        {
+            "statement_en": "يقدر نمو المستفيد ويشاركه تصميم طريقة مستقلة لاستدامة التعلم",
+            "statement_ar": "يدعو للتأمل في العوامل التي ساعدت على تنمية الثقة طوال البرنامج",
+            "comment_en": "clarifies earlier learning ",
+            "comment_ar": "مفيد لبناء الاستدامة",
+            "is_best": false,
+            "is_worst": false
+        },
+        {
+            "statement_en": "Insist on continuing paid sessions because progress will otherwise disappear.",
+            "statement_ar": "يصر على تمديد جلسات مدفوعة لأن التقدم سيختفي بخلاف ذلك",
+            "comment_en": "makes dependency the solution.",
+            "comment_ar": "يصنع اعتمادا على الكوتش",
+            "is_best": false,
+            "is_worst": true
+        },
+        {
+            "statement_en": "Ask which practices the client wants to carry into future challenges.",
+            "statement_ar": "يسأل عن الممارسات التي يريد المستفيد نقلها إلى التحديات المقبلة",
+            "comment_en": "identifies future practices; both may contribute but A integrates recognition with client-owned sustainability.",
+            "comment_ar": "مفيد لبناء الاستدامة",
+            "is_best": false,
+            "is_worst": false
+        }
+    ]
+}

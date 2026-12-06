@@ -1,0 +1,44 @@
+{
+    "statement_en": "A client selects an action to request feedback from peers after recognizing that they avoid uncertainty. They feel enthusiastic but admit that criticism could trigger old defensiveness. The coach and client have agreed on the action, and the client asks how to make it sustainable. Which question would most usefully facilitate growth?",
+    "statement_ar": "يختار مستفيد إجراء يتمثل في طلب تغذية راجعة من زملائه بعدما أدرك أنه يتجنب عدم اليقين ويشعر بالحماس لكنه يعترف بأن النقد قد يعيد دفاعيته القديمة اتفق الكوتش والمستفيد على الإجراء ويسأل المستفيد كيف يمكن جعل التنفيذ مستداما فما السؤال الأكثر نفعا للنمو",
+    "exam_type_id": "1",
+    "profile_type_id": null,
+    "question_type_id": "2",
+    "status": "active",
+    "rationale_en": "uses a barrier the client named—possible defensiveness after criticism—to co-design supportive responses and resources. This is practical 8.05 once the action is agreed.",
+    "rationale_ar": "لأنه بيربط التنفيذ بالعائق اللي العميل سماه وهو دفاعيته المحتملة وقت النقد وبيستكشف الدعم المناسب وده 8.05",
+    "options": [
+        {
+            "statement_en": "What support and responses would help you stay engaged if criticism arises?",
+            "statement_ar": "ما الدعم والاستجابات التي تساعدك على الاستمرار إذا ظهر نقد؟",
+            "comment_en": "anticipates a client-named barrier and support",
+            "comment_ar": "يعالج عائقا ذكره المستفيد",
+            "is_best": true,
+            "is_worst": false
+        },
+        {
+            "statement_en": "What would you learn about yourself by completing this experiment?",
+            "statement_ar": "ماذا قد تتعلم عن نفسك عند إتمام هذه التجربة؟",
+            "comment_en": "may deepen learning",
+            "comment_ar": "ممكن يكملوا تصميم التعلم والمتابعة",
+            "is_best": false,
+            "is_worst": false
+        },
+        {
+            "statement_en": "How will you recognize progress even if some feedback feels uncomfortable?",
+            "statement_ar": "كيف ستلاحظ التقدم حتى لو شعرت بعدم ارتياح لبعض التعليقات؟",
+            "comment_en": "defines progress",
+            "comment_ar": "ممكن يكملوا تصميم التعلم والمتابعة",
+            "is_best": false,
+            "is_worst": false
+        },
+        {
+            "statement_en": "Can you promise not to react defensively when colleagues give critical feedback?",
+            "statement_ar": "هل يمكنك أن تعد بألا تدافع عن نفسك عندما يقدم الزملاء نقدا؟",
+            "comment_en": "demands an unrealistic emotional guarantee.",
+            "comment_ar": "يطلب ضمانا انفعاليا غير واقعي",
+            "is_best": false,
+            "is_worst": true
+        }
+    ]
+}

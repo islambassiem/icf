@@ -1,0 +1,44 @@
+{
+    "statement_en": "When should an established coaching agreement be revisited?",
+    "statement_ar": "متى ينبغي إعادة النظر في اتفاق الكوتشينج القائم؟",
+    "exam_type_id": "1",
+    "profile_type_id": null,
+    "question_type_id": "1",
+    "status": "active",
+    "rationale_en": "recognizes that the agreement is a living partnership. Under 3.12 it should be revisited when needs, direction or effectiveness shift, not only at the beginning or end.",
+    "rationale_ar": "لأن الاتفاق بيتراجع لما يظهر إن الأسلوب أو الاتجاه ما بقاش مناسب لاحتياج العميل وده 3.12",
+    "options": [
+        {
+            "statement_en": "Only after the final scheduled coaching session has finished",
+            "statement_ar": "فقط بعد انتهاء آخر جلسة مجدولة",
+            "comment_en": "make review dependent on schedule or sponsor preference",
+            "comment_ar": "المراجعة مش حصرية لنهاية البرنامج ولا لرغبة الراعي أو لتمرير أداة مفضلة",
+            "is_best": false,
+            "is_worst": false
+        },
+        {
+            "statement_en": "When changes suggest the approach may no longer meet client needs",
+            "statement_ar": "عندما تشير التغيرات إلى أن الأسلوب لم يعد يلبي احتياجات المستفيد",
+            "comment_en": "3.12 directs the coach to revisit the agreement as needed to serve the client.",
+            "comment_ar": "تدعو 3.12 لمراجعة الاتفاق متى اقتضت احتياجات المستفيد",
+            "is_best": true,
+            "is_worst": false
+        },
+        {
+            "statement_en": "Whenever the coach wants to introduce a favored assessment",
+            "statement_ar": "كلما رغب الكوتش في استخدام تقييم مفضل",
+            "comment_en": "uses re-contracting merely to introduce a coach-favored tool.",
+            "comment_ar": "المراجعة مش حصرية لنهاية البرنامج ولا لرغبة الراعي أو لتمرير أداة مفضلة",
+            "is_best": false,
+            "is_worst": false
+        },
+        {
+            "statement_en": "Only when the sponsor requests additional performance indicators",
+            "statement_ar": "فقط عندما يطلب الراعي مؤشرات أداء إضافية",
+            "comment_en": "make review dependent on schedule or sponsor preference",
+            "comment_ar": "المراجعة مش حصرية لنهاية البرنامج ولا لرغبة الراعي أو لتمرير أداة مفضلة",
+            "is_best": false,
+            "is_worst": false
+        }
+    ]
+}

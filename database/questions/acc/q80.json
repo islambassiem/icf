@@ -1,0 +1,44 @@
+{
+    "statement_en": "A client describes a career move as “standing at the edge of a cliff.” They have been assuming that the problem is fear of falling, then say, “Maybe what frightens me is what happens if I actually cross.” The coach recognizes that the client is revising their own metaphor and wants to avoid substituting a new story. What is the best response?",
+    "statement_ar": "يصف مستفيد انتقالا مهنيا بأنه وقوف على حافة هاوية وكان يظن أن المشكلة هي الخوف من السقوط ثم يقول ربما ما يخيفني هو ما سيحدث لو عبرت بالفعل يدرك الكوتش أن المستفيد بدأ يغير استعاراته بنفسه ويريد ألا يستبدلها بقصة جديدة من عنده فما الاستجابة الأفضل",
+    "exam_type_id": "1",
+    "profile_type_id": null,
+    "question_type_id": "2",
+    "status": "active",
+    "rationale_en": "stays inside the client’s own cliff metaphor and explores the simultaneously protective and forward-moving parts without imposing a meaning. Under 7.04/7.10, the coach deepens the client-led shift of perspective.",
+    "rationale_ar": "لأنه بيحافظ على استعارة الحافة اللي العميل استخدمها وبيستكشف الجزء اللي عايز يعبر والجزء اللي عايز يفضل من غير فرض معنى وده 7.04 و7.10",
+    "options": [
+        {
+            "statement_en": "What do you notice about the parts of you that want to cross and to stay?",
+            "statement_ar": "ما الذي تلاحظه في الأجزاء التي تريد العبور وتلك التي تريد البقاء؟",
+            "comment_en": "develops the client’s live metaphor without dictating the meaning",
+            "comment_ar": "يستكشف استعارة المستفيد دون فرض معناها ",
+            "is_best": true,
+            "is_worst": false
+        },
+        {
+            "statement_en": "What changes as you consider the possibility of crossing rather than falling?",
+            "statement_ar": "ما الذي يتغير حين تفكر في العبور بدلا من السقوط؟",
+            "comment_en": "is a particularly strong close alternative focused on the emerging reframe",
+            "comment_ar": "قوي جدا لتوسيع المنظور ",
+            "is_best": false,
+            "is_worst": false
+        },
+        {
+            "statement_en": "Which confidence-building step will ensure you cross the cliff next week?",
+            "statement_ar": "ما خطوة بناء الثقة التي ستضمن عبورك الهاوية الأسبوع القادم؟",
+            "comment_en": "forces a leap to action",
+            "comment_ar": "يقفز للإجراء",
+            "is_best": false,
+            "is_worst": true
+        },
+        {
+            "statement_en": "What might be waiting on the other side of the edge for you?",
+            "statement_ar": "ما الذي قد ينتظرك على الجانب الآخر من الحافة؟",
+            "comment_en": "opens imagery but might invite further story before understanding the internal tension.",
+            "comment_ar": "بيفتح صورة تانية داخل الاستعارة",
+            "is_best": false,
+            "is_worst": false
+        }
+    ]
+}

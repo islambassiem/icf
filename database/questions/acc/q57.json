@@ -1,0 +1,44 @@
+{
+    "statement_en": "What does the 2025 Code ask coaches to do about power differences?",
+    "statement_ar": "ماذا تطلب مدونة 2025 بشأن فروق القوة أو المكانة داخل العلاقة؟",
+    "exam_type_id": "1",
+    "profile_type_id": null,
+    "question_type_id": "1",
+    "status": "active",
+    "rationale_en": "recognizes that current or former status differences can restrict a client’s freedom to disagree and choose. Ethics 4.1 calls for awareness and appropriate management of those asymmetries",
+    "rationale_ar": "لأنها بتعترف إن فرق السلطة ممكن يأثر على أمان العميل وحرية اختياره وبتدعو لإدارته بالشراكة وفق أخلاقيات 4.1",
+    "options": [
+        {
+            "statement_en": "Recognize them and manage their influence in partnership with the client",
+            "statement_ar": " الانتباه إليها وإدارة أثرها بالشراكة مع المستفيد",
+            "comment_ar": "Ethics 4.1 calls for active, partnered management of power or status differentials.",
+            "comment_en": "تدعو القاعدة 4.1 إلى إدارة فروق القوة أو المكانة بالشراكة",
+            "is_best": true,
+            "is_worst": false
+        },
+        {
+            "statement_en": "Treat them as irrelevant once an agreement has been signed",
+            "statement_ar": "اعتبارها غير مهمة بعد توقيع الاتفاق",
+            "comment_en": "Signing a contract does not erase hierarchy; placing all responsibility on the client or excluding all senior leaders is not a workable ethical response",
+            "comment_ar": "العقد وحده ما بيمسحش النفوذ ومش مطلوب نمنع كوتشنج القيادات لكن ننتبه للأثر",
+            "is_best": false,
+            "is_worst": false
+        },
+        {
+            "statement_en": "Require the client to identify and correct every difference",
+            "statement_ar": "إلزام المستفيد بتحديد وتصحيح كل فرق",
+            "comment_en": "Signing a contract does not erase hierarchy; placing all responsibility on the client or excluding all senior leaders is not a workable ethical response",
+            "comment_ar": "العقد وحده ما بيمسحش النفوذ ومش مطلوب نمنع كوتشنج القيادات لكن ننتبه للأثر",
+            "is_best": false,
+            "is_worst": false
+        },
+        {
+            "statement_en": "Avoid all coaching engagements involving senior executives",
+            "statement_ar": "تجنب كل علاقات الكوتشينج مع القيادات العليا",
+            "comment_en": "Signing a contract does not erase hierarchy; placing all responsibility on the client or excluding all senior leaders is not a workable ethical response",
+            "comment_ar": "العقد وحده ما بيمسحش النفوذ ومش مطلوب نمنع كوتشنج القيادات لكن ننتبه للأثر",
+            "is_best": false,
+            "is_worst": false
+        }
+    ]
+}

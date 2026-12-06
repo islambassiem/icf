@@ -1,0 +1,44 @@
+{
+    "statement_en": "At the close of a productive session, a client has identified two important insights but has not selected an action. They say, “Today’s learning feels complete; I want a little time to sit with it.” The coach believes a concrete action would help, but the client seems satisfied and ready to close. What should the coach do?",
+    "statement_ar": "عند ختام جلسة مثمرة يكون المستفيد قد حدد استبصارين مهمين لكنه لم يختر إجراء ويقول أشعر أن تعلم اليوم مكتمل وأريد بعض الوقت لأتأمله يعتقد الكوتش أن خطوة عملية ستساعد لكن المستفيد يبدو راضيا ومستعدا للإغلاق فما التصرف الأفضل",
+    "exam_type_id": "1",
+    "profile_type_id": null,
+    "question_type_id": "2",
+    "status": "active",
+    "rationale_en": "accepts the client’s statement that learning feels complete and partners on how to retain and close it. Under 8.06 and 8.09, useful closure does not require a new action commitment every time.",
+    "rationale_ar": "لأنه بيحترم إن العميل شايف تعلمه مكتمل وبيشاركه طريقة تحفظ التعلم وتغلق الجلسة بشكل مناسب وده 8.06 و8.09",
+    "options": [
+        {
+            "statement_en": "Require an action commitment because reflection alone does not count as growth",
+            "statement_ar": "يلزم المستفيد بالتزام عملي لأن التأمل وحده لا يعد نموا",
+            "comment_en": "treats action as a mandatory quota",
+            "comment_ar": "يفرض إجراء قسريا",
+            "is_best": false,
+            "is_worst": true
+        },
+        {
+            "statement_en": "Ask how the client wishes to bring the conversation to a close",
+            "statement_ar": "يسأل كيف يرغب المستفيد في إنهاء المحادثة",
+            "comment_en": "good closure steps, but D respects both learning integration and the expressed wish to pause.",
+            "comment_ar": "أسئلة إغلاق جيدة لكن D أشمل في احترام رغبة العميل",
+            "is_best": false,
+            "is_worst": false
+        },
+        {
+            "statement_en": "Invite the client to summarize what they most want to remember",
+            "statement_ar": "يدعو المستفيد لتلخيص أكثر ما يريد أن يتذكره",
+            "comment_en": "good closure steps, but D respects both learning integration and the expressed wish to pause.",
+            "comment_ar": "أسئلة إغلاق جيدة لكن D أشمل في احترام رغبة العميل",
+            "is_best": false,
+            "is_worst": false
+        },
+        {
+            "statement_en": "Honor the client’s readiness and partner on how to capture and close the learning",
+            "statement_ar": "يحترم جاهزية المستفيد ويشارك في تثبيت التعلم وإغلاق الجلسة",
+            "comment_en": "honors client learning and partnered closure",
+            "comment_ar": "يحترم التعلم ويشارك في الإغلاق ",
+            "is_best": true,
+            "is_worst": false
+        }
+    ]
+}

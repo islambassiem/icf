@@ -1,0 +1,44 @@
+{
+    "statement_en": "Which preparation reflects the 2025 coaching mindset requirement?",
+    "statement_ar": "أي استعداد يعكس متطلبات عقلية الكوتش وفق تحديث 2025؟",
+    "exam_type_id": "1",
+    "profile_type_id": null,
+    "question_type_id": "1",
+    "status": "active",
+    "rationale_en": "names the coach’s ongoing duty to care for emotional, physical and mental readiness before, during and after sessions. That is explicitly emphasized in 2.07.",
+    "rationale_ar": "لأن 2.07 بتعتبر العناية بصحة الكوتش النفسية والجسدية والذهنية جزء من جاهزيته قبل الجلسة وأثناءها وبعدها",
+    "options": [
+        {
+            "statement_en": "Attending to emotional, physical and mental well-being across sessions",
+            "statement_ar": "العناية بالسلامة النفسية والجسدية والذهنية طوال الجلسات",
+            "comment_en": "2.07 includes well-being before, during and after sessions.",
+            "comment_ar": "تشمل 2.07 العناية بالرفاه قبل الجلسة وأثناءها وبعدها",
+            "is_best": true,
+            "is_worst": false
+        },
+        {
+            "statement_en": "Maintaining confidence even when exhausted or mentally absent",
+            "statement_ar": "إظهار الثقة رغم الإرهاق أو الغياب الذهني",
+            "comment_en": "Exhaustion, postponed self-care and reliance on the client to regulate the coach each compromise professional presence",
+            "comment_ar": "الاستمرار مع الإرهاق أو تأجيل الاهتمام بالذات أو تحميل العميل تنظيم الكوتش مش مهنية",
+            "is_best": false,
+            "is_worst": false
+        },
+        {
+            "statement_en": "Setting aside personal well-being until professional development days",
+            "statement_ar": "تأجيل العناية بالذات إلى أيام التطوير المهني",
+            "comment_en": "Exhaustion, postponed self-care and reliance on the client to regulate the coach each compromise professional presence",
+            "comment_ar": "الاستمرار مع الإرهاق أو تأجيل الاهتمام بالذات أو تحميل العميل تنظيم الكوتش مش مهنية",
+            "is_best": false,
+            "is_worst": false
+        },
+        {
+            "statement_en": "Relying on the client to regulate the coach’s stress",
+            "statement_ar": "الاعتماد على المستفيد لتنظيم توتر الكوتش",
+            "comment_en": "Exhaustion, postponed self-care and reliance on the client to regulate the coach each compromise professional presence",
+            "comment_ar": "الاستمرار مع الإرهاق أو تأجيل الاهتمام بالذات أو تحميل العميل تنظيم الكوتش مش مهنية",
+            "is_best": false,
+            "is_worst": false
+        }
+    ]
+}

@@ -1,0 +1,44 @@
+{
+    "statement_en": "At minute 37 of a session, a manager realizes they equate being indispensable with being valuable. They say, “I am ready to lead differently, not just understand this.” Earlier, they identified delegation and coaching their team as possible alternatives. The coach has eight minutes left and wants the next step to reflect the manager’s own insight. What would best facilitate growth?",
+    "statement_ar": "في الدقيقة السابعة والثلاثين من الجلسة يدرك مدير أنه يساوي بين كونه لا غنى عنه وبين قيمته الشخصية ويقول أنا جاهز لأقود بطريقة مختلفة لا أن أكتفي بفهم الأمر وكان قد طرح التفويض وكوتشينج الفريق بديلين محتملين ويتبقى ثماني دقائق ويريد الكوتش أن تعكس الخطوة المقبلة استبصار المدير فما الأفضل",
+    "exam_type_id": "1",
+    "profile_type_id": null,
+    "question_type_id": "2",
+    "status": "active",
+    "rationale_en": "works because the client has already named the insight, indicated readiness for change and generated alternatives. Asking which step they choose integrates learning into client-owned action (8.01–8.03).",
+    "rationale_ar": "لأن العميل فهم النمط وقال إنه جاهز يتصرف بشكل مختلف وعنده بدائل بالفعل فالسؤال بيدعوه يختار الخطوة بنفسه وفق الجدارة 8",
+    "options": [
+        {
+            "statement_en": "How would you like this insight to shape your leadership behavior?",
+            "statement_ar": "كيف تريد لهذا الاستبصار أن يؤثر في سلوكك القيادي؟",
+            "comment_en": "may integrate learning before committing",
+            "comment_ar": "مفيد لربط الوعي بالسلوك ",
+            "is_best": false,
+            "is_worst": false
+        },
+        {
+            "statement_en": "Which step would you choose to put this new understanding into practice?",
+            "statement_ar": "ما الخطوة التي تختارها لترجمة فهمك الجديد إلى ممارسة؟",
+            "comment_en": "supports a client-chosen action integrating learning",
+            "comment_ar": "يدعم فعلا يختاره المستفيد انطلاقا من التعلم ",
+            "is_best": true,
+            "is_worst": false
+        },
+        {
+            "statement_en": "What support would make your preferred step easier to sustain?",
+            "statement_ar": "ما الدعم الذي يسهل استدامة الخطوة التي تفضلها؟",
+            "comment_en": "would help once a preferred action is selected. The minute count supports pacing but does not dictate the transition.",
+            "comment_ar": "مناسب بعد اختيار خطوة",
+            "is_best": false,
+            "is_worst": false
+        },
+        {
+            "statement_en": "Start delegating three tasks tomorrow because that is the obvious solution.",
+            "statement_ar": "ابدأ بتفويض ثلاث مهام غدا لأن هذا هو الحل الواضح",
+            "comment_en": "assigns the coach’s solution",
+            "comment_ar": "يفرض الحل",
+            "is_best": false,
+            "is_worst": true
+        }
+    ]
+}

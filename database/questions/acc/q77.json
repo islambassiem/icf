@@ -1,0 +1,44 @@
+{
+    "statement_en": "A client asks whether the coach ever struggles to make decisions and says they feel alone in doubting themselves. The coach has a brief relevant experience but does not want the conversation to become about the coach. The client appears to be testing whether vulnerability is safe in the relationship. How might the coach respond most effectively?",
+    "statement_ar": "يسأل مستفيد كوتشه هل تواجه أحيانا صعوبة في اتخاذ القرار ويقول إنه يشعر بالوحدة وسط شكوكه يملك الكوتش تجربة قصيرة مناسبة لكنه لا يريد أن يتحول الحوار إلى تجربته يبدو المستفيد وكأنه يختبر مدى أمان إظهار الضعف في العلاقة فما الاستجابة الأكثر فاعلية",
+    "exam_type_id": "1",
+    "profile_type_id": null,
+    "question_type_id": "2",
+    "status": "active",
+    "rationale_en": "allows a very brief relevant self-disclosure, with permission, and returns immediately to what is useful for the client. Competency 4.06 supports appropriate transparency; 7.11 requires nonattachment and client benefit.",
+    "rationale_ar": "لأنه بيستأذن ويشارك تجربة قصيرة لها علاقة بالسؤال ويرجع التركيز للعميل وده 4.06 مع 7.11",
+    "options": [
+        {
+            "statement_en": "Offer honest, bounded transparency while checking its usefulness to the client.",
+            "statement_ar": "يقدم شفافية صادقة ومحدودة ويتحقق من فائدتها للمستفيد",
+            "comment_en": "is a strong general description of bounded openness",
+            "comment_ar": "وصف مهني جيد ",
+            "is_best": false,
+            "is_worst": false
+        },
+        {
+            "statement_en": "Describe several personal failures in detail to prove that doubt is normal.",
+            "statement_ar": "يسرد إخفاقات شخصية كثيرة بالتفصيل ليثبت أن الشك أمر طبيعي",
+            "comment_en": "tells multiple stories to prove a point and recenters the relationship on the coach",
+            "comment_ar": "بيحكي إخفاقات كتير علشان يثبت وجهة نظره ",
+            "is_best": false,
+            "is_worst": true
+        },
+        {
+            "statement_en": " Acknowledge the question and explore what hearing an answer would mean to them.",
+            "statement_ar": "يعترف بالسؤال ويستكشف ما الذي سيعنيه سماع الإجابة للمستفيد",
+            "comment_en": "can be an excellent response if sharing would not serve the client.",
+            "comment_ar": "مناسب لو المشاركة مش هتخدم العميل",
+            "is_best": false,
+            "is_worst": false
+        },
+        {
+            "statement_en": "يعترف بالسؤال ويستكشف ما الذي سيعنيه سماع الإجابة للمستفيد",
+            "statement_ar": "يشارك تجربة موجزة مناسبة بعد الاستئذان ثم يعيد الانتباه إلى المستفيد",
+            "comment_en": "Appropriate bounded vulnerability can build trust; an extended personal story shifts the agenda.",
+            "comment_ar": "قد تبني المشاركة المحدودة الثقة بينما يسحب السرد المطول التركيز من المستفيد",
+            "is_best": true,
+            "is_worst": false
+        }
+    ]
+}

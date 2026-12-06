@@ -1,0 +1,44 @@
+{
+    "statement_en": "A coach strongly believes that changing jobs would improve a client’s well-being. The client, however, values staying with their team and is exploring several options. The coach notices a strong internal urge to persuade and a feeling of disappointment when the client defends remaining. The client asks for space to think. What would best embody a coaching mindset?",
+    "statement_ar": "يعتقد كوتش بقوة أن تغيير الوظيفة سيحسن رفاه المستفيد لكن المستفيد يقدر البقاء مع فريقه ويستكشف بدائل متعددة يلاحظ الكوتش رغبة قوية في الإقناع وشعورا بخيبة الأمل عندما يدافع المستفيد عن البقاء ويطلب المستفيد مساحة للتفكير فما التصرف الأقرب للعقلية الكوتشينجية",
+    "exam_type_id": "1",
+    "profile_type_id": null,
+    "question_type_id": "2",
+    "status": "active",
+    "rationale_en": "acknowledges the coach’s strong preference to have the client leave the job, brackets it and explores the client’s real values and alternatives. Coaching mindset 2.01/2.05 requires client ownership and awareness of self-influence.",
+    "rationale_ar": "لأنه بيلاحظ ميل الكوتش لاستقالة العميل وبيحطه جانبا عشان يفضل الاختيار ملك للعميل وده 2.01 و2.05",
+    "options": [
+        {
+            "statement_en": "Invite the client to describe what matters most about staying or leaving.",
+            "statement_ar": "يدعو المستفيد لوصف ما يهمه أكثر في البقاء أو المغادرة",
+            "comment_en": "explores values",
+            "comment_ar": "ممكن يساعدوا بشرط عدم فرض اتجاه",
+            "is_best": false,
+            "is_worst": false
+        },
+        {
+            "statement_en": "Offer a tentative observation about the choice without attaching to an outcome",
+            "statement_ar": "يطرح ملاحظة احتمالية حول الاختيار دون تعلق بنتيجة محددة",
+            "comment_en": "could be acceptable as a nonattached observation",
+            "comment_ar": "ممكن يساعدوا بشرط عدم فرض اتجاه",
+            "is_best": false,
+            "is_worst": false
+        },
+        {
+            "statement_en": "Explain why leaving seems healthier until the client appreciates that view",
+            "statement_ar": "يشرح لماذا تبدو المغادرة أصح حتى يقتنع المستفيد بهذا المنظور",
+            "comment_en": "pushes a personal agenda",
+            "comment_ar": "يدفع أجندته الخاصة",
+            "is_best": false,
+            "is_worst": true
+        },
+        {
+            "statement_en": "Notice and bracket personal preference while exploring the options meaningful to the client",
+            "statement_ar": "يلتفت إلى تفضيله الشخصي ويضعه جانبا ويستكشف البدائل ذات المعنى للمستفيد",
+            "comment_en": "puts client choice above coach preference",
+            "comment_ar": "يقدم استقلالية المستفيد على تفضيل الكوتش ",
+            "is_best": true,
+            "is_worst": false
+        }
+    ]
+}

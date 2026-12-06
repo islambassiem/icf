@@ -1,0 +1,44 @@
+{
+    "statement_en": "How is client autonomy reflected in accountability planning?",
+    "statement_ar": "كيف تظهر استقلالية المستفيد عند تصميم المساءلة؟",
+    "exam_type_id": "1",
+    "profile_type_id": null,
+    "question_type_id": "1",
+    "status": "active",
+    "rationale_en": "puts the client in charge of both the chosen action and the way follow-through will be supported. That ownership is the distinguishing feature of 8.03",
+    "rationale_ar": "لأن العميل هو اللي بيختار الفعل وطريقة متابعته ومحاسبة نفسه ودي الاستقلالية اللي بتطلبها 8.03",
+    "options": [
+        {
+            "statement_en": "The coach assigns deadlines to increase the client’s discipline",
+            "statement_ar": "يفرض الكوتش المواعيد لزيادة انضباط المستفيد",
+            "comment_en": "Coach-assigned deadlines, coach-ranked choices and sponsor-selected routines undermine autonomy even if they look efficient",
+            "comment_ar": "لو الكوتش أو الراعي فرض الخطوات فممكن يزيد التنفيذ مؤقتا لكنه يقلل الملكية الذاتية",
+            "is_best": false,
+            "is_worst": false
+        },
+        {
+            "statement_en": "The coach ranks available actions by personal preference",
+            "statement_ar": "يرتب الكوتش الأفعال حسب تفضيله الشخصي",
+            "comment_en": "Coach-assigned deadlines, coach-ranked choices and sponsor-selected routines undermine autonomy even if they look efficient",
+            "comment_ar": "لو الكوتش أو الراعي فرض الخطوات فممكن يزيد التنفيذ مؤقتا لكنه يقلل الملكية الذاتية",
+            "is_best": false,
+            "is_worst": false
+        },
+        {
+            "statement_en": "The client chooses actions and accountability methods they own",
+            "statement_ar": "يختار المستفيد الأفعال ووسائل المساءلة التي يملكها",
+            "comment_en": "8.03 explicitly supports autonomy in actions and accountability.",
+            "comment_ar": "تدعم 8.03 استقلالية المستفيد في الأفعال والمساءلة",
+            "is_best": true,
+            "is_worst": false
+        },
+        {
+            "statement_en": "The sponsor selects the client’s preferred daily routine",
+            "statement_ar": "يحدد الراعي الروتين اليومي المفضل للمستفيد",
+            "comment_en": "Coach-assigned deadlines, coach-ranked choices and sponsor-selected routines undermine autonomy even if they look efficient",
+            "comment_ar": "لو الكوتش أو الراعي فرض الخطوات فممكن يزيد التنفيذ مؤقتا لكنه يقلل الملكية الذاتية",
+            "is_best": false,
+            "is_worst": false
+        }
+    ]
+}

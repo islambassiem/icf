@@ -1,0 +1,44 @@
+{
+    "statement_en": "What does partnering on session time and focus mean?",
+    "statement_ar": "ماذا تعني الشراكة في إدارة وقت الجلسة وتركيزها؟",
+    "exam_type_id": "1",
+    "profile_type_id": null,
+    "question_type_id": "1",
+    "status": "active",
+    "rationale_en": "reflects 3.09: the coach and client monitor remaining time, priorities and focus together. Being aware of the clock should support the client’s purpose, not override an emerging insight.",
+    "rationale_ar": "لأن إدارة الوقت والتركيز شراكة مع العميل وفق 3.09 ونتأكد من الأولويات لما يحتاج الاتجاه يتعدل",
+    "options": [
+        {
+            "statement_en": "Checking with the client when priorities or timing need adjusting",
+            "statement_ar": "مراجعة المستفيد عند الحاجة لتعديل الأولويات أو الوقت",
+            "comment_en": "3.09 is collaborative stewardship of time and focus, not rigid phase timing.",
+            "comment_ar": "تعني 3.09 إدارة الوقت والتركيز بالتعاون لا بتوقيت جامد",
+            "is_best": true,
+            "is_worst": false
+        },
+        {
+            "statement_en": "Letting the coach’s agenda decide every shift in focus",
+            "statement_ar": "ترك أجندة الكوتش تحدد كل انتقال في التركيز",
+            "comment_en": "make time a coach-controlled rule",
+            "comment_ar": "فرض أجندة الكوتش أو وقف الوعي آليا أو تجاهل الساعة تماما كلها اختيارات أضعف",
+            "is_best": false,
+            "is_worst": false
+        },
+        {
+            "statement_en": "Ending exploration at a preset minute regardless of client need",
+            "statement_ar": "إنهاء الاستكشاف في دقيقة محددة مهما كانت حاجة المستفيد",
+            "comment_en": "make time a coach-controlled rule",
+            "comment_ar": "فرض أجندة الكوتش أو وقف الوعي آليا أو تجاهل الساعة تماما كلها اختيارات أضعف",
+            "is_best": false,
+            "is_worst": false
+        },
+        {
+            "statement_en": "Avoiding time awareness because coaching must remain spontaneous",
+            "statement_ar": "تجنب الوعي بالوقت لأن الكوتشينج يجب أن يكون تلقائيا",
+            "comment_en": "denies responsible attention to time entirely.",
+            "comment_ar": "فرض أجندة الكوتش أو وقف الوعي آليا أو تجاهل الساعة تماما كلها اختيارات أضعف",
+            "is_best": false,
+            "is_worst": false
+        }
+    ]
+}

@@ -1,0 +1,44 @@
+{
+    "statement_en": "Under 2025 competency 4.06, coach transparency is primarily used to...",
+    "statement_ar": "وفقا للجدارة الفرعية 4.06 لعام 2025 تستخدم شفافية الكوتش أساسا من أجل",
+    "exam_type_id": "1",
+    "profile_type_id": null,
+    "question_type_id": "1",
+    "status": "active",
+    "rationale_en": "describes purposeful transparency and appropriately bounded vulnerability in 4.06. Disclosure is useful only insofar as it builds safety and serves the client’s relationship with coaching.",
+    "rationale_ar": "C لأن الشفافية والمشاركة الإنسانية المحدودة ممكن تقوّي الثقة لما تكون في خدمة العميل وده 4.06",
+    "options": [
+        {
+            "statement_en": "Move attention toward the coach’s personal achievements",
+            "statement_ar": "توجيه الاهتمام إلى إنجازات الكوتش الشخصية",
+            "comment_en": "shift attention to the coach, replace client exploration or use authority to persuade.",
+            "comment_ar": "الاستعراض أو قصة طويلة عن الكوتش أو محاولة إقناع العميل مش شفافية مهنية",
+            "is_best": false,
+            "is_worst": false
+        },
+        {
+            "statement_en": "Replace exploration with the coach’s similar life experience",
+            "statement_ar": "استبدال الاستكشاف بتجربة مشابهة مر بها الكوتش",
+            "comment_en": "shift attention to the coach, replace client exploration or use authority to persuade.",
+            "comment_ar": "الاستعراض أو قصة طويلة عن الكوتش أو محاولة إقناع العميل مش شفافية مهنية",
+            "is_best": false,
+            "is_worst": false
+        },
+        {
+            "statement_en": "Build trust through openness and appropriate vulnerability",
+            "statement_ar": "بناء الثقة بالانفتاح وإظهار الضعف المهني المناسب",
+            "comment_en": "4.06 concerns openness and transparency in service of trust.",
+            "comment_ar": "تتعلق 4.06 بالانفتاح والشفافية لخدمة الثقة",
+            "is_best": true,
+            "is_worst": false
+        },
+        {
+            "statement_en": "Persuade the client that the coach has the correct answer",
+            "statement_ar": "إقناع المستفيد بأن الكوتش يملك الإجابة الصحيحة",
+            "comment_en": "shift attention to the coach, replace client exploration or use authority to persuade.",
+            "comment_ar": "الاستعراض أو قصة طويلة عن الكوتش أو محاولة إقناع العميل مش شفافية مهنية",
+            "is_best": false,
+            "is_worst": false
+        }
+    ]
+}

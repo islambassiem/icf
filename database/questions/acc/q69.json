@@ -1,0 +1,44 @@
+{
+    "statement_en": "With seven minutes remaining, a client is gaining a fresh insight about a belief that has shaped years of career decisions. The coach had planned an action list but senses that the discovery needs attention. The client says, “This is important; I do not want to lose it.” How should the coach best manage the remaining time?",
+    "statement_ar": "يتبقى سبع دقائق من الجلسة ويبدأ المستفيد اكتشاف اعتقاد أثر في قراراته المهنية لسنوات كان الكوتش قد خطط لقائمة إجراءات لكنه يشعر أن الاكتشاف يحتاج مساحة يقول المستفيد هذا مهم ولا أريد أن يضيع مني كيف يدير الكوتش الوقت المتبقي بصورة أكثر مهنية",
+    "exam_type_id": "1",
+    "profile_type_id": null,
+    "question_type_id": "2",
+    "status": "active",
+    "rationale_en": "holds two truths together: the emerging insight matters, and only seven minutes remain. Partnering on how to use that time demonstrates 3.09 rather than a clock-driven demand for tasks.",
+    "rationale_ar": "لأنه بيحترم الاستبصار الجديد وفي نفس الوقت بيشرك العميل في إدارة السبع دقايق المتبقية وده 3.09",
+    "options": [
+        {
+            "statement_en": "Acknowledge the insight and partner on how best to use the remaining minutes.",
+            "statement_ar": "يعترف بأهمية الاكتشاف ويتفق مع المستفيد على أنسب استخدام للدقائق الباقية",
+            "comment_en": "Time is co-managed around client need; worst forces a preset action quota",
+            "comment_ar": "تدار الدقائق بالشراكة حسب حاجة المستفيد والأسوأ يفرض حصة إجراءات",
+            "is_best": true,
+            "is_worst": false
+        },
+        {
+            "statement_en": "Offer a brief pause so the client can articulate the emerging learning",
+            "statement_ar": "يتيح وقفة قصيرة حتى يصوغ المستفيد التعلم الذي بدأ يتشكل",
+            "comment_en": "protects reflective space",
+            "comment_ar": "اختيارات مناسبة لكن A أشمل لإدارة الوقت والشراكة",
+            "is_best": false,
+            "is_worst": false
+        },
+        {
+            "statement_en": "Interrupt the exploration and require three actions before the session ends",
+            "statement_ar": "يوقف الاستكشاف ويطلب ثلاثة إجراءات قبل انتهاء الجلسة",
+            "comment_en": "interrupts with compulsory action quotas",
+            "comment_ar": "لأنه بيقطع الوعي عشان يفرض ثلاث خطوات ",
+            "is_best": false,
+            "is_worst": true
+        },
+        {
+            "statement_en": "Ask what the client most needs to retain or understand before closing",
+            "statement_ar": "يسأل عما يحتاج المستفيد للاحتفاظ به أو فهمه قبل الإغلاق",
+            "comment_en": "supports client-chosen closure, but A explicitly reconnects focus, time and the new discovery",
+            "comment_ar": "اختيارات مناسبة لكن A أشمل لإدارة الوقت والشراكة",
+            "is_best": false,
+            "is_worst": false
+        }
+    ]
+}

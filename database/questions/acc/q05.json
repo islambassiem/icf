@@ -1,0 +1,44 @@
+{
+    "statement_en": "What most distinguishes cultural sensitivity from assuming cultural sameness?",
+    "statement_ar": "ما الذي يميز الحساسية الثقافية عن افتراض التشابه بين الجميع؟",
+    "exam_type_id": "1",
+    "profile_type_id": null,
+    "question_type_id": "1",
+    "status": "active",
+    "rationale_en": "is culturally responsive because it invites the unique person’s lived context, identity and meanings. The coach neither ignores differences nor assumes that group membership defines the individual; this is 4.01.",
+    "rationale_ar": "بتدعو الكوتش يفهم العميل في سياقه هو مش يحطه داخل قالب ثقافي جاهز وده جوهر 4.01",
+    "options": [
+        {
+            "statement_en": "Avoiding any conversation about identity or background",
+            "statement_ar": "تجنب الحديث عن الهوية أو الخلفية تماما",
+            "comment_en": "erases relevant identity",
+            "comment_ar": "بتتجاهل الاختلافات أو بتفرض أسلوب واحد على الكل أو بتعمم صفات مجموعة على فرد",
+            "is_best": false,
+            "is_worst": false
+        },
+        {
+            "statement_en": "Seeking to understand this client within their unique context",
+            "statement_ar": "السعي لفهم هذا المستفيد في سياقه الخاص",
+            "comment_en": "4.01 requires understanding the unique client context rather than stereotyping",
+            "comment_ar": "تتطلب 4.01 فهم السياق الفردي للمستفيد دون تنميط",
+            "is_best": true,
+            "is_worst": false
+        },
+        {
+            "statement_en": "Using the same reflection language for every client",
+            "statement_ar": "استخدام لغة انعكاس واحدة لكل المستفيدين",
+            "comment_en": "assumes uniformity",
+            "comment_ar": "بتتجاهل الاختلافات أو بتفرض أسلوب واحد على الكل أو بتعمم صفات مجموعة على فرد",
+            "is_best": false,
+            "is_worst": false
+        },
+        {
+            "statement_en": "Assigning needs based on the client’s cultural group",
+            "statement_ar": "افتراض الاحتياجات بناء على المجموعة الثقافية",
+            "comment_en": "stereotypes the client based on a group category",
+            "comment_ar": "بتتجاهل الاختلافات أو بتفرض أسلوب واحد على الكل أو بتعمم صفات مجموعة على فرد",
+            "is_best": false,
+            "is_worst": false
+        }
+    ]
+}

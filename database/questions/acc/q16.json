@@ -1,0 +1,44 @@
+{
+    "statement_en": "What is the most relevant PCC-level response to strong client emotion?",
+    "statement_ar": "ما الاستجابة الأكثر صلة بمستوى PCC تجاه انفعال قوي لدى المستفيد؟",
+    "exam_type_id": "1",
+    "profile_type_id": null,
+    "question_type_id": "1",
+    "status": "active",
+    "rationale_en": "holds a steady presence with the client’s emotion while letting the client choose how to explore it. Subcompetency 5.05 is confidence with strong feeling, not emotional control imposed by the coach.",
+    "rationale_ar": "لأنها بتحافظ على حضور ثابت مع مشاعر قوية وتسيب للعميل اختيار طريقة الاستكشاف وده 5.05",
+    "options": [
+        {
+            "statement_en": "Immediately interpret the emotion using a psychological diagnosis",
+            "statement_ar": "تفسير الانفعال فورا عبر تشخيص نفسي",
+            "comment_en": "diagnoses beyond scope",
+            "comment_ar": "التشخيص أو الهروب من المشاعر أو إجبار العميل يهدأ الأول مش هو المطلوب من الكوتش",
+            "is_best": false,
+            "is_worst": false
+        },
+        {
+            "statement_en": "Remain grounded and support the client’s chosen exploration",
+            "statement_ar": "البقاء متزنا ودعم الاستكشاف الذي يختاره المستفيد",
+            "comment_en": "5.05 requires confidence in working with strong emotion without diagnosing or fleeing it.",
+            "comment_ar": "تتطلب 5.05 الثبات مع الانفعال القوي دون تشخيص أو تجنب",
+            "is_best": true,
+            "is_worst": false
+        },
+        {
+            "statement_en": "Avoid emotional topics to protect the coaching structure",
+            "statement_ar": "تجنب الموضوعات الانفعالية حماية لبنية الجلسة",
+            "comment_en": "avoids the material",
+            "comment_ar": "التشخيص أو الهروب من المشاعر أو إجبار العميل يهدأ الأول مش هو المطلوب من الكوتش",
+            "is_best": false,
+            "is_worst": false
+        },
+        {
+            "statement_en": "Insist that the client regulate emotion before any dialogue",
+            "statement_ar": "الإصرار على تنظيم الانفعال قبل أي حوار",
+            "comment_en": "conditions coaching on immediate emotional regulation.",
+            "comment_ar": "التشخيص أو الهروب من المشاعر أو إجبار العميل يهدأ الأول مش هو المطلوب من الكوتش",
+            "is_best": false,
+            "is_worst": false
+        }
+    ]
+}

@@ -1,0 +1,44 @@
+{
+    "statement_en": "At minute 25 of a 45-minute session, a client says, “I have always called this loyalty, but perhaps I am afraid of disappointing people.” They look away and remain silent for several seconds. The coach has a list of powerful questions ready and feels pressure to keep the discussion moving. What response best demonstrates presence?",
+    "statement_ar": "في الدقيقة الخامسة والعشرين من جلسة مدتها خمس وأربعون دقيقة يقول المستفيد لطالما سميت هذا ولاء لكن ربما أكون خائفا من خذلان الناس ثم يشيح بنظره ويصمت لثوان يملك الكوتش قائمة من الأسئلة القوية ويشعر بضغط لإبقاء الحوار متحركا فما الاستجابة الأكثر حضورا",
+    "exam_type_id": "1",
+    "profile_type_id": null,
+    "question_type_id": "2",
+    "status": "active",
+    "rationale_en": "honors the client’s quiet, newly emerging distinction and lets the client discover its meaning. Presence under 5.03 and 5.07 is active attention, not a continuous stream of questions.",
+    "rationale_ar": "لأنه بيسيب مساحة للصمت مع حضور وانتباه حقيقي عشان الاستبصار يتشكل من غير استعجال وده 5.03 و5.07",
+    "options": [
+        {
+            "statement_en": "Interrupt the silence with the next prepared question to sustain momentum.",
+            "statement_ar": "يقطع الصمت بالسؤال المعد التالي حفاظا على وتيرة الحوار",
+            "comment_en": "privileges the question list",
+            "comment_ar": "يقدم قائمة الأسئلة على احتياج المستفيد",
+            "is_best": false,
+            "is_worst": true
+        },
+        {
+            "statement_en": "After a pause, ask what is emerging for the client right now.",
+            "statement_ar": "بعد وقفة يسأل عما بدأ يظهر للمستفيد الآن",
+            "comment_en": "could be a useful next invitation after the pause",
+            "comment_ar": "ممكن يكونوا مفيد بعد ما العميل ياخد مساحته",
+            "is_best": false,
+            "is_worst": false
+        },
+        {
+            "statement_en": "Reflect the difference between loyalty and fear without fixing its meaning.",
+            "statement_ar": "يعكس الفرق بين الولاء والخوف دون تقرير معنى نهائي",
+            "comment_en": "reflects the discovery but still fills a silence the client may need",
+            "comment_ar": "ممكن يكونوا مفيد بعد ما العميل ياخد مساحته",
+            "is_best": false,
+            "is_worst": false
+        },
+        {
+            "statement_en": "Allow the silence and remain attentive to what the client is discovering.",
+            "statement_ar": "يتيح الصمت ويبقى منتبها لما يكتشفه المستفيد",
+            "comment_en": "protects fresh awareness and reflective silence",
+            "comment_ar": "يحمي الوعي والصمت ",
+            "is_best": true,
+            "is_worst": false
+        }
+    ]
+}

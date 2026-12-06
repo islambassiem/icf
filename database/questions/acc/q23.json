@@ -1,0 +1,44 @@
+{
+    "statement_en": "During a leadership session, the client says, “I feel you keep moving me toward action when I am still trying to understand myself.” The coach realizes the client may be right and feels an urge to justify the approach. The client looks disappointed but is willing to talk. What response would best strengthen trust?",
+    "statement_ar": "خلال جلسة قيادية يقول المستفيد أشعر أنك تدفعني باستمرار نحو التنفيذ بينما ما زلت أحاول فهم نفسي يدرك الكوتش أن كلام المستفيد قد يكون صحيحا ويشعر برغبة في تبرير طريقته يبدو المستفيد محبطا لكنه مستعد للحوار فما الاستجابة الأكثر بناء للثقة",
+    "exam_type_id": "1",
+    "profile_type_id": null,
+    "question_type_id": "2",
+    "status": "active",
+    "rationale_en": "responds to a direct rupture in the coaching relationship with honest acknowledgment and a question about current support needs. It puts repair of trust ahead of the coach’s preferred technique (4.05–4.06).",
+    "rationale_ar": "لأنه بيعترف بتغذية راجعة صعبة ويعيد الشراكة للعميل في اللي محتاجه دلوقتي وده يبني الأمان وفق 4.05 و4.06",
+    "options": [
+        {
+            "statement_en": "Thank the client for raising the concern and invite further description.",
+            "statement_ar": "يشكر المستفيد على طرح القلق ويدعوه لوصف تجربته أكثر",
+            "comment_en": "professionally useful",
+            "comment_ar": "فمناسبين لكن D أوضح في الاستجابة للحظة",
+            "is_best": false,
+            "is_worst": false
+        },
+        {
+            "statement_en": "Recognize the possible impact and offer to revisit the session direction",
+            "statement_ar": "يعترف بالأثر المحتمل ويعرض مراجعة اتجاه الجلسة",
+            "comment_en": "professionally useful",
+            "comment_ar": "فمناسبين لكن D أوضح في الاستجابة للحظة",
+            "is_best": false,
+            "is_worst": false
+        },
+        {
+            "statement_en": "Explain that action orientation is essential at PCC level and continue",
+            "statement_ar": "يشرح أن التوجه للفعل ضروري في مستوى PCC ثم يواصل",
+            "comment_en": "defends the method over trust",
+            "comment_ar": "يدافع عن الأسلوب على حساب الثقة",
+            "is_best": false,
+            "is_worst": true
+        },
+        {
+            "statement_en": "Acknowledge the feedback openly and ask what support the client needs now.",
+            "statement_ar": "يعترف بالتغذية الراجعة بصراحة ويسأل عن الدعم الذي يحتاجه المستفيد الآن",
+            "comment_en": "combines transparency, acknowledgment and client choice",
+            "comment_ar": "يجمع الشفافية والاعتراف والشراكة ",
+            "is_best": true,
+            "is_worst": false
+        }
+    ]
+}

@@ -1,0 +1,44 @@
+{
+    "statement_en": "A client says the session goal is “to stop procrastinating.” They quickly list apps and scheduling methods that have failed, then ask the coach for a better productivity tool. The coach notices the client has not explored what blocks progress or what success would mean in daily life. Only eight minutes have elapsed. What next?",
+    "statement_ar": "يقول المستفيد إن هدف الجلسة هو التوقف عن التسويف ويسرد سريعا تطبيقات وأساليب تنظيم الوقت التي فشلت ثم يطلب من الكوتش أداة إنتاجية أفضل يلاحظ الكوتش أن المستفيد لم يستكشف ما يعوق التقدم أو معنى النجاح في حياته اليومية ولم تمر سوى ثماني دقائق فما الخطوة الأنسب",
+    "exam_type_id": "1",
+    "profile_type_id": null,
+    "question_type_id": "2",
+    "status": "active",
+    "rationale_en": "brings the client from a solution request back to the agreement: what must be addressed beneath “procrastination,” and what progress would actually mean. These are the distinct functions of 3.07 and 3.08.",
+    "rationale_ar": "لأنه قبل أي تطبيق بيرجع للسؤال عن اللي لازم يتعالج تحت عنوان التسويف وإزاي نقيس التقدم وده 3.07 و3.08",
+    "options": [
+        {
+            "statement_en": "Ask what the client believes keeps the pattern operating despite those tools.",
+            "statement_ar": "يسأل عن اعتقاد المستفيد بشأن استمرار النمط رغم استخدام الأدوات",
+            "comment_en": "explores one possible mechanism",
+            "comment_ar": "بيستكشف العامل المؤثر ",
+            "is_best": false,
+            "is_worst": false
+        },
+        {
+            "statement_en": "Recommend a more advanced scheduling system before clarifying the desired outcome.",
+            "statement_ar": "يوصي بنظام جدولة أكثر تقدما قبل توضيح النتيجة المطلوبة",
+            "comment_en": "rushes to advice",
+            "comment_ar": "يستعجل النصيحة",
+            "is_best": false,
+            "is_worst": true
+        },
+        {
+            "statement_en": "Clarify what needs addressing beneath the delay and how progress would be recognized.",
+            "statement_ar": "يوضح بالشراكة ما يحتاج المعالجة خلف التأجيل وكيف سيتعرف المستفيد على التقدم",
+            "comment_en": "establishes what must be addressed and success evidence",
+            "comment_ar": "يحدد ما يلزم استكشافه ومعيار النجاح ",
+            "is_best": true,
+            "is_worst": false
+        },
+        {
+            "statement_en": "Invite the client to define a meaningful improvement from today’s conversation.",
+            "statement_ar": "يدعو المستفيد لتحديد تحسن ذي معنى يريده من محادثة اليوم",
+            "comment_en": "sets a session outcome but less fully addresses what must be resolved.",
+            "comment_ar": "بيوضح النتيجة ",
+            "is_best": false,
+            "is_worst": false
+        }
+    ]
+}

@@ -1,0 +1,44 @@
+{
+    "statement_en": "A client criticizes the coach sharply, saying the coaching has been superficial. The coach notices defensiveness and a rapid heartbeat, while the client looks genuinely frustrated. The engagement has not been ended, and the client wants to explain the frustration. The coach knows that responding from personal hurt could damage trust. What is the strongest immediate response?",
+    "statement_ar": "ينتقد مستفيد الكوتش بحدة قائلا إن الكوتشينج كان سطحيا يلاحظ الكوتش دفاعية وتسارعا في ضربات قلبه بينما يبدو المستفيد محبطا بصدق لم يتم إنهاء العلاقة ويرغب المستفيد في توضيح سبب الإحباط يعرف الكوتش أن الرد من جرحه الشخصي قد يضر الثقة فما الاستجابة الفورية الأقوى",
+    "exam_type_id": "1",
+    "profile_type_id": null,
+    "question_type_id": "2",
+    "status": "active",
+    "rationale_en": "separates the coach’s internal defensiveness from the client’s valid feedback, self-regulates and remains curious about the client’s experience. This is immediate presence under 5.04–5.05.",
+    "rationale_ar": "لأنه بيبدأ بتنظيم دفاعية الكوتش ثم يسمع تجربة العميل من غير جدال وده الحضور الواعي في 5.04 و5.05",
+    "options": [
+        {
+            "statement_en": "Regulate the defensive response and invite the client’s experience without argument.",
+            "statement_ar": "ينظم دفاعيته ويدعو المستفيد لسرد تجربته دون جدال",
+            "comment_en": "manages the coach’s emotions and remains available",
+            "comment_ar": "ينظم الكوتش انفعاله ويحضر ",
+            "is_best": true,
+            "is_worst": false
+        },
+        {
+            "statement_en": "Explain the coach’s credentials to show why the criticism is unfair.",
+            "statement_ar": "يشرح مؤهلاته لإثبات أن الانتقاد غير عادل",
+            "comment_en": "argues from wounded status",
+            "comment_ar": "يدافع عن مكانته",
+            "is_best": false,
+            "is_worst": true
+        },
+        {
+            "statement_en": "Pause briefly to remain grounded before reflecting what was heard.",
+            "statement_ar": "يتوقف قليلا ليستعيد اتزانه قبل انعكاس ما سمعه",
+            "comment_en": "may provide regulation time",
+            "comment_ar": "ممكن تيجي بعد استعادة الاتزان",
+            "is_best": false,
+            "is_worst": false
+        },
+        {
+            "statement_en": "Acknowledge the dissatisfaction and ask what has felt superficial so far.",
+            "statement_ar": "يعترف بعدم الرضا ويسأل عما بدا سطحيا حتى الآن",
+            "comment_en": "invites specifics",
+            "comment_ar": "ممكن تيجي بعد استعادة الاتزان",
+            "is_best": false,
+            "is_worst": false
+        }
+    ]
+}

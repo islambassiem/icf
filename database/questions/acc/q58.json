@@ -1,0 +1,44 @@
+{
+    "statement_en": "If coaching no longer provides expected value, what is the coach’s responsibility?",
+    "statement_ar": "إذا لم يعد الكوتشينج يقدم القيمة المتوقعة فما مسؤولية الكوتش؟",
+    "exam_type_id": "1",
+    "profile_type_id": null,
+    "question_type_id": "1",
+    "status": "active",
+    "rationale_en": "responds to declining value as a legitimate signal to review the engagement. Under Ethics 4.3 and agreement principles, the coach discusses adapting, referring or ending rather than protecting the existing package.",
+    "rationale_ar": "لأنها بتتعامل مع تراجع الفائدة كسبب لحوار صريح عن التعديل أو الإحالة أو الإنهاء وده روح أخلاقيات 4.3",
+    "options": [
+        {
+            "statement_en": "Continue unchanged until the original package has ended",
+            "statement_ar": "الاستمرار دون تعديل حتى تنتهي الباقة",
+            "comment_en": "rigid",
+            "comment_ar": "استكمال الباقة لمجرد إنها مدفوعة أو الوعود بنتائج أو تبليغ الراعي عن مقاومة العميل اختيارات غير مهنية",
+            "is_best": false,
+            "is_worst": false
+        },
+        {
+            "statement_en": "Discuss the shift and explore changes or alternative resources with the client",
+            "statement_ar": "مناقشة تغير القيمة واستكشاف التعديل أو البدائل مع المستفيد",
+            "comment_en": "Ethics 4.3 requires discussing altered value and considering changed arrangements or resources.",
+            "comment_ar": "تتطلب القاعدة 4.3 مناقشة تغير القيمة والبدائل المناسبة",
+            "is_best": true,
+            "is_worst": false
+        },
+        {
+            "statement_en": "Promise stronger outcomes to restore client commitment",
+            "statement_ar": "الوعد بنتائج أقوى لاستعادة التزام المستفيد",
+            "comment_en": "promises what the coach cannot guarantee ",
+            "comment_ar": "استكمال الباقة لمجرد إنها مدفوعة أو الوعود بنتائج أو تبليغ الراعي عن مقاومة العميل اختيارات غير مهنية",
+            "is_best": false,
+            "is_worst": false
+        },
+        {
+            "statement_en": "Report the client’s resistance directly to the sponsor",
+            "statement_ar": "إبلاغ الراعي مباشرة بمقاومة المستفيد",
+            "comment_en": "exposes the client’s response to the sponsor without appropriate basis.",
+            "comment_ar": "استكمال الباقة لمجرد إنها مدفوعة أو الوعود بنتائج أو تبليغ الراعي عن مقاومة العميل اختيارات غير مهنية",
+            "is_best": false,
+            "is_worst": false
+        }
+    ]
+}

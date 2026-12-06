@@ -1,0 +1,44 @@
+{
+    "statement_en": "A client discusses a difficult conversation and repeatedly says, “It was nothing.” Each time the topic returns, their speech slows and they glance toward the floor. Near the end, they say, “I suppose there is more, but I do not want to make a big issue of it.” The coach senses an opening without wanting to pressure the client. What next?",
+    "statement_ar": "يتحدث مستفيد عن محادثة صعبة ويكرر لم يكن شيئا مهما وفي كل مرة يعود الموضوع يتباطأ كلامه وينظر إلى الأرض وقرب النهاية يقول أعتقد أن هناك المزيد لكنني لا أريد تضخيم الأمر يشعر الكوتش أن هناك بابا للاستكشاف دون أن يرغب في الضغط على المستفيد فما الخطوة الأفضل",
+    "exam_type_id": "1",
+    "profile_type_id": null,
+    "question_type_id": "2",
+    "status": "active",
+    "rationale_en": "recognizes the client’s hint that “there is more,” and returns control over disclosure to the client. Listening 6.03 explores what remains unsaid without treating hesitation as consent to pressure.",
+    "rationale_ar": "لأنه بيلتقط إن فيه كلام أكتر من غير ما يضغط وبيسيب للعميل يقرر هيستكشف إيه وده 6.03",
+    "options": [
+        {
+            "statement_en": "Acknowledge there may be more and invite the client to decide what to explore",
+            "statement_ar": "يعترف باحتمال وجود المزيد ويدعو المستفيد لاختيار ما يريد استكشافه",
+            "comment_en": "recognizes more beneath the words while preserving client control",
+            "comment_ar": "الأفضل يلاحظ ما وراء الكلمات ويحترم حرية الإفصاح ",
+            "is_best": true,
+            "is_worst": false
+        },
+        {
+            "statement_en": "Insist that the client disclose the full story before the session can progress",
+            "statement_ar": "يصر على سرد القصة كاملة قبل أن يسمح للجلسة بالتقدم",
+            "comment_en": "coerces disclosure.",
+            "comment_ar": "يضغط",
+            "is_best": false,
+            "is_worst": true
+        },
+        {
+            "statement_en": "Reflect the hesitation and offer space without requiring further detail.",
+            "statement_ar": "يعكس التردد ويتيح مساحة دون طلب تفاصيل إلزامية",
+            "comment_en": "offers safety ",
+            "comment_ar": "بيحترموا التردد لكن A أوضح في الاختيار",
+            "is_best": false,
+            "is_worst": false
+        },
+        {
+            "statement_en": "Notice the changed pace and ask what is present for the client now",
+            "statement_ar": "يلتفت إلى تغير وتيرة الكلام ويسأل عما يحضر لدى المستفيد الآن",
+            "comment_en": "notices pacing, both appropriate, but A most clearly combines acknowledgment and permission.",
+            "comment_ar": "بيحترموا التردد لكن A أوضح في الاختيار",
+            "is_best": false,
+            "is_worst": false
+        }
+    ]
+}

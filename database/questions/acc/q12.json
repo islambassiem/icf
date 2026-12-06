@@ -1,0 +1,44 @@
+{
+    "statement_en": "Which client cue is explicitly included in active listening?",
+    "statement_ar": "أي إشارة من المستفيد تدخل صراحة ضمن الإصغاء الفعال؟",
+    "exam_type_id": "1",
+    "profile_type_id": null,
+    "question_type_id": "1",
+    "status": "active",
+    "rationale_en": "is explicitly included in 6.04. A PCC coach hears words while also noticing emotion, shifts of energy and nonverbal signals, without assuming what those signals mean",
+    "rationale_ar": "لأن الإصغاء الفعال في 6.04 بيشمل المشاعر والطاقة ولغة الجسد مع تجنب القفز لتفسير جاهز",
+    "options": [
+        {
+            "statement_en": "The sponsor’s preferred explanation of the client",
+            "statement_ar": "التفسير المفضل لدى الراعي عن المستفيد",
+            "comment_en": "originate from the sponsor, past clients or the coach’s forecast, rather than from the present client’s communication",
+            "comment_ar": "جاية من توقع الكوتش أو آراء الراعي أو متوسط عملاء سابقين مش من إشارات العميل نفسه",
+            "is_best": false,
+            "is_worst": false
+        },
+        {
+            "statement_en": "The average reaction of similar clients in past sessions",
+            "statement_ar": "متوسط ردود مستفيدين مشابهين سابقا",
+            "comment_en": "originate from the sponsor, past clients or the coach’s forecast, rather than from the present client’s communication",
+            "comment_ar": "جاية من توقع الكوتش أو آراء الراعي أو متوسط عملاء سابقين مش من إشارات العميل نفسه",
+            "is_best": false,
+            "is_worst": false
+        },
+        {
+            "statement_en": "A shift in emotion, energy or nonverbal behavior",
+            "statement_ar": "تحول في المشاعر أو الطاقة أو السلوك غير اللفظي",
+            "comment_en": "6.04 names emotions, energy shifts, nonverbal cues and behaviors.",
+            "comment_ar": "تذكر 6.04 المشاعر وتغير الطاقة والإشارات غير اللفظية والسلوك",
+            "is_best": true,
+            "is_worst": false
+        },
+        {
+            "statement_en": "The coach’s prediction of the client’s next action",
+            "statement_ar": "توقع الكوتش لخطوة المستفيد التالية",
+            "comment_en": "originate from the sponsor, past clients or the coach’s forecast, rather than from the present client’s communication",
+            "comment_ar": "جاية من توقع الكوتش أو آراء الراعي أو متوسط عملاء سابقين مش من إشارات العميل نفسه",
+            "is_best": false,
+            "is_worst": false
+        }
+    ]
+}

@@ -1,0 +1,44 @@
+{
+    "statement_en": "Which behavior reflects listening across multiple sessions?",
+    "statement_ar": "أي سلوك يعكس الإصغاء عبر جلسات متعددة؟",
+    "exam_type_id": "1",
+    "profile_type_id": null,
+    "question_type_id": "1",
+    "status": "active",
+    "rationale_en": "precisely the longitudinal listening move in 6.06: noticing themes in client emotions and behaviors across sessions without overgeneralizing from a single event.",
+    "rationale_ar": "لأن 6.06 بتشوف الأنماط المتكررة في السلوك والمشاعر على مدار جلسات متعددة من غير ما تحكم على الشخص",
+    "options": [
+        {
+            "statement_en": "Noticing recurring emotional and behavioral themes over time",
+            "statement_ar": "ملاحظة موضوعات انفعالية وسلوكية متكررة عبر الوقت",
+            "comment_en": "6.06 concerns trends and patterns across sessions, explored without assumption.",
+            "comment_ar": "تتعلق 6.06 بالاتجاهات والأنماط عبر الجلسات دون افتراض",
+            "is_best": true,
+            "is_worst": false
+        },
+        {
+            "statement_en": "Reporting emerging patterns to the sponsor automatically",
+            "statement_ar": "إبلاغ الراعي تلقائيا بالأنماط الناشئة",
+            "comment_en": "breaches boundaries",
+            "comment_ar": "الإبلاغ التلقائي للراعي أو تكرار نفس السؤال أو التعميم من موقف واحد مش استماع عميق",
+            "is_best": false,
+            "is_worst": false
+        },
+        {
+            "statement_en": "Repeating the same exploration questions in every session",
+            "statement_ar": "تكرار أسئلة الاستكشاف ذاتها في كل جلسة",
+            "comment_en": "repeats a technique mechanically",
+            "comment_ar": "الإبلاغ التلقائي للراعي أو تكرار نفس السؤال أو التعميم من موقف واحد مش استماع عميق",
+            "is_best": false,
+            "is_worst": false
+        },
+        {
+            "statement_en": "Assuming one past behavior predicts all future decisions",
+            "statement_ar": "افتراض أن سلوكا قديما يتنبأ بكل القرارات",
+            "comment_en": "turns one past incident into a prediction of identity.",
+            "comment_ar": "الإبلاغ التلقائي للراعي أو تكرار نفس السؤال أو التعميم من موقف واحد مش استماع عميق",
+            "is_best": false,
+            "is_worst": false
+        }
+    ]
+}

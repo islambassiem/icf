@@ -1,0 +1,44 @@
+{
+    "statement_en": "A client says, “There is something about this decision I cannot name.” They pause and search for words. The coach senses uncertainty and is tempted to offer a theory about fear of failure. The client does not appear distressed and asks for time to think. Which response most reflects comfort with not knowing?",
+    "statement_ar": "يقول مستفيد هناك شيء في هذا القرار لا أستطيع تسميته ثم يتوقف باحثا عن الكلمات يشعر الكوتش بعدم اليقين ويميل إلى تقديم تفسير عن الخوف من الفشل لا يبدو المستفيد في ضيق ويطلب وقتا للتفكير فأي استجابة تعكس الارتياح لمساحة عدم المعرفة",
+    "exam_type_id": "1",
+    "profile_type_id": null,
+    "question_type_id": "2",
+    "status": "active",
+    "rationale_en": "trusts the client to find language in their own time and does not fill the uncertainty with the coach’s fear-of-failure theory. This shows comfort with not knowing (5.06) and supports present-moment meaning-making.",
+    "rationale_ar": "لأنه بيسيب العميل يلاقي كلماته بنفسه وما يستعجلش يملا الفراغ بنظرية من عنده وده معنى 5.06",
+    "options": [
+        {
+            "statement_en": "Ask what is happening as the client searches for language.",
+            "statement_ar": "يسأل عما يحدث لدى المستفيد وهو يبحث عن التعبير",
+            "comment_en": "is gentle possibilities, but an immediate question is not necessary when the client has explicitly asked for thinking time",
+            "comment_ar": "ممكن لكن هنا الصمت المطلوب أولى من السؤال",
+            "is_best": false,
+            "is_worst": false
+        },
+        {
+            "statement_en": "Invite the client to stay with the unnamed experience for a moment.",
+            "statement_ar": "يدعو المستفيد للبقاء قليلا مع التجربة التي لم يسمها",
+            "comment_en": "is gentle possibilities, but an immediate question is not necessary when the client has explicitly asked for thinking time",
+            "comment_ar": "ممكن لكن هنا الصمت المطلوب أولى من السؤال",
+            "is_best": false,
+            "is_worst": false
+        },
+        {
+            "statement_en": "Give the client space to discover their own words without supplying an explanation.",
+            "statement_ar": "يمنح المستفيد مساحة ليجد كلماته دون تقديم تفسير جاهز",
+            "comment_en": "remains with uncertainty without filling it",
+            "comment_ar": "يقبل عدم المعرفة",
+            "is_best": true,
+            "is_worst": false
+        },
+        {
+            "statement_en": "State that fear of failure is probably the hidden issue and proceed",
+            "statement_ar": "يقرر أن الخوف من الفشل هو السبب الخفي على الأرجح ثم يواصل",
+            "comment_en": "prematurely labels the issue",
+            "comment_ar": "يضع تشخيصا تفسيريا قبل ظهور المعنى",
+            "is_best": false,
+            "is_worst": true
+        }
+    ]
+}

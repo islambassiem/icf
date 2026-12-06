@@ -1,0 +1,44 @@
+{
+    "statement_en": "What best characterizes partnering to close a coaching session?",
+    "statement_ar": "ما الذي يميز الشراكة في إغلاق جلسة كوتشينج؟",
+    "exam_type_id": "1",
+    "profile_type_id": null,
+    "question_type_id": "1",
+    "status": "active",
+    "rationale_en": "lets the client name learning and agree how the conversation should close. Under 8.09 closure is partnered, not imposed by time or finished only when the coach is satisfied. ",
+    "rationale_ar": "لأن إغلاق الجلسة شراكة يحدد فيها العميل تعلمه وطريقة الإغلاق المناسبة وده 8.09",
+    "options": [
+        {
+            "statement_en": "Inviting the client to identify learning and choose a meaningful close",
+            "statement_ar": "دعوة المستفيد لتحديد تعلمه واختيار ختام ذي معنى",
+            "comment_en": "8.09 partners with the client to close the session in a client-centered way.",
+            "comment_ar": "تدعم 8.09 إغلاق الجلسة بالشراكة وبما يخدم المستفيد",
+            "is_best": true,
+            "is_worst": false
+        },
+        {
+            "statement_en": "Giving the coach’s final assessment of the client’s performance",
+            "statement_ar": "تقديم التقييم النهائي من الكوتش لأداء المستفيد",
+            "comment_en": "asserts the coach’s verdict",
+            "comment_ar": "التقييم النهائي من الكوتش أو الانتظار لرضاه أو الإغلاق الآلي عند الدقيقة الأخيرة مش شراكة",
+            "is_best": false,
+            "is_worst": false
+        },
+        {
+            "statement_en": "Leaving the session open until the coach feels satisfied",
+            "statement_ar": "ترك الجلسة مفتوحة حتى يشعر الكوتش بالرضا",
+            "comment_en": "makes the session indefinite",
+            "comment_ar": "التقييم النهائي من الكوتش أو الانتظار لرضاه أو الإغلاق الآلي عند الدقيقة الأخيرة مش شراكة",
+            "is_best": false,
+            "is_worst": false
+        },
+        {
+            "statement_en": "Ending immediately once a numerical time threshold is reached",
+            "statement_ar": "الإنهاء فور الوصول إلى حد زمني رقمي",
+            "comment_en": "equates a clock signal with client completion.",
+            "comment_ar": "التقييم النهائي من الكوتش أو الانتظار لرضاه أو الإغلاق الآلي عند الدقيقة الأخيرة مش شراكة",
+            "is_best": false,
+            "is_worst": false
+        }
+    ]
+}

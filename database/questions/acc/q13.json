@@ -1,0 +1,44 @@
+{
+    "statement_en": "What best demonstrates acknowledging the client’s work in the process?",
+    "statement_ar": "ما الذي يجسد الاعتراف بجهد المستفيد خلال العملية؟",
+    "exam_type_id": "1",
+    "profile_type_id": null,
+    "question_type_id": "1",
+    "status": "active",
+    "rationale_en": "attributes the discovery to its owner: the client. In 4.03 acknowledgment recognizes the client’s talents, insights and work without seeking credit or making praise conditional on agreement.",
+    "rationale_ar": "لأنها بتحترم إن العميل هو صاحب الاكتشاف وبتقدّر مجهوده من غير ما الكوتش ينسب الفضل لنفسه وده 4.03",
+    "options": [
+        {
+            "statement_en": "Praising only decisions that align with the coach’s judgment",
+            "statement_ar": "مدح القرارات التي توافق حكم الكوتش فقط",
+            "comment_en": "rewards compliance with coach preferences",
+            "comment_ar": "المدح المشروط بموافقة الكوتش أو احتكار الفضل مش بيساعد على الثقة",
+            "is_best": false,
+            "is_worst": false
+        },
+        {
+            "statement_en": "Saving all acknowledgment until formal outcome evaluation",
+            "statement_ar": "تأجيل التقدير حتى التقييم النهائي للنتائج",
+            "comment_en": "postpones acknowledgment unnecessarily",
+            "comment_ar": "المدح المشروط بموافقة الكوتش أو احتكار الفضل مش بيساعد على الثقة",
+            "is_best": false,
+            "is_worst": false
+        },
+        {
+            "statement_en": "Treating client discoveries as evidence of the coach’s expertise",
+            "statement_ar": "اعتبار اكتشافات المستفيد دليلا على خبرة الكوتش",
+            "comment_en": "centers the coach’s expertise",
+            "comment_ar": "المدح المشروط بموافقة الكوتش أو احتكار الفضل مش بيساعد على الثقة",
+            "is_best": false,
+            "is_worst": false
+        },
+        {
+            "statement_en": "Recognizing insights the client has generated without taking credit",
+            "statement_ar": "تقدير الاستبصارات التي توصل إليها المستفيد دون نسبتها للكوتش",
+            "comment_en": "4.03 honors the client’s unique talents, insights and work.",
+            "comment_ar": "تحتفي 4.03 بمواهب المستفيد واستبصاراته وجهده",
+            "is_best": true,
+            "is_worst": false
+        }
+    ]
+}

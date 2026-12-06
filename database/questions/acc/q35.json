@@ -1,0 +1,44 @@
+{
+    "statement_en": "An internal coach is assigned to a leader whose promotion committee the coach also advises. The coach expects to receive confidential information from the committee and believes they can keep both roles separate. The leader appears unaware of the arrangement, and the sponsor wants coaching to begin immediately. Which approach best protects the engagement?",
+    "statement_ar": "تم تكليف كوتش داخلي بمرافقة قائد بينما يقدم الكوتش أيضا المشورة للجنة التي تقرر ترقيته ويتوقع الكوتش الاطلاع على معلومات سرية من اللجنة ويعتقد أنه قادر على الفصل بين الدورين المستفيد لا يبدو مدركا لتداخل الأدوار ويريد الراعي بدء الكوتشينج فورا فما الاستجابة المهنية الأنسب",
+    "exam_type_id": "1",
+    "profile_type_id": null,
+    "question_type_id": "2",
+    "status": "active",
+    "rationale_en": "makes the dual role visible and partners on safeguards or a different coach. A potential conflict exists even when the coach believes they can keep information separate; transparency enables informed client choice.",
+    "rationale_ar": "لأنه بيكشف تضارب الأدوار المحتمل وبيتفق مع الأطراف على ضمانات أو ترتيب بديل عشان يبقى القرار واعي",
+    "options": [
+        {
+            "statement_en": "Begin privately and rely on personal confidence that neither role will interfere",
+            "statement_ar": "يبدأ بصورة خاصة ويعتمد على ثقته بأن أيا من الدورين لن يؤثر",
+            "comment_en": "relies on private confidence",
+            "comment_ar": "يعتمد على الثقة الذاتية وحدها",
+            "is_best": false,
+            "is_worst": true
+        },
+        {
+            "statement_en": "Disclose the overlapping roles and agree safeguards or another coaching arrangement.",
+            "statement_ar": "يكشف تداخل الأدوار ويتفق على ضمانات مناسبة أو ترتيب كوتشينج بديل",
+            "comment_en": "combines transparent disclosure with practical resolution",
+            "comment_ar": "يجمع بين الإفصاح والمعالجة ",
+            "is_best": true,
+            "is_worst": false
+        },
+        {
+            "statement_en": "Pause scheduling while discussing the potential conflict with the relevant parties.",
+            "statement_ar": "يؤجل الجدولة أثناء مناقشة تعارض المصالح المحتمل مع الأطراف المعنية",
+            "comment_en": "prudent preparatory steps but do not replace disclosure and management of the conflict (Ethics 3.1–3.3).",
+            "comment_ar": "خطوات مساعدة مش بديل للإفصاح",
+            "is_best": false,
+            "is_worst": false
+        },
+        {
+            "statement_en": "Ask for supervisory guidance about how the dual responsibilities might interact",
+            "statement_ar": "يطلب إشرافا مهنيا بشأن كيفية تداخل المسؤوليات الناتجة عن الدورين",
+            "comment_en": "prudent preparatory steps but do not replace disclosure and management of the conflict (Ethics 3.1–3.3).",
+            "comment_ar": "خطوات مساعدة مش بديل للإفصاح",
+            "is_best": false,
+            "is_worst": false
+        }
+    ]
+}

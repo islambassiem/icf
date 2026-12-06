@@ -1,0 +1,44 @@
+{
+    "statement_en": "At minute 32 of a wellbeing session, a leader says, “I urge my team to rest, but I feel inadequate when I take time off myself. I seem to apply one standard to them and another to me.” After a pause, the leader adds, “I see the contradiction, yet I do not understand what it says about me.” What is the best coach response?",
+    "statement_ar": "في الدقيقة الثانية والثلاثين من جلسة للرفاه يقول قائد أشجع فريقي على الراحة لكنني أشعر بالتقصير حين آخذ راحة لنفسي وكأنني أطبق معيارا عليهم ومعيارا آخر علي ثم يتوقف ويضيف أرى التناقض لكنني لا أفهم بعد ماذا يقول عني فما استجابة الكوتش الأقوى",
+    "exam_type_id": "1",
+    "profile_type_id": null,
+    "question_type_id": "2",
+    "status": "active",
+    "rationale_en": "follows the client’s fresh observation of two standards and asks what that reveals about the self. At minute 32, the client is explicitly asking for meaning, so 7.03 deepens awareness before any action.",
+    "rationale_ar": "لأنه بيبني على اللحظة اللي اكتشفت فيها المستفيدة ازدواجية المعايير وبيسأل الاكتشاف ده بيكشف لها إيه عن نفسها وده 7.03",
+    "options": [
+        {
+            "statement_en": "How might your view of rest change if you offered yourself similar kindness?",
+            "statement_ar": "كيف قد تتغير نظرتك للراحة لو منحت نفسك قدرا مشابها من الرحمة؟",
+            "comment_en": "introduces self-kindness as a suggested reframe, so is possible but less directly led by the client",
+            "comment_ar": "بيقترح الرحمة بالذات كإطار محتمل",
+            "is_best": false,
+            "is_worst": false
+        },
+        {
+            "statement_en": "What specific strategy will you use next week to eliminate this feeling?",
+            "statement_ar": "ما الاستراتيجية المحددة التي ستستخدمها الأسبوع القادم للتخلص من هذا الشعور؟",
+            "comment_en": "rushes to a prescribed fix",
+            "comment_ar": "يستعجل حلا محددا",
+            "is_best": false,
+            "is_worst": true
+        },
+        {
+            "statement_en": "What belief connects your personal worth with staying constantly available?",
+            "statement_ar": "ما الاعتقاد الذي يربط قيمتك الشخصية بضرورة أن تبقى متاحا دائما؟",
+            "comment_en": "introduces self-kindness as a suggested reframe, so is possible but less directly led by the client",
+            "comment_ar": "بيفتح الاعتقاد ",
+            "is_best": false,
+            "is_worst": false
+        },
+        {
+            "statement_en": "What are you discovering about yourself as you notice these different standards?",
+            "statement_ar": "ماذا تكتشف عن نفسك وأنت تلاحظ اختلاف المعايير التي تطبقها؟",
+            "comment_en": "deepens the client’s just-emerging discovery",
+            "comment_ar": "يعمق الاكتشاف الوليد ",
+            "is_best": true,
+            "is_worst": false
+        }
+    ]
+}

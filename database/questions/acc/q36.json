@@ -1,0 +1,44 @@
+{
+    "statement_en": "A manager complains that colleagues always rely on her, while admitting she often volunteers before anyone asks. She then notices, “I reject help when they offer it, so perhaps I am maintaining what I resent.” The discovery is new and she becomes quiet. The coach could investigate the underlying pattern, offer an interpretation or move toward action. What response best fits?",
+    "statement_ar": "تشتكي مديرة من اعتماد زملائها الدائم عليها لكنها تعترف بأنها تتطوع بالمساعدة قبل أن يطلب أحد منها ثم تلاحظ أنا أرفض المساعدة عندما يعرضونها وربما أكون أنا من يحافظ على الأمر الذي يزعجني كان الاكتشاف جديدا وصمتت المديرة قليلا فما الاستجابة الأكثر ملاءمة",
+    "exam_type_id": "1",
+    "profile_type_id": null,
+    "question_type_id": "2",
+    "status": "active",
+    "rationale_en": "follows the client’s own recognition that volunteering and refusing help may sustain the very pattern she resents. It deepens ownership without guessing the hidden motive (7.03/7.08).",
+    "rationale_ar": "لأنه بيبني على اعتراف العميلة إنها ممكن تكون بتساهم في استمرار النمط وبيوسع وعيها بدورها من غير تشخيص دافعها",
+    "options": [
+        {
+            "statement_en": "What do you notice about your role in keeping this pattern going?",
+            "statement_ar": "ما الذي تلاحظينه عن دورك في استمرار هذا النمط؟",
+            "comment_en": "builds on a client-identified pattern",
+            "comment_ar": "يبني على النمط الذي اكتشفته ",
+            "is_best": true,
+            "is_worst": false
+        },
+        {
+            "statement_en": "What makes receiving help more difficult for you than offering it?",
+            "statement_ar": "ما الذي يجعل تلقي المساعدة أصعب عليك من تقديمها؟",
+            "comment_en": "could explore a contributing belief, do not stay as directly with the new self-observation",
+            "comment_ar": "احتمال استكشاف معقولة ",
+            "is_best": false,
+            "is_worst": false
+        },
+        {
+            "statement_en": "How does this discovery affect the way you see those colleagues?",
+            "statement_ar": "كيف يؤثر هذا الاكتشاف في نظرتك إلى هؤلاء الزملاء؟",
+            "comment_en": "shifted view of others, do not stay as directly with the new self-observation",
+            "comment_ar": "احتمال استكشاف معقولة ",
+            "is_best": false,
+            "is_worst": false
+        },
+        {
+            "statement_en": "Could it be that you need to feel indispensable to others?",
+            "statement_ar": "هل يمكن أن تكوني محتاجة للشعور بأن الآخرين لا يستغنون عنك؟",
+            "comment_en": "inserts a speculative personal motive",
+            "comment_ar": "يفرض دافعا نفسيا محتملا",
+            "is_best": false,
+            "is_worst": true
+        }
+    ]
+}

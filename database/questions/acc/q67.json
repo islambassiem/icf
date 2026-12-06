@@ -1,0 +1,44 @@
+{
+    "statement_en": "A senior executive signs up for coaching with someone who previously supervised them. In the first meeting, the executive repeatedly asks, “What would you want me to do?” and seems hesitant to disagree. The coach notices that their former authority may be affecting the interaction. The executive says they still want to continue. What is the best next move?",
+    "statement_ar": "تعاقد قائد تنفيذي مع كوتش كان مديرا له سابقا وخلال اللقاء الأول ظل يسأل ما الذي تريد مني فعله وبدا مترددا في الاختلاف مع الكوتش لاحظ الكوتش أن سلطته السابقة قد تؤثر في التفاعل وأكد المستفيد أنه لا يزال يرغب في الاستمرار فما الخطوة التالية الأكثر مناسبة",
+    "exam_type_id": "1",
+    "profile_type_id": null,
+    "question_type_id": "2",
+    "status": "active",
+    "rationale_en": "respectfully names the possible effect of former hierarchy and partners on conditions that protect genuine disagreement and choice. Under Ethics 4.1, noticing power is insufficient unless the relationship makes room to manage it.",
+    "rationale_ar": "لأنه بيسمي احتمال تأثير السلطة القديمة من غير جزم وبيدعو العميل يصمم شروط تحافظ على حريته في الاختلاف وده أخلاقيات 4.1",
+    "options": [
+        {
+            "statement_en": "Revisit working agreements and invite the executive to express any boundaries needed",
+            "statement_ar": "يراجع اتفاق العلاقة ويدعو القائد لتحديد الحدود التي يحتاج إليها",
+            "comment_en": "revisits boundaries ",
+            "comment_ar": "بيدعموا المراجعة لكن C بيجمع الملاحظة والشراكة",
+            "is_best": false,
+            "is_worst": false
+        },
+        {
+            "statement_en": "Ask how the former reporting relationship is influencing comfort in the conversation.",
+            "statement_ar": "يسأل كيف تؤثر علاقة التبعية السابقة على الارتياح خلال الحوار",
+            "comment_en": "explores comfort",
+            "comment_ar": "بيدعموا المراجعة لكن C بيجمع الملاحظة والشراكة",
+            "is_best": false,
+            "is_worst": false
+        },
+        {
+            "statement_en": "Name the possible power difference tentatively and co-design conditions for genuine choice.",
+            "statement_ar": "يسمي احتمال تأثير فرق القوة دون جزم ويشارك المستفيد في تصميم مساحة اختيار حقيقية",
+            "comment_en": "directly partners on observed power dynamics without deciding for the client",
+            "comment_ar": "يعالج ديناميكية القوة بالشراكة دون تقرير ما يجب أن يشعر به المستفيد",
+            "is_best": true,
+            "is_worst": false
+        },
+        {
+            "statement_en": "Assure the executive that the former hierarchy no longer matters and proceed",
+            "statement_ar": "يؤكد للقائد أن التراتب السابق لم يعد مهما ثم يواصل الجلسة",
+            "comment_en": "declares the hierarchy irrelevant",
+            "comment_ar": "لأنه بينكر أثر العلاقة السابقة رغم وضوح التردد",
+            "is_best": false,
+            "is_worst": true
+        }
+    ]
+}

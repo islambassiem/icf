@@ -1,0 +1,44 @@
+{
+    "statement_en": "What does awareness of the coach’s impact on others involve?",
+    "statement_ar": "ما الذي يتضمنه وعي الكوتش بأثره على الآخرين؟",
+    "exam_type_id": "1",
+    "profile_type_id": null,
+    "question_type_id": "1",
+    "status": "active",
+    "rationale_en": "attends to the coach’s influence on clients. Subcompetency 2.10 asks the coach to notice the effects of their words, assumptions and behaviors, including unintentional impact",
+    "rationale_ar": "لأن 2.10 بتطلب من الكوتش يلاحظ أثر أفكاره وكلامه وسلوكه على الآخرين حتى لو نيته كويسة",
+    "options": [
+        {
+            "statement_en": "Avoiding feedback that could challenge the coach’s self-image",
+            "statement_ar": "تجنب التغذية الراجعة التي قد تتحدى صورة الكوتش",
+            "comment_en": "avoids disconfirming feedback",
+            "comment_ar": "تجنب التغذية الراجعة أو فحص العميل وحده أو فرض أسلوب الكوتش كلها عكس الوعي بالأثر",
+            "is_best": false,
+            "is_worst": false
+        },
+        {
+            "statement_en": "Evaluating the client’s self-awareness without examining oneself",
+            "statement_ar": "تقييم وعي المستفيد دون مراجعة الكوتش لنفسه",
+            "comment_en": "examines only the client",
+            "comment_ar": "تجنب التغذية الراجعة أو فحص العميل وحده أو فرض أسلوب الكوتش كلها عكس الوعي بالأثر",
+            "is_best": false,
+            "is_worst": false
+        },
+        {
+            "statement_en": "Noticing how the coach’s thoughts and behaviors affect clients",
+            "statement_ar": "ملاحظة أثر أفكار الكوتش وسلوكياته على المستفيدين",
+            "comment_en": "2.10 centers awareness of the coach’s own thoughts and behaviors and their impact.",
+            "comment_ar": "تركز 2.10 على وعي الكوتش بأفكاره وسلوكه وتأثيرهما",
+            "is_best": true,
+            "is_worst": false
+        },
+        {
+            "statement_en": "Ensuring the client adopts the coach’s preferred communication style",
+            "statement_ar": "التأكد من تبني المستفيد لأسلوب الكوتش المفضل",
+            "comment_en": "seeks client conformity to the coach’s style.",
+            "comment_ar": "تجنب التغذية الراجعة أو فحص العميل وحده أو فرض أسلوب الكوتش كلها عكس الوعي بالأثر",
+            "is_best": false,
+            "is_worst": false
+        }
+    ]
+}

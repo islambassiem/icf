@@ -1,0 +1,44 @@
+{
+    "statement_en": "How do the 2025 ethical standards apply to AI-assisted coaching records?",
+    "statement_ar": "كيف تسري المعايير الأخلاقية لعام 2025 على سجلات الكوتشينج المعالجة بالذكاء الاصطناعي؟",
+    "exam_type_id": "1",
+    "profile_type_id": null,
+    "question_type_id": "1",
+    "status": "active",
+    "rationale_en": "states the 2025 ethics principle correctly: responsibility for client information continues when technology, transcription services or AI are involved. Privacy, storage, consent and security must be managed under the engagement and law.",
+    "rationale_ar": "لأن استخدام الذكاء الاصطناعي ما ينقلش مسؤولية السرية لمقدم التقنية والكوتش يظل مسؤول عن الخصوصية والتخزين والموافقة وفقا للأخلاقيات 2.4 و2.5",
+    "options": [
+        {
+            "statement_en": "AI notes are exempt if names are removed before upload",
+            "statement_ar": "تُستثنى ملاحظات الذكاء الاصطناعي عند حذف الأسماء",
+            "comment_en": "Removing names does not erase all identifiers; a vendor does not assume the coach’s whole duty; transcripts are records just as audio files are",
+            "comment_ar": "حذف الاسم مش ضمان كامل والنسخة المكتوبة من الجلسة لها نفس أهمية حماية التسجيل",
+            "is_best": false,
+            "is_worst": false
+        },
+        {
+            "statement_en": "The technology provider assumes all confidentiality responsibilities",
+            "statement_ar": "يتحمل مزود التقنية جميع مسؤوليات السرية",
+            "comment_en": "Removing names does not erase all identifiers; a vendor does not assume the coach’s whole duty; transcripts are records just as audio files are",
+            "comment_ar": "حذف الاسم مش ضمان كامل والنسخة المكتوبة من الجلسة لها نفس أهمية حماية التسجيل",
+            "is_best": false,
+            "is_worst": false
+        },
+        {
+            "statement_en": "Data protection applies only to recordings, not transcripts",
+            "statement_ar": "تسري حماية البيانات على التسجيلات دون النصوص",
+            "comment_en": "Removing names does not erase all identifiers; a vendor does not assume the coach’s whole duty; transcripts are records just as audio files are",
+            "comment_ar": "حذف الاسم مش ضمان كامل والنسخة المكتوبة من الجلسة لها نفس أهمية حماية التسجيل",
+            "is_best": false,
+            "is_worst": false
+        },
+        {
+            "statement_en": "The coach remains accountable for privacy, security and applicable agreements",
+            "statement_ar": "يظل الكوتش مسؤولا عن الخصوصية والأمان والاتفاقات المطبقة",
+            "comment_en": "Ethics 2.4 and 2.5 explicitly include electronic records and technology, including AI.",
+            "comment_ar": "تشمل القاعدتان 2.4 و2.5 السجلات الإلكترونية والتقنية بما فيها الذكاء الاصطناعي",
+            "is_best": true,
+            "is_worst": false
+        }
+    ]
+}

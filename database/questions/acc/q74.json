@@ -1,0 +1,44 @@
+{
+    "statement_en": "Near the end of a session, the client says quietly, “I realize I have been treating rest as something to earn.” Their eyes fill with tears and they ask for a moment. The coach wants to close on time and believes a written commitment might make the insight practical. Four minutes remain, and the client has not asked for an action plan. What response fits best?",
+    "statement_ar": "قرب نهاية الجلسة يقول المستفيد بهدوء أدركت أنني أتعامل مع الراحة كشيء يجب أن أستحقه وتمتلئ عيناه بالدموع ويطلب لحظة يشعر الكوتش برغبة في الإغلاق في موعده ويعتقد أن التزاما مكتوبا قد يجعل الاستبصار عمليا ويتبقى أربع دقائق ولم يطلب المستفيد خطة عمل فما الاستجابة الأنسب",
+    "exam_type_id": "1",
+    "profile_type_id": null,
+    "question_type_id": "2",
+    "status": "active",
+    "rationale_en": "responds first to the client’s explicit request for a moment and then co-creates a suitable close with four minutes left. Presence 5.07 and closure 8.09 work together; the clock does not cancel client readiness.",
+    "rationale_ar": "لأنه بيحترم طلب العميل لحظة صمت وبعدها يتفق معاه على احتياجه قبل الإغلاق رغم ضيق الوقت وده 5.07 و8.09",
+    "options": [
+        {
+            "statement_en": "Ask what part of the realization the client wants to carry forward.",
+            "statement_ar": "يسأل أي جانب من الاكتشاف يريد المستفيد الاحتفاظ به",
+            "comment_en": "are sensitive possibilities once the client is ready; B most clearly respects the requested pause and shared closure.",
+            "comment_ar": "كويسين بعد ما العميل يكون مستعد",
+            "is_best": false,
+            "is_worst": false
+        },
+        {
+            "statement_en": "Honor the requested pause and then partner on what the client needs before closing.",
+            "statement_ar": "يحترم الوقفة المطلوبة ثم يشارك المستفيد في تحديد ما يحتاجه قبل الإغلاق",
+            "comment_en": "respects live emotion and partnered closure",
+            "comment_ar": "يحترم الانفعال ويشارك في الإغلاق ",
+            "is_best": true,
+            "is_worst": false
+        },
+        {
+            "statement_en": "Allow the emotion and invite a brief reflection when the client is ready.",
+            "statement_ar": "يفسح للمشاعر مجالا ويدعو لتأمل موجز عندما يكون المستفيد مستعدا",
+            "comment_en": "are sensitive possibilities once the client is ready; B most clearly respects the requested pause and shared closure.",
+            "comment_ar": "كويسين بعد ما العميل يكون مستعد",
+            "is_best": false,
+            "is_worst": false
+        },
+        {
+            "statement_en": "Require an immediate written action before allowing the session to end",
+            "statement_ar": "يلزم المستفيد بإجراء مكتوب فوري قبل السماح بإنهاء الجلسة",
+            "comment_en": "turns insight into compulsory homework",
+            "comment_ar": "يفرض واجبا فوريا",
+            "is_best": false,
+            "is_worst": true
+        }
+    ]
+}

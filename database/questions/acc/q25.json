@@ -1,0 +1,44 @@
+{
+    "statement_en": "A coach works with a client whose cultural approach to disagreement is more indirect than the coach’s own. The coach privately labels the client “avoidant” after two meetings and starts planning assertiveness exercises. In supervision, the coach realizes they may be interpreting the client through their personal cultural assumptions. The client has not requested assertiveness training. What would best reflect a coaching mindset?",
+    "statement_ar": "يعمل كوتش مع مستفيد يفضل أسلوبا غير مباشر في الاختلاف بسبب سياقه الثقافي وبعد لقاءين وصفه الكوتش لنفسه بأنه يتجنب المواجهة وبدأ يخطط لتدريبات الحزم وخلال الإشراف المهني أدرك أن تفسيره قد يكون متأثرا بافتراضاته الثقافية ولم يطلب المستفيد تدريب الحزم فما التصرف الأكثر انسجاما مع عقلية الكوتش",
+    "exam_type_id": "1",
+    "profile_type_id": null,
+    "question_type_id": "2",
+    "status": "active",
+    "rationale_en": "A begins with the coach’s bias, then explores what indirect disagreement means to this particular client. It combines awareness of cultural filters with genuine client-centered curiosity (2.04, 2.10).",
+    "rationale_ar": "لأنه بيبدأ بمراجعة افتراض الكوتش الثقافي قبل استكشاف معنى الاختلاف عند العميل نفسه وده 2.04 و2.10",
+    "options": [
+        {
+            "statement_en": "Examine the assumption and explore how the client understands disagreement in their context.",
+            "statement_ar": " يراجع افتراضه ويستكشف كيف يفهم المستفيد الاختلاف داخل سياقه الخاص",
+            "comment_en": "practices self-awareness of bias and client-centered curiosity",
+            "comment_ar": "يراجع التحيز ويحترم سياق المستفيد ",
+            "is_best": true,
+            "is_worst": false
+        },
+        {
+            "statement_en": "Stay curious about the client’s preferred communication and its intended purpose.",
+            "statement_ar": "يحافظ على فضوله تجاه أسلوب المستفيد المفضل والهدف منه",
+            "comment_en": "remain usable alternatives but do not address the coach’s already recognized assumption as directly",
+            "comment_ar": "أقرب للاختيار المهني",
+            "is_best": false,
+            "is_worst": false
+        },
+        {
+            "statement_en": "Introduce assertiveness training because indirect disagreement indicates a developmental deficit.",
+            "statement_ar": "يبدأ تدريب الحزم لأن الاختلاف غير المباشر دليل نقص في المهارة",
+            "comment_en": "imposes a cultural judgment",
+            "comment_ar": "يفرض حكما ثقافيا",
+            "is_best": false,
+            "is_worst": true
+        },
+        {
+            "statement_en": "Offer an optional reflection on communication choices without labeling the client.",
+            "statement_ar": "يعرض تأملا اختياريا حول بدائل التواصل دون إطلاق وصف على المستفيد",
+            "comment_en": "remain usable alternatives but do not address the coach’s already recognized assumption as directly",
+            "comment_ar": "أقرب للاختيار المهني",
+            "is_best": false,
+            "is_worst": false
+        }
+    ]
+}
